@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T07:46:14.663Z",
+  "generated_at_utc": "2026-11-28T20:00:38.440Z",
   "account": "SuperInstance",
   "total_repos": 5345,
   "pages_fetched": 54,
@@ -37470,6 +37470,56 @@
   },
   "top_motion": [
     {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-11-28T17:47:04Z",
+      "size_kb": 459
+    },
+    {
+      "repo": "SuperInstance",
+      "workflows": [
+        "auto-index.yml",
+        "canon-generate.yml",
+        "canon-lint.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml"
+      ],
+      "pushed_at": "2026-11-28T14:01:03Z",
+      "size_kb": 51843
+    },
+    {
+      "repo": "plato-portal",
+      "workflows": [
+        "auto-index.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml"
+      ],
+      "pushed_at": "2026-11-28T13:52:23Z",
+      "size_kb": 11462
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-11-28T08:01:58Z",
+      "size_kb": 78
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-11-28T07:46:15Z",
+      "size_kb": 2715
+    },
+    {
       "repo": "SmartCRDT",
       "workflows": [
         "benchmark-regression.yml",
@@ -37487,56 +37537,6 @@
       ],
       "pushed_at": "2026-11-28T05:52:39Z",
       "size_kb": 7579
-    },
-    {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-11-28T01:41:07Z",
-      "size_kb": 458
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-11-27T21:27:56Z",
-      "size_kb": 78
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-11-27T21:15:34Z",
-      "size_kb": 2714
-    },
-    {
-      "repo": "SuperInstance",
-      "workflows": [
-        "auto-index.yml",
-        "canon-generate.yml",
-        "canon-lint.yml",
-        "ci.yml",
-        "deploy-docs.yml",
-        "pages.yml"
-      ],
-      "pushed_at": "2026-11-27T14:50:28Z",
-      "size_kb": 68924
-    },
-    {
-      "repo": "plato-portal",
-      "workflows": [
-        "auto-index.yml",
-        "ci.yml",
-        "deploy-docs.yml",
-        "pages.yml"
-      ],
-      "pushed_at": "2026-11-27T14:40:56Z",
-      "size_kb": 11318
     },
     {
       "repo": "PersonalLog",
