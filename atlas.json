@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T07:23:55.617Z",
+  "generated_at_utc": "2026-11-29T20:30:18.122Z",
   "account": "SuperInstance",
   "total_repos": 5345,
   "pages_fetched": 54,
@@ -37470,38 +37470,12 @@
   },
   "top_motion": [
     {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-11-29T03:58:02Z",
-      "size_kb": 461
-    },
-    {
-      "repo": "polln",
+      "repo": "SuperInstance-papers",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-11-29T03:43:19Z",
-      "size_kb": 36127
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-11-28T20:17:57Z",
-      "size_kb": 51
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-11-28T20:00:39Z",
-      "size_kb": 2814
+      "pushed_at": "2026-11-29T19:53:14Z",
+      "size_kb": 33246
     },
     {
       "repo": "SuperInstance",
@@ -37513,8 +37487,8 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-11-28T14:01:03Z",
-      "size_kb": 51843
+      "pushed_at": "2026-11-29T14:04:16Z",
+      "size_kb": 51844
     },
     {
       "repo": "plato-portal",
@@ -37524,8 +37498,42 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-11-28T13:52:23Z",
-      "size_kb": 11462
+      "pushed_at": "2026-11-29T13:57:22Z",
+      "size_kb": 11606
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-11-29T13:13:12Z",
+      "size_kb": 461
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-11-29T07:41:15Z",
+      "size_kb": 51
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-11-29T07:23:56Z",
+      "size_kb": 2815
+    },
+    {
+      "repo": "polln",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-11-29T03:43:19Z",
+      "size_kb": 36127
     },
     {
       "repo": "SmartCRDT",
@@ -37679,14 +37687,6 @@
       ],
       "pushed_at": "2026-11-26T02:27:26Z",
       "size_kb": 338
-    },
-    {
-      "repo": "gitpp-dogfood-b1",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-11-26T02:26:27Z",
-      "size_kb": 61
     }
   ],
   "notes": [
