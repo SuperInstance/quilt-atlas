@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T02:22:30.875Z",
+  "generated_at_utc": "2026-12-03T07:14:56.435Z",
   "account": "SuperInstance",
   "total_repos": 5346,
   "pages_fetched": 54,
@@ -37486,8 +37486,8 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-01T23:35:29Z",
-      "size_kb": 52925
+      "pushed_at": "2026-12-03T04:44:49Z",
+      "size_kb": 53465
     },
     {
       "repo": "plato-portal",
@@ -37497,8 +37497,33 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-01T23:27:01Z",
-      "size_kb": 11895
+      "pushed_at": "2026-12-03T04:34:47Z",
+      "size_kb": 12039
+    },
+    {
+      "repo": "quilt-elf",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-03T04:34:26Z",
+      "size_kb": 2870
+    },
+    {
+      "repo": "quilt-pincher",
+      "workflows": [
+        "ci.yml",
+        "publish.yml"
+      ],
+      "pushed_at": "2026-12-03T03:52:19Z",
+      "size_kb": 3036
+    },
+    {
+      "repo": "quilt-nomad",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-03T03:48:18Z",
+      "size_kb": 2932
     },
     {
       "repo": "zero-poc",
@@ -37507,30 +37532,30 @@
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-01T22:44:01Z",
+      "pushed_at": "2026-12-02T17:53:54Z",
       "size_kb": 465
-    },
-    {
-      "repo": "Yard-project",
-      "workflows": [],
-      "pushed_at": "2026-12-01T21:01:40Z",
-      "size_kb": 3
     },
     {
       "repo": "gitpp-oracle",
       "workflows": [
         "oracle.yml"
       ],
-      "pushed_at": "2026-12-01T02:33:04Z",
-      "size_kb": 55
+      "pushed_at": "2026-12-02T03:00:38Z",
+      "size_kb": 57
     },
     {
       "repo": "quilt-atlas",
       "workflows": [
         "atlas.yml"
       ],
-      "pushed_at": "2026-12-01T01:59:10Z",
+      "pushed_at": "2026-12-02T02:22:31Z",
       "size_kb": 3015
+    },
+    {
+      "repo": "Yard-project",
+      "workflows": [],
+      "pushed_at": "2026-12-01T21:01:40Z",
+      "size_kb": 3
     },
     {
       "repo": "model-registry-archive",
@@ -37666,32 +37691,6 @@
       ],
       "pushed_at": "2026-11-26T16:24:40Z",
       "size_kb": 7146
-    },
-    {
-      "repo": "quilt-fleet",
-      "workflows": [
-        "ci.yml",
-        "release.yml"
-      ],
-      "pushed_at": "2026-11-26T11:34:47Z",
-      "size_kb": 3107
-    },
-    {
-      "repo": "quilt-pincher",
-      "workflows": [
-        "ci.yml",
-        "publish.yml"
-      ],
-      "pushed_at": "2026-11-26T02:37:08Z",
-      "size_kb": 2933
-    },
-    {
-      "repo": "constraint-theory-py",
-      "workflows": [
-        "clean.yml"
-      ],
-      "pushed_at": "2026-11-26T02:36:35Z",
-      "size_kb": 139
     }
   ],
   "notes": [
