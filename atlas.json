@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T08:04:31.994Z",
+  "generated_at_utc": "2026-12-08T01:58:54.320Z",
   "account": "SuperInstance",
   "total_repos": 5346,
   "pages_fetched": 54,
@@ -37477,24 +37477,6 @@
   },
   "top_motion": [
     {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-12-07T04:41:19Z",
-      "size_kb": 474
-    },
-    {
-      "repo": "quilt-swarm",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-07T04:12:02Z",
-      "size_kb": 3323
-    },
-    {
       "repo": "SuperInstance",
       "workflows": [
         "auto-index.yml",
@@ -37504,24 +37486,8 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-07T02:53:21Z",
-      "size_kb": 55329
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-06T20:42:51Z",
-      "size_kb": 68
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-06T20:29:17Z",
-      "size_kb": 923
+      "pushed_at": "2026-12-07T16:48:03Z",
+      "size_kb": 55863
     },
     {
       "repo": "plato-portal",
@@ -37531,8 +37497,70 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-06T14:10:19Z",
-      "size_kb": 12471
+      "pushed_at": "2026-12-07T16:38:56Z",
+      "size_kb": 12615
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-07T16:25:09Z",
+      "size_kb": 474
+    },
+    {
+      "repo": "webgpu-profiler",
+      "workflows": [
+        "ci-node.yml",
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-07T09:11:58Z",
+      "size_kb": 344
+    },
+    {
+      "repo": "SmartCRDT",
+      "workflows": [
+        "benchmark-regression.yml",
+        "benchmark.yml",
+        "benchmarks-ci.yml",
+        "cd-enhanced.yml",
+        "ci.yml",
+        "codeql.yml",
+        "deploy.yml",
+        "docker.yml",
+        "pr-validation.yml",
+        "release.yml",
+        "security-scan.yml",
+        "smoke-tests.yml"
+      ],
+      "pushed_at": "2026-12-07T09:11:40Z",
+      "size_kb": 7876
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-07T08:32:11Z",
+      "size_kb": 69
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-07T08:04:33Z",
+      "size_kb": 923
+    },
+    {
+      "repo": "quilt-swarm",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-07T04:12:02Z",
+      "size_kb": 3323
     },
     {
       "repo": "polln",
@@ -37639,34 +37667,6 @@
       ],
       "pushed_at": "2026-11-30T09:23:52Z",
       "size_kb": 2437
-    },
-    {
-      "repo": "SmartCRDT",
-      "workflows": [
-        "benchmark-regression.yml",
-        "benchmark.yml",
-        "benchmarks-ci.yml",
-        "cd-enhanced.yml",
-        "ci.yml",
-        "codeql.yml",
-        "deploy.yml",
-        "docker.yml",
-        "pr-validation.yml",
-        "release.yml",
-        "security-scan.yml",
-        "smoke-tests.yml"
-      ],
-      "pushed_at": "2026-11-30T09:13:41Z",
-      "size_kb": 7816
-    },
-    {
-      "repo": "webgpu-profiler",
-      "workflows": [
-        "ci-node.yml",
-        "ci.yml"
-      ],
-      "pushed_at": "2026-11-30T09:13:12Z",
-      "size_kb": 338
     },
     {
       "repo": "quilt-ai",
