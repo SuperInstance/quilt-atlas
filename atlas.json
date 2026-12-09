@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T18:20:49.104Z",
+  "generated_at_utc": "2026-12-09T11:17:12.531Z",
   "account": "SuperInstance",
   "total_repos": 5346,
   "pages_fetched": 54,
@@ -37483,8 +37483,24 @@
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-08T17:05:16Z",
-      "size_kb": 475
+      "pushed_at": "2026-12-09T02:41:24Z",
+      "size_kb": 451
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-08T18:45:47Z",
+      "size_kb": 73
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-08T18:20:50Z",
+      "size_kb": 1024
     },
     {
       "repo": "SuperInstance",
@@ -37509,22 +37525,6 @@
       ],
       "pushed_at": "2026-12-08T16:12:32Z",
       "size_kb": 6167
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-08T02:17:18Z",
-      "size_kb": 71
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-08T01:58:55Z",
-      "size_kb": 1023
     },
     {
       "repo": "webgpu-profiler",
