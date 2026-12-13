@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T09:33:25.495Z",
+  "generated_at_utc": "2026-12-13T04:24:51.728Z",
   "account": "SuperInstance",
   "total_repos": 5346,
   "pages_fetched": 54,
@@ -37477,51 +37477,12 @@
   },
   "top_motion": [
     {
-      "repo": "zero-poc",
+      "repo": "polln",
       "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
+        "ci.yml"
       ],
-      "pushed_at": "2026-12-12T04:34:35Z",
-      "size_kb": 455
-    },
-    {
-      "repo": "plato-portal",
-      "workflows": [
-        "auto-index.yml",
-        "ci.yml",
-        "deploy-docs.yml",
-        "pages.yml"
-      ],
-      "pushed_at": "2026-12-11T21:42:00Z",
-      "size_kb": 6456
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-11T15:22:33Z",
-      "size_kb": 78
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-11T15:03:53Z",
-      "size_kb": 1224
-    },
-    {
-      "repo": "CognitiveEngine",
-      "workflows": [
-        "ci.yml",
-        "docker.yml",
-        "release.yml"
-      ],
-      "pushed_at": "2026-12-11T07:33:00Z",
-      "size_kb": 891
+      "pushed_at": "2026-12-13T03:42:06Z",
+      "size_kb": 36259
     },
     {
       "repo": "SuperInstance",
@@ -37533,8 +37494,55 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-10T20:43:29Z",
-      "size_kb": 56946
+      "pushed_at": "2026-12-12T20:32:09Z",
+      "size_kb": 57486
+    },
+    {
+      "repo": "plato-portal",
+      "workflows": [
+        "auto-index.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml"
+      ],
+      "pushed_at": "2026-12-12T20:24:02Z",
+      "size_kb": 6600
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-12T20:12:37Z",
+      "size_kb": 456
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-12T09:45:24Z",
+      "size_kb": 81
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-12T09:33:26Z",
+      "size_kb": 1324
+    },
+    {
+      "repo": "CognitiveEngine",
+      "workflows": [
+        "ci.yml",
+        "docker.yml",
+        "release.yml"
+      ],
+      "pushed_at": "2026-12-11T07:33:00Z",
+      "size_kb": 891
     },
     {
       "repo": "webgpu-profiler",
@@ -37571,14 +37579,6 @@
       ],
       "pushed_at": "2026-12-07T04:12:02Z",
       "size_kb": 3323
-    },
-    {
-      "repo": "polln",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-06T03:41:54Z",
-      "size_kb": 36259
     },
     {
       "repo": "quilt-rag",
