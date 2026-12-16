@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-16T08:33:06.129Z",
+  "generated_at_utc": "2026-12-16T21:03:26.870Z",
   "account": "SuperInstance",
-  "total_repos": 5348,
+  "total_repos": 5349,
   "pages_fetched": 54,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2836,
+    "other": 2837,
     "fleet": 1621,
     "qthe": 466,
     "quilt": 321,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2836
+      "other": 2837
     },
     "description": {
       "fleet": 1209,
@@ -2704,6 +2704,7 @@
       "the-technician-courses",
       "thermal-budget",
       "thermodynamics",
+      "thor-night-programme",
       "thor-rom",
       "thought-amplifier",
       "tick-engine",
@@ -35922,6 +35923,12 @@
       "",
       "Rust"
     ],
+    "thor-night-programme": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
     "thor-rom": [
       "other",
       "none",
@@ -37491,26 +37498,14 @@
   },
   "top_motion": [
     {
-      "repo": "gen3d-thor",
-      "workflows": [],
-      "pushed_at": "2026-12-16T07:40:53Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "freefall-thor",
-      "workflows": [],
-      "pushed_at": "2026-12-16T07:05:27Z",
-      "size_kb": 35922
-    },
-    {
       "repo": "zero-poc",
       "workflows": [
         "react.yml",
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-16T05:16:06Z",
-      "size_kb": 459
+      "pushed_at": "2026-12-16T16:15:59Z",
+      "size_kb": 460
     },
     {
       "repo": "SuperInstance",
@@ -37522,8 +37517,8 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-16T01:01:29Z",
-      "size_kb": 59107
+      "pushed_at": "2026-12-16T15:55:21Z",
+      "size_kb": 59648
     },
     {
       "repo": "plato-portal",
@@ -37533,8 +37528,42 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-16T00:55:24Z",
-      "size_kb": 7032
+      "pushed_at": "2026-12-16T15:48:16Z",
+      "size_kb": 7176
+    },
+    {
+      "repo": "gen3d-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-16T10:17:26Z",
+      "size_kb": 16
+    },
+    {
+      "repo": "freefall-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-16T10:05:23Z",
+      "size_kb": 43
+    },
+    {
+      "repo": "thor-night-programme",
+      "workflows": [],
+      "pushed_at": "2026-12-16T10:05:20Z",
+      "size_kb": 23
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-16T08:42:32Z",
+      "size_kb": 91
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-16T08:33:07Z",
+      "size_kb": 1525
     },
     {
       "repo": "knowledge-vault-rs",
@@ -37544,22 +37573,6 @@
       ],
       "pushed_at": "2026-12-15T19:04:33Z",
       "size_kb": 101
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-15T14:09:10Z",
-      "size_kb": 88
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-15T13:55:59Z",
-      "size_kb": 1525
     },
     {
       "repo": "knowledge-vault",
@@ -37694,14 +37707,6 @@
       ],
       "pushed_at": "2026-11-30T09:59:44Z",
       "size_kb": 15447
-    },
-    {
-      "repo": "quilt-k3s",
-      "workflows": [
-        "chaos-ci.yml"
-      ],
-      "pushed_at": "2026-11-30T09:23:52Z",
-      "size_kb": 2437
     }
   ],
   "notes": [
