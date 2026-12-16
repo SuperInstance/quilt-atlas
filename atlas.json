@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-15T13:55:58.761Z",
+  "generated_at_utc": "2026-12-16T08:33:06.129Z",
   "account": "SuperInstance",
-  "total_repos": 5346,
+  "total_repos": 5348,
   "pages_fetched": 54,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2834,
+    "other": 2836,
     "fleet": 1621,
     "qthe": 466,
     "quilt": 321,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2834
+      "other": 2836
     },
     "description": {
       "fleet": 1209,
@@ -1114,6 +1114,7 @@
       "free-energy",
       "free-probability",
       "free-probability-c",
+      "freefall-thor",
       "frobenius-norm",
       "FrontendHub",
       "frontends",
@@ -1145,6 +1146,7 @@
       "gem-render-guardian",
       "gem-storage-guardian",
       "gen-llvm",
+      "gen3d-thor",
       "genetic-search",
       "GeoFlood",
       "geohash-encoder",
@@ -17470,6 +17472,12 @@
       "fleet",
       "Rust"
     ],
+    "freefall-thor": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
     "friendly-fox": [
       "fleet",
       "description",
@@ -17697,6 +17705,12 @@
       "none",
       "",
       ""
+    ],
+    "gen3d-thor": [
+      "other",
+      "none",
+      "",
+      "Python"
     ],
     "genetic-search": [
       "other",
@@ -37477,13 +37491,25 @@
   },
   "top_motion": [
     {
+      "repo": "gen3d-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-16T07:40:53Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "freefall-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-16T07:05:27Z",
+      "size_kb": 35922
+    },
+    {
       "repo": "zero-poc",
       "workflows": [
         "react.yml",
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-15T11:43:27Z",
+      "pushed_at": "2026-12-16T05:16:06Z",
       "size_kb": 459
     },
     {
@@ -37496,8 +37522,8 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-14T22:05:48Z",
-      "size_kb": 58564
+      "pushed_at": "2026-12-16T01:01:29Z",
+      "size_kb": 59107
     },
     {
       "repo": "plato-portal",
@@ -37507,8 +37533,33 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-14T21:57:59Z",
-      "size_kb": 6888
+      "pushed_at": "2026-12-16T00:55:24Z",
+      "size_kb": 7032
+    },
+    {
+      "repo": "knowledge-vault-rs",
+      "workflows": [
+        "ci.yml",
+        "security.yml"
+      ],
+      "pushed_at": "2026-12-15T19:04:33Z",
+      "size_kb": 101
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-15T14:09:10Z",
+      "size_kb": 88
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-15T13:55:59Z",
+      "size_kb": 1525
     },
     {
       "repo": "knowledge-vault",
@@ -37517,22 +37568,6 @@
       ],
       "pushed_at": "2026-12-14T20:14:32Z",
       "size_kb": 70
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-14T14:29:11Z",
-      "size_kb": 86
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-14T14:01:10Z",
-      "size_kb": 1425
     },
     {
       "repo": "webgpu-profiler",
@@ -37667,30 +37702,6 @@
       ],
       "pushed_at": "2026-11-30T09:23:52Z",
       "size_kb": 2437
-    },
-    {
-      "repo": "quilt-ai",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-11-30T04:45:31Z",
-      "size_kb": 119
-    },
-    {
-      "repo": "SuperInstance-papers",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-11-29T19:53:14Z",
-      "size_kb": 33052
-    },
-    {
-      "repo": "PersonalLog",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-11-27T08:54:25Z",
-      "size_kb": 10994
     }
   ],
   "notes": [
