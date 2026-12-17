@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T05:50:45.616Z",
+  "generated_at_utc": "2026-12-17T13:00:54.864Z",
   "account": "SuperInstance",
   "total_repos": 5349,
   "pages_fetched": 54,
@@ -37498,48 +37498,6 @@
   },
   "top_motion": [
     {
-      "repo": "quilt-elf",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-17T04:33:41Z",
-      "size_kb": 2870
-    },
-    {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-12-17T03:19:26Z",
-      "size_kb": 461
-    },
-    {
-      "repo": "quilt-nomad",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-17T01:33:39Z",
-      "size_kb": 2941
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-16T21:13:33Z",
-      "size_kb": 93
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-16T21:03:28Z",
-      "size_kb": 1625
-    },
-    {
       "repo": "SuperInstance",
       "workflows": [
         "auto-index.yml",
@@ -37549,8 +37507,8 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-16T15:55:21Z",
-      "size_kb": 59648
+      "pushed_at": "2026-12-17T11:34:14Z",
+      "size_kb": 60188
     },
     {
       "repo": "plato-portal",
@@ -37560,8 +37518,50 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-16T15:48:16Z",
-      "size_kb": 7176
+      "pushed_at": "2026-12-17T11:27:02Z",
+      "size_kb": 7320
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-17T10:25:25Z",
+      "size_kb": 462
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-17T06:06:37Z",
+      "size_kb": 93
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-17T05:50:46Z",
+      "size_kb": 1626
+    },
+    {
+      "repo": "quilt-elf",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-17T04:33:41Z",
+      "size_kb": 2870
+    },
+    {
+      "repo": "quilt-nomad",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-17T01:33:39Z",
+      "size_kb": 2941
     },
     {
       "repo": "gen3d-thor",
