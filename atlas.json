@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T13:00:54.864Z",
+  "generated_at_utc": "2026-12-17T22:04:23.216Z",
   "account": "SuperInstance",
   "total_repos": 5349,
   "pages_fetched": 54,
@@ -37498,6 +37498,40 @@
   },
   "top_motion": [
     {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-17T21:05:00Z",
+      "size_kb": 463
+    },
+    {
+      "repo": "quilt-rag",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-17T16:23:55Z",
+      "size_kb": 7150
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-17T13:26:12Z",
+      "size_kb": 95
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-17T13:00:56Z",
+      "size_kb": 1725
+    },
+    {
       "repo": "SuperInstance",
       "workflows": [
         "auto-index.yml",
@@ -37520,32 +37554,6 @@
       ],
       "pushed_at": "2026-12-17T11:27:02Z",
       "size_kb": 7320
-    },
-    {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-12-17T10:25:25Z",
-      "size_kb": 462
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-17T06:06:37Z",
-      "size_kb": 93
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-17T05:50:46Z",
-      "size_kb": 1626
     },
     {
       "repo": "quilt-elf",
@@ -37651,14 +37659,6 @@
       ],
       "pushed_at": "2026-12-11T07:33:00Z",
       "size_kb": 891
-    },
-    {
-      "repo": "quilt-rag",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-03T16:25:16Z",
-      "size_kb": 7149
     },
     {
       "repo": "quilt-pincher",
