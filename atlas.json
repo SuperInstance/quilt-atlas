@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T12:43:03.509Z",
+  "generated_at_utc": "2026-12-18T21:59:00.517Z",
   "account": "SuperInstance",
   "total_repos": 5349,
   "pages_fetched": 54,
@@ -37504,8 +37504,24 @@
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-18T12:29:36Z",
-      "size_kb": 465
+      "pushed_at": "2026-12-18T21:49:56Z",
+      "size_kb": 466
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-18T12:59:57Z",
+      "size_kb": 58
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-18T12:43:04Z",
+      "size_kb": 1827
     },
     {
       "repo": "SuperInstance",
@@ -37548,22 +37564,6 @@
       ],
       "pushed_at": "2026-12-18T07:33:33Z",
       "size_kb": 938
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-18T05:36:52Z",
-      "size_kb": 56
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-18T05:19:37Z",
-      "size_kb": 1826
     },
     {
       "repo": "quilt-rag",
