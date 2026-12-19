@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-19T17:01:44.694Z",
+  "generated_at_utc": "2026-12-19T21:15:27.620Z",
   "account": "SuperInstance",
-  "total_repos": 5350,
+  "total_repos": 5351,
   "pages_fetched": 54,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
     "other": 2838,
-    "fleet": 1621,
+    "fleet": 1622,
     "qthe": 466,
     "quilt": 321,
     "jev": 60,
@@ -19,7 +19,7 @@
       "other": 2838
     },
     "description": {
-      "fleet": 1209,
+      "fleet": 1210,
       "qthe": 431,
       "quilt": 55,
       "jev": 30,
@@ -4192,6 +4192,7 @@
       "platoclaw",
       "playerlog-agent",
       "plugin-dashboard",
+      "pm-ar",
       "poly-gan-shipyard",
       "polychora",
       "polyformalism-a2a-js",
@@ -27266,6 +27267,12 @@
       "",
       "Python"
     ],
+    "pm-ar": [
+      "fleet",
+      "description",
+      "agent",
+      ""
+    ],
     "podiumjs-rocks": [
       "other",
       "none",
@@ -37507,8 +37514,8 @@
     {
       "repo": "agent-inbox",
       "workflows": [],
-      "pushed_at": "2026-12-19T16:03:02Z",
-      "size_kb": 115206
+      "pushed_at": "2026-12-19T21:13:45Z",
+      "size_kb": 115220
     },
     {
       "repo": "zero-poc",
@@ -37517,8 +37524,22 @@
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-19T12:41:07Z",
-      "size_kb": 469
+      "pushed_at": "2026-12-19T20:27:46Z",
+      "size_kb": 470
+    },
+    {
+      "repo": "pm-ar",
+      "workflows": [],
+      "pushed_at": "2026-12-19T19:43:24Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-19T17:01:45Z",
+      "size_kb": 2027
     },
     {
       "repo": "gitpp-oracle",
@@ -37527,14 +37548,6 @@
       ],
       "pushed_at": "2026-12-19T12:30:05Z",
       "size_kb": 61
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-19T12:00:48Z",
-      "size_kb": 2026
     },
     {
       "repo": "SuperInstance",
@@ -37701,14 +37714,6 @@
       "workflows": [],
       "pushed_at": "2026-12-01T21:01:40Z",
       "size_kb": 3
-    },
-    {
-      "repo": "model-registry-archive",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-01T00:27:56Z",
-      "size_kb": 38
     }
   ],
   "notes": [
