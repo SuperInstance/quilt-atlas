@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T05:08:10.492Z",
+  "generated_at_utc": "2026-12-19T12:00:47.035Z",
   "account": "SuperInstance",
   "total_repos": 5350,
   "pages_fetched": 54,
@@ -37505,44 +37505,6 @@
   },
   "top_motion": [
     {
-      "repo": "neon-brass-thor",
-      "workflows": [],
-      "pushed_at": "2026-12-19T05:07:00Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "agent-inbox",
-      "workflows": [],
-      "pushed_at": "2026-12-19T04:56:29Z",
-      "size_kb": 115133
-    },
-    {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-12-19T01:08:12Z",
-      "size_kb": 467
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-18T22:10:27Z",
-      "size_kb": 58
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-18T21:59:01Z",
-      "size_kb": 1926
-    },
-    {
       "repo": "SuperInstance",
       "workflows": [
         "auto-index.yml",
@@ -37552,8 +37514,8 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-18T11:02:57Z",
-      "size_kb": 60728
+      "pushed_at": "2026-12-19T10:34:17Z",
+      "size_kb": 61269
     },
     {
       "repo": "plato-portal",
@@ -37563,8 +37525,46 @@
         "deploy-docs.yml",
         "pages.yml"
       ],
-      "pushed_at": "2026-12-18T10:56:43Z",
-      "size_kb": 7464
+      "pushed_at": "2026-12-19T10:27:52Z",
+      "size_kb": 7609
+    },
+    {
+      "repo": "agent-inbox",
+      "workflows": [],
+      "pushed_at": "2026-12-19T07:53:12Z",
+      "size_kb": 115206
+    },
+    {
+      "repo": "neon-brass-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-19T06:46:16Z",
+      "size_kb": 188
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-19T06:21:07Z",
+      "size_kb": 469
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-19T05:27:19Z",
+      "size_kb": 58
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-19T05:08:11Z",
+      "size_kb": 1927
     },
     {
       "repo": "holonomy-consensus",
