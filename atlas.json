@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-18T21:59:00.517Z",
+  "generated_at_utc": "2026-12-19T05:08:10.492Z",
   "account": "SuperInstance",
-  "total_repos": 5349,
+  "total_repos": 5350,
   "pages_fetched": 54,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2837,
+    "other": 2838,
     "fleet": 1621,
     "qthe": 466,
     "quilt": 321,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2837
+      "other": 2838
     },
     "description": {
       "fleet": 1209,
@@ -1812,6 +1812,7 @@
       "negative-space-interpolator",
       "negative-space-testing",
       "negctl",
+      "neon-brass-thor",
       "network-flow",
       "network-science",
       "neural-conservation",
@@ -23989,6 +23990,12 @@
       "",
       "JavaScript"
     ],
+    "neon-brass-thor": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
     "nerve-agent": [
       "fleet",
       "description",
@@ -37498,21 +37505,33 @@
   },
   "top_motion": [
     {
+      "repo": "neon-brass-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-19T05:07:00Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "agent-inbox",
+      "workflows": [],
+      "pushed_at": "2026-12-19T04:56:29Z",
+      "size_kb": 115133
+    },
+    {
       "repo": "zero-poc",
       "workflows": [
         "react.yml",
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-18T21:49:56Z",
-      "size_kb": 466
+      "pushed_at": "2026-12-19T01:08:12Z",
+      "size_kb": 467
     },
     {
       "repo": "gitpp-oracle",
       "workflows": [
         "oracle.yml"
       ],
-      "pushed_at": "2026-12-18T12:59:57Z",
+      "pushed_at": "2026-12-18T22:10:27Z",
       "size_kb": 58
     },
     {
@@ -37520,8 +37539,8 @@
       "workflows": [
         "atlas.yml"
       ],
-      "pushed_at": "2026-12-18T12:43:04Z",
-      "size_kb": 1827
+      "pushed_at": "2026-12-18T21:59:01Z",
+      "size_kb": 1926
     },
     {
       "repo": "SuperInstance",
@@ -37690,22 +37709,6 @@
       ],
       "pushed_at": "2026-12-01T00:27:56Z",
       "size_kb": 38
-    },
-    {
-      "repo": "hwscan",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-11-30T20:14:53Z",
-      "size_kb": 38
-    },
-    {
-      "repo": "quilt-cloudflare",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-11-30T12:46:14Z",
-      "size_kb": 3508
     }
   ],
   "notes": [
