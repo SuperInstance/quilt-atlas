@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T17:19:32.443Z",
+  "generated_at_utc": "2026-12-20T21:34:46.750Z",
   "account": "SuperInstance",
   "total_repos": 5352,
   "pages_fetched": 54,
@@ -37521,20 +37521,14 @@
     {
       "repo": "neon-brass-thor",
       "workflows": [],
-      "pushed_at": "2026-12-20T17:10:22Z",
-      "size_kb": 1501
+      "pushed_at": "2026-12-20T21:08:28Z",
+      "size_kb": 1565
     },
     {
       "repo": "agent-inbox",
       "workflows": [],
-      "pushed_at": "2026-12-20T16:38:48Z",
-      "size_kb": 114985
-    },
-    {
-      "repo": "pm-ar",
-      "workflows": [],
-      "pushed_at": "2026-12-20T15:20:02Z",
-      "size_kb": 205
+      "pushed_at": "2026-12-20T21:00:37Z",
+      "size_kb": 115012
     },
     {
       "repo": "zero-poc",
@@ -37543,8 +37537,22 @@
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-20T14:53:49Z",
-      "size_kb": 473
+      "pushed_at": "2026-12-20T19:13:36Z",
+      "size_kb": 474
+    },
+    {
+      "repo": "pm-ar",
+      "workflows": [],
+      "pushed_at": "2026-12-20T19:02:00Z",
+      "size_kb": 227
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-20T17:19:33Z",
+      "size_kb": 2228
     },
     {
       "repo": "gitpp-oracle",
@@ -37553,14 +37561,6 @@
       ],
       "pushed_at": "2026-12-20T12:36:50Z",
       "size_kb": 63
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-20T12:11:06Z",
-      "size_kb": 2227
     },
     {
       "repo": "SuperInstance",
