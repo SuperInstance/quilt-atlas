@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T12:11:05.042Z",
+  "generated_at_utc": "2026-12-20T17:19:32.443Z",
   "account": "SuperInstance",
   "total_repos": 5352,
   "pages_fetched": 54,
@@ -37521,8 +37521,46 @@
     {
       "repo": "neon-brass-thor",
       "workflows": [],
-      "pushed_at": "2026-12-20T12:08:17Z",
-      "size_kb": 1361
+      "pushed_at": "2026-12-20T17:10:22Z",
+      "size_kb": 1501
+    },
+    {
+      "repo": "agent-inbox",
+      "workflows": [],
+      "pushed_at": "2026-12-20T16:38:48Z",
+      "size_kb": 114985
+    },
+    {
+      "repo": "pm-ar",
+      "workflows": [],
+      "pushed_at": "2026-12-20T15:20:02Z",
+      "size_kb": 205
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-20T14:53:49Z",
+      "size_kb": 473
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-20T12:36:50Z",
+      "size_kb": 63
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-20T12:11:06Z",
+      "size_kb": 2227
     },
     {
       "repo": "SuperInstance",
@@ -37549,50 +37587,12 @@
       "size_kb": 7754
     },
     {
-      "repo": "agent-inbox",
-      "workflows": [],
-      "pushed_at": "2026-12-20T09:34:24Z",
-      "size_kb": 115492
-    },
-    {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-12-20T08:40:41Z",
-      "size_kb": 473
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-20T05:17:02Z",
-      "size_kb": 61
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-20T04:57:14Z",
-      "size_kb": 2128
-    },
-    {
       "repo": "polln",
       "workflows": [
         "ci.yml"
       ],
       "pushed_at": "2026-12-20T03:42:22Z",
       "size_kb": 36522
-    },
-    {
-      "repo": "pm-ar",
-      "workflows": [],
-      "pushed_at": "2026-12-20T01:59:20Z",
-      "size_kb": 107
     },
     {
       "repo": "neon-brass",
