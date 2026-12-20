@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-19T21:15:27.620Z",
+  "generated_at_utc": "2026-12-20T04:57:13.625Z",
   "account": "SuperInstance",
-  "total_repos": 5351,
+  "total_repos": 5352,
   "pages_fetched": 54,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2838,
+    "other": 2839,
     "fleet": 1622,
     "qthe": 466,
     "quilt": 321,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2838
+      "other": 2839
     },
     "description": {
       "fleet": 1210,
@@ -1812,6 +1812,7 @@
       "negative-space-interpolator",
       "negative-space-testing",
       "negctl",
+      "neon-brass",
       "neon-brass-thor",
       "network-flow",
       "network-science",
@@ -23991,6 +23992,12 @@
       "",
       "JavaScript"
     ],
+    "neon-brass": [
+      "other",
+      "none",
+      "",
+      ""
+    ],
     "neon-brass-thor": [
       "other",
       "none",
@@ -27271,7 +27278,7 @@
       "fleet",
       "description",
       "agent",
-      ""
+      "Python"
     ],
     "podiumjs-rocks": [
       "other",
@@ -37512,10 +37519,24 @@
   },
   "top_motion": [
     {
+      "repo": "neon-brass-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-20T04:41:49Z",
+      "size_kb": 1011
+    },
+    {
       "repo": "agent-inbox",
       "workflows": [],
-      "pushed_at": "2026-12-19T21:13:45Z",
-      "size_kb": 115220
+      "pushed_at": "2026-12-20T04:37:28Z",
+      "size_kb": 115275
+    },
+    {
+      "repo": "polln",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-20T03:42:22Z",
+      "size_kb": 36522
     },
     {
       "repo": "zero-poc",
@@ -37524,30 +37545,41 @@
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-19T20:27:46Z",
-      "size_kb": 470
+      "pushed_at": "2026-12-20T02:15:16Z",
+      "size_kb": 472
     },
     {
       "repo": "pm-ar",
       "workflows": [],
-      "pushed_at": "2026-12-19T19:43:24Z",
-      "size_kb": 0
+      "pushed_at": "2026-12-20T01:59:20Z",
+      "size_kb": 107
     },
     {
-      "repo": "quilt-atlas",
+      "repo": "neon-brass",
       "workflows": [
-        "atlas.yml"
+        "desktop.yml",
+        "online.yml",
+        "release.yml",
+        "web.yml"
       ],
-      "pushed_at": "2026-12-19T17:01:45Z",
-      "size_kb": 2027
+      "pushed_at": "2026-12-20T01:32:41Z",
+      "size_kb": 175270
     },
     {
       "repo": "gitpp-oracle",
       "workflows": [
         "oracle.yml"
       ],
-      "pushed_at": "2026-12-19T12:30:05Z",
+      "pushed_at": "2026-12-19T21:28:47Z",
       "size_kb": 61
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-19T21:15:28Z",
+      "size_kb": 2127
     },
     {
       "repo": "SuperInstance",
@@ -37572,12 +37604,6 @@
       ],
       "pushed_at": "2026-12-19T10:27:52Z",
       "size_kb": 7609
-    },
-    {
-      "repo": "neon-brass-thor",
-      "workflows": [],
-      "pushed_at": "2026-12-19T06:46:16Z",
-      "size_kb": 188
     },
     {
       "repo": "holonomy-consensus",
@@ -37693,14 +37719,6 @@
       "size_kb": 3323
     },
     {
-      "repo": "polln",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-13T03:42:06Z",
-      "size_kb": 36390
-    },
-    {
       "repo": "quilt-pincher",
       "workflows": [
         "ci.yml",
@@ -37708,12 +37726,6 @@
       ],
       "pushed_at": "2026-12-03T03:52:19Z",
       "size_kb": 3036
-    },
-    {
-      "repo": "Yard-project",
-      "workflows": [],
-      "pushed_at": "2026-12-01T21:01:40Z",
-      "size_kb": 3
     }
   ],
   "notes": [
