@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T00:31:47.778Z",
+  "generated_at_utc": "2026-12-22T13:58:06.966Z",
   "account": "SuperInstance",
   "total_repos": 5353,
   "pages_fetched": 54,
@@ -37526,20 +37526,90 @@
   },
   "top_motion": [
     {
+      "repo": "neon-brass-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-22T13:43:53Z",
+      "size_kb": 3349
+    },
+    {
+      "repo": "agent-inbox",
+      "workflows": [],
+      "pushed_at": "2026-12-22T12:59:23Z",
+      "size_kb": 115302
+    },
+    {
+      "repo": "SuperInstance",
+      "workflows": [
+        "auto-index.yml",
+        "canon-generate.yml",
+        "canon-lint.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml"
+      ],
+      "pushed_at": "2026-12-22T12:32:03Z",
+      "size_kb": 63137
+    },
+    {
+      "repo": "plato-portal",
+      "workflows": [
+        "auto-index.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml"
+      ],
+      "pushed_at": "2026-12-22T12:24:16Z",
+      "size_kb": 8043
+    },
+    {
+      "repo": "AI-Writings",
+      "workflows": [
+        "bruno-adr.yml",
+        "ci.yml",
+        "corpus-guard.yml",
+        "corpus.yml",
+        "landing-page.yml",
+        "probe-aiw-vault.yml",
+        "publish-jev-client.yml",
+        "publish-jev-core.yml",
+        "publish-jev-decide.yml",
+        "recorder-selftest.yml",
+        "snowball-rsi-gan.yml"
+      ],
+      "pushed_at": "2026-12-22T07:37:36Z",
+      "size_kb": 3794782
+    },
+    {
       "repo": "zero-poc",
       "workflows": [
         "react.yml",
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-22T00:21:50Z",
-      "size_kb": 477
+      "pushed_at": "2026-12-22T06:58:33Z",
+      "size_kb": 479
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-22T00:47:58Z",
+      "size_kb": 66
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-22T00:31:48Z",
+      "size_kb": 2529
     },
     {
       "repo": "vera",
       "workflows": [],
       "pushed_at": "2026-12-21T23:58:06Z",
-      "size_kb": 162
+      "size_kb": 254
     },
     {
       "repo": "quilt-cloudflare",
@@ -37641,61 +37711,6 @@
       "workflows": [],
       "pushed_at": "2026-12-21T23:18:03Z",
       "size_kb": 3122
-    },
-    {
-      "repo": "quilt-chapel",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:18:03Z",
-      "size_kb": 3243
-    },
-    {
-      "repo": "quilt-rust",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-21T23:08:50Z",
-      "size_kb": 1327
-    },
-    {
-      "repo": "quilt-mhs",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:08:50Z",
-      "size_kb": 236
-    },
-    {
-      "repo": "quilt-jetson",
-      "workflows": [
-        "ci-trigger-guard.yml",
-        "ci.yml",
-        "release.yml"
-      ],
-      "pushed_at": "2026-12-21T23:08:50Z",
-      "size_kb": 3125
-    },
-    {
-      "repo": "quilt-swarm",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-21T23:08:48Z",
-      "size_kb": 3417
-    },
-    {
-      "repo": "quilt-k3s",
-      "workflows": [
-        "chaos-ci.yml"
-      ],
-      "pushed_at": "2026-12-21T23:08:48Z",
-      "size_kb": 2442
-    },
-    {
-      "repo": "quilt-fleet",
-      "workflows": [
-        "ci.yml",
-        "release.yml"
-      ],
-      "pushed_at": "2026-12-21T23:08:48Z",
-      "size_kb": 3112
     }
   ],
   "notes": [
