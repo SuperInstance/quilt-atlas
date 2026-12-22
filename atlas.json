@@ -1,27 +1,27 @@
 {
-  "generated_at_utc": "2026-12-22T13:58:06.966Z",
+  "generated_at_utc": "2026-12-22T23:03:44.643Z",
   "account": "SuperInstance",
-  "total_repos": 5353,
+  "total_repos": 5357,
   "pages_fetched": 54,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2840,
-    "fleet": 1622,
+    "other": 2842,
+    "fleet": 1623,
     "qthe": 466,
-    "quilt": 321,
+    "quilt": 322,
     "jev": 60,
     "latent": 19,
     "moth": 25
   },
   "families_by_stage": {
     "none": {
-      "other": 2840
+      "other": 2842
     },
     "description": {
-      "fleet": 1210,
+      "fleet": 1211,
       "qthe": 431,
-      "quilt": 55,
+      "quilt": 56,
       "jev": 30,
       "latent": 6,
       "moth": 3
@@ -2298,6 +2298,7 @@
       "reg-alloc",
       "regime-detection",
       "reinforcement-grid",
+      "relam",
       "relativity",
       "renormalization",
       "renormalization-learning-rs",
@@ -2798,6 +2799,7 @@
       "vector-search",
       "venue-personality",
       "vera",
+      "vera-native",
       "vessel",
       "vessel-agent-system",
       "vessel-bridge",
@@ -4192,6 +4194,7 @@
       "plato-voice",
       "plato-workflow",
       "platoclaw",
+      "platos_engine",
       "playerlog-agent",
       "plugin-dashboard",
       "pm-ar",
@@ -5291,7 +5294,8 @@
       "typesafe-quilts",
       "urban-transportation-system",
       "what-is-the-quilt",
-      "whole-house-quilt"
+      "whole-house-quilt",
+      "zword-research"
     ],
     "jev": [
       "api-orchestra",
@@ -27221,6 +27225,12 @@
       "",
       "TypeScript"
     ],
+    "platos_engine": [
+      "fleet",
+      "description",
+      "agent",
+      "Python"
+    ],
     "player-widget": [
       "other",
       "none",
@@ -30040,6 +30050,12 @@
       "none",
       "",
       "Rust"
+    ],
+    "relam": [
+      "other",
+      "none",
+      "",
+      "Python"
     ],
     "relativity": [
       "other",
@@ -36663,7 +36679,13 @@
       "other",
       "none",
       "",
-      "Rust"
+      "Python"
+    ],
+    "vera-native": [
+      "other",
+      "none",
+      "",
+      "Python"
     ],
     "vessel": [
       "other",
@@ -37522,20 +37544,151 @@
       "none",
       "",
       ""
+    ],
+    "zword-research": [
+      "quilt",
+      "description",
+      "quilt",
+      "JavaScript"
     ]
   },
   "top_motion": [
     {
-      "repo": "neon-brass-thor",
+      "repo": "pincher",
+      "workflows": [
+        "agent-workflow.yml",
+        "agent_activation.yml",
+        "ci.yml",
+        "publish_nail.yml",
+        "release.yml"
+      ],
+      "pushed_at": "2026-12-22T22:58:34Z",
+      "size_kb": 1618
+    },
+    {
+      "repo": "relam",
       "workflows": [],
-      "pushed_at": "2026-12-22T13:43:53Z",
-      "size_kb": 3349
+      "pushed_at": "2026-12-22T22:51:46Z",
+      "size_kb": 650
     },
     {
       "repo": "agent-inbox",
+      "workflows": [
+        "replay-disputant.yml"
+      ],
+      "pushed_at": "2026-12-22T22:45:08Z",
+      "size_kb": 128376
+    },
+    {
+      "repo": "neon-brass-thor",
       "workflows": [],
-      "pushed_at": "2026-12-22T12:59:23Z",
-      "size_kb": 115302
+      "pushed_at": "2026-12-22T22:43:50Z",
+      "size_kb": 3081
+    },
+    {
+      "repo": "vera",
+      "workflows": [],
+      "pushed_at": "2026-12-22T22:19:40Z",
+      "size_kb": 451
+    },
+    {
+      "repo": "quilt-canvas",
+      "workflows": [],
+      "pushed_at": "2026-12-22T21:09:54Z",
+      "size_kb": 27
+    },
+    {
+      "repo": "cudaclaw",
+      "workflows": [
+        "ci-rust-python.yml",
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-22T21:09:51Z",
+      "size_kb": 774
+    },
+    {
+      "repo": "SmartCRDT",
+      "workflows": [
+        "benchmark-regression.yml",
+        "benchmark.yml",
+        "benchmarks-ci.yml",
+        "cd-enhanced.yml",
+        "ci.yml",
+        "codeql.yml",
+        "deploy.yml",
+        "docker.yml",
+        "pr-validation.yml",
+        "release.yml",
+        "security-scan.yml",
+        "smoke-tests.yml"
+      ],
+      "pushed_at": "2026-12-22T21:09:43Z",
+      "size_kb": 7883
+    },
+    {
+      "repo": "constraint-theory-core",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-22T21:09:39Z",
+      "size_kb": 139082
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-22T20:46:24Z",
+      "size_kb": 480
+    },
+    {
+      "repo": "platos_engine",
+      "workflows": [],
+      "pushed_at": "2026-12-22T20:42:55Z",
+      "size_kb": 29
+    },
+    {
+      "repo": "zword-research",
+      "workflows": [
+        "verify.yml"
+      ],
+      "pushed_at": "2026-12-22T20:08:03Z",
+      "size_kb": 26616
+    },
+    {
+      "repo": "knowledge-vault-rs",
+      "workflows": [
+        "ci.yml",
+        "security.yml"
+      ],
+      "pushed_at": "2026-12-22T19:04:33Z",
+      "size_kb": 104
+    },
+    {
+      "repo": "quilt-k3s",
+      "workflows": [
+        "chaos-ci.yml"
+      ],
+      "pushed_at": "2026-12-22T14:23:20Z",
+      "size_kb": 2447
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-22T14:20:16Z",
+      "size_kb": 69
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-22T13:58:08Z",
+      "size_kb": 2628
     },
     {
       "repo": "SuperInstance",
@@ -37580,38 +37733,6 @@
       "size_kb": 3794782
     },
     {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-12-22T06:58:33Z",
-      "size_kb": 479
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-22T00:47:58Z",
-      "size_kb": 66
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-22T00:31:48Z",
-      "size_kb": 2529
-    },
-    {
-      "repo": "vera",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:58:06Z",
-      "size_kb": 254
-    },
-    {
       "repo": "quilt-cloudflare",
       "workflows": [
         "ci.yml"
@@ -37636,81 +37757,16 @@
       "size_kb": 125
     },
     {
+      "repo": "vera-native",
+      "workflows": [],
+      "pushed_at": "2026-12-21T23:18:21Z",
+      "size_kb": 86
+    },
+    {
       "repo": "quilt-tutor",
       "workflows": [],
       "pushed_at": "2026-12-21T23:18:10Z",
       "size_kb": 2857
-    },
-    {
-      "repo": "quilt-swift",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:18:08Z",
-      "size_kb": 2666
-    },
-    {
-      "repo": "quilt-radio-orchestrator",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:18:08Z",
-      "size_kb": 42
-    },
-    {
-      "repo": "quilt-pydantic-ai",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:18:08Z",
-      "size_kb": 2542
-    },
-    {
-      "repo": "quilt-pincher",
-      "workflows": [
-        "ci.yml",
-        "publish.yml"
-      ],
-      "pushed_at": "2026-12-21T23:18:08Z",
-      "size_kb": 3041
-    },
-    {
-      "repo": "quilt-nomad",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-21T23:18:08Z",
-      "size_kb": 2946
-    },
-    {
-      "repo": "quilt-mojo",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:18:06Z",
-      "size_kb": 2854
-    },
-    {
-      "repo": "quilt-metal",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:18:06Z",
-      "size_kb": 3258
-    },
-    {
-      "repo": "quilt-julia",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:18:06Z",
-      "size_kb": 2957
-    },
-    {
-      "repo": "quilt-csharp",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:18:05Z",
-      "size_kb": 2697
-    },
-    {
-      "repo": "quilt-cpp",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:18:03Z",
-      "size_kb": 3205
-    },
-    {
-      "repo": "quilt-cobol",
-      "workflows": [],
-      "pushed_at": "2026-12-21T23:18:03Z",
-      "size_kb": 3122
     }
   ],
   "notes": [
