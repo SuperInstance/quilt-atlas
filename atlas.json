@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T05:58:31.725Z",
+  "generated_at_utc": "2026-12-23T13:45:29.383Z",
   "account": "SuperInstance",
   "total_repos": 5361,
   "pages_fetched": 54,
@@ -37582,32 +37582,48 @@
   },
   "top_motion": [
     {
-      "repo": "agent-inbox",
-      "workflows": [
-        "replay-disputant.yml"
-      ],
-      "pushed_at": "2026-12-23T05:47:46Z",
-      "size_kb": 124993
+      "repo": "relam",
+      "workflows": [],
+      "pushed_at": "2026-12-23T13:27:39Z",
+      "size_kb": 666
     },
     {
       "repo": "neon-brass-thor",
       "workflows": [],
-      "pushed_at": "2026-12-23T05:42:43Z",
-      "size_kb": 3940
+      "pushed_at": "2026-12-23T13:21:28Z",
+      "size_kb": 4112
     },
     {
-      "repo": "relam",
-      "workflows": [],
-      "pushed_at": "2026-12-23T01:40:14Z",
-      "size_kb": 666
-    },
-    {
-      "repo": "transition-channel",
+      "repo": "agent-inbox",
       "workflows": [
-        "ci.yml"
+        "replay-disputant.yml"
       ],
-      "pushed_at": "2026-12-23T01:36:34Z",
-      "size_kb": 11
+      "pushed_at": "2026-12-23T13:18:05Z",
+      "size_kb": 135760
+    },
+    {
+      "repo": "SuperInstance",
+      "workflows": [
+        "auto-index.yml",
+        "canon-generate.yml",
+        "canon-lint.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml"
+      ],
+      "pushed_at": "2026-12-23T12:05:58Z",
+      "size_kb": 63678
+    },
+    {
+      "repo": "plato-portal",
+      "workflows": [
+        "auto-index.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml"
+      ],
+      "pushed_at": "2026-12-23T11:59:24Z",
+      "size_kb": 8190
     },
     {
       "repo": "zero-poc",
@@ -37616,8 +37632,32 @@
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-23T01:13:07Z",
-      "size_kb": 480
+      "pushed_at": "2026-12-23T07:22:25Z",
+      "size_kb": 481
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-23T06:15:15Z",
+      "size_kb": 69
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-23T05:58:32Z",
+      "size_kb": 2730
+    },
+    {
+      "repo": "transition-channel",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-23T01:36:34Z",
+      "size_kb": 11
     },
     {
       "repo": "SmartCRDT",
@@ -37663,14 +37703,6 @@
       "size_kb": 39
     },
     {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-22T23:17:40Z",
-      "size_kb": 69
-    },
-    {
       "repo": "cudaclaw",
       "workflows": [
         "ci-rust-python.yml",
@@ -37678,14 +37710,6 @@
       ],
       "pushed_at": "2026-12-22T23:14:45Z",
       "size_kb": 835
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-22T23:03:45Z",
-      "size_kb": 2631
     },
     {
       "repo": "pincher",
@@ -37743,30 +37767,6 @@
       ],
       "pushed_at": "2026-12-22T14:23:20Z",
       "size_kb": 2447
-    },
-    {
-      "repo": "SuperInstance",
-      "workflows": [
-        "auto-index.yml",
-        "canon-generate.yml",
-        "canon-lint.yml",
-        "ci.yml",
-        "deploy-docs.yml",
-        "pages.yml"
-      ],
-      "pushed_at": "2026-12-22T12:32:03Z",
-      "size_kb": 63137
-    },
-    {
-      "repo": "plato-portal",
-      "workflows": [
-        "auto-index.yml",
-        "ci.yml",
-        "deploy-docs.yml",
-        "pages.yml"
-      ],
-      "pushed_at": "2026-12-22T12:24:16Z",
-      "size_kb": 8043
     },
     {
       "repo": "AI-Writings",
