@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T13:45:29.383Z",
+  "generated_at_utc": "2026-12-23T22:55:00.312Z",
   "account": "SuperInstance",
   "total_repos": 5361,
   "pages_fetched": 54,
@@ -37582,24 +37582,50 @@
   },
   "top_motion": [
     {
-      "repo": "relam",
-      "workflows": [],
-      "pushed_at": "2026-12-23T13:27:39Z",
-      "size_kb": 666
-    },
-    {
-      "repo": "neon-brass-thor",
-      "workflows": [],
-      "pushed_at": "2026-12-23T13:21:28Z",
-      "size_kb": 4112
-    },
-    {
       "repo": "agent-inbox",
       "workflows": [
         "replay-disputant.yml"
       ],
-      "pushed_at": "2026-12-23T13:18:05Z",
-      "size_kb": 135760
+      "pushed_at": "2026-12-23T22:45:13Z",
+      "size_kb": 127441
+    },
+    {
+      "repo": "relam",
+      "workflows": [],
+      "pushed_at": "2026-12-23T22:25:09Z",
+      "size_kb": 695
+    },
+    {
+      "repo": "neon-brass-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-23T21:26:10Z",
+      "size_kb": 4765
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-23T20:44:35Z",
+      "size_kb": 483
+    },
+    {
+      "repo": "gitpp-oracle",
+      "workflows": [
+        "oracle.yml"
+      ],
+      "pushed_at": "2026-12-23T14:03:53Z",
+      "size_kb": 72
+    },
+    {
+      "repo": "quilt-atlas",
+      "workflows": [
+        "atlas.yml"
+      ],
+      "pushed_at": "2026-12-23T13:45:31Z",
+      "size_kb": 2731
     },
     {
       "repo": "SuperInstance",
@@ -37624,32 +37650,6 @@
       ],
       "pushed_at": "2026-12-23T11:59:24Z",
       "size_kb": 8190
-    },
-    {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-12-23T07:22:25Z",
-      "size_kb": 481
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-23T06:15:15Z",
-      "size_kb": 69
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-23T05:58:32Z",
-      "size_kb": 2730
     },
     {
       "repo": "transition-channel",
