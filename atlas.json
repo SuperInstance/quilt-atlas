@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-23T22:55:00.312Z",
+  "generated_at_utc": "2026-12-24T06:00:31.560Z",
   "account": "SuperInstance",
-  "total_repos": 5361,
+  "total_repos": 5377,
   "pages_fetched": 54,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2846,
-    "fleet": 1623,
+    "other": 2854,
+    "fleet": 1624,
     "qthe": 466,
-    "quilt": 322,
+    "quilt": 329,
     "jev": 60,
     "latent": 19,
     "moth": 25
   },
   "families_by_stage": {
     "none": {
-      "other": 2846
+      "other": 2854
     },
     "description": {
-      "fleet": 1211,
+      "fleet": 1212,
       "qthe": 431,
       "quilt": 56,
       "jev": 30,
@@ -27,7 +27,7 @@
       "moth": 3
     },
     "name": {
-      "quilt": 266,
+      "quilt": 273,
       "qthe": 35,
       "fleet": 412,
       "jev": 30,
@@ -1833,6 +1833,7 @@
       "night-wheel",
       "nightlog-ai",
       "nmea-bridge",
+      "nmea-journal",
       "noether-guard",
       "noise-gen-rs",
       "normal-form",
@@ -1942,6 +1943,8 @@
       "personlog-ai",
       "petlog-ai",
       "phase-five-research",
+      "phi-address",
+      "phi-lattice",
       "physics-clock",
       "pid-control",
       "pie-minimax",
@@ -2150,6 +2153,7 @@
       "plato-watch",
       "platonic-creative-suite",
       "platonic-randomness",
+      "platos-engine-http",
       "platos-shell",
       "platos-shell-ide",
       "player-widget",
@@ -2209,6 +2213,7 @@
       "q16-trajectories",
       "qdrant",
       "qoder-action",
+      "qprobe-rust",
       "quality-gate-stream",
       "Quanta",
       "quartermaster-gc",
@@ -2594,6 +2599,7 @@
       "superinstance-lab",
       "superinstance-live",
       "superinstance-math",
+      "superinstance-pchi-plugins",
       "superinstance-planning",
       "superinstance-runtime",
       "SuperInstance-SDK1",
@@ -2735,6 +2741,7 @@
       "token-wavelet",
       "tonnetz-constraints",
       "tool-judge",
+      "tool-judge-rust",
       "tools",
       "topo-sonata",
       "topo-sonata-rs",
@@ -2750,6 +2757,7 @@
       "training-architecture",
       "training-data-collector",
       "training-throttle",
+      "training-throttle-rust",
       "transfer-entropy",
       "transition-channel",
       "travelog-ai",
@@ -4198,6 +4206,7 @@
       "plato-voice",
       "plato-workflow",
       "platoclaw",
+      "platos-engine-mcp",
       "platos_engine",
       "playerlog-agent",
       "plugin-dashboard",
@@ -5033,6 +5042,7 @@
       "pong-quilt",
       "quf-vhdl",
       "quilt",
+      "quilt-adapters",
       "quilt-adjudication",
       "quilt-agent",
       "quilt-agent-memory-archive",
@@ -5081,6 +5091,7 @@
       "quilt-conformance",
       "quilt-conversation",
       "quilt-cordis",
+      "quilt-core",
       "quilt-core-os",
       "quilt-corpus",
       "quilt-cortex",
@@ -5091,6 +5102,7 @@
       "quilt-crew-handbook",
       "quilt-csharp",
       "quilt-cuda",
+      "quilt-cycle",
       "quilt-dba",
       "quilt-deck",
       "quilt-director",
@@ -5154,6 +5166,7 @@
       "quilt-lab",
       "quilt-learn",
       "quilt-legalese",
+      "quilt-link",
       "quilt-linker",
       "quilt-live",
       "quilt-llm-worker",
@@ -5182,6 +5195,7 @@
       "quilt-nomad",
       "Quilt-ollama-rag-reranker",
       "quilt-opt",
+      "quilt-opt-rust",
       "quilt-optimization",
       "quilt-oracle-poc",
       "quilt-orchestrator",
@@ -5223,6 +5237,7 @@
       "quilt-spreadsheet",
       "quilt-spreadsheet-inference",
       "quilt-state",
+      "quilt-state-rust",
       "quilt-status",
       "quilt-stone",
       "quilt-storefront",
@@ -5247,6 +5262,7 @@
       "quilt-tui",
       "quilt-tutor",
       "quilt-types",
+      "quilt-types-rust",
       "quilt-vault",
       "quilt-velato",
       "quilt-verilog",
@@ -24235,6 +24251,12 @@
       "",
       "Python"
     ],
+    "nmea-journal": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "nmea-quilt-cell": [
       "quilt",
       "name",
@@ -25458,6 +25480,18 @@
       "none",
       "",
       ""
+    ],
+    "phi-address": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "phi-lattice": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "physics-clock": [
       "other",
@@ -27235,6 +27269,18 @@
       "",
       "TypeScript"
     ],
+    "platos-engine-http": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
+    "platos-engine-mcp": [
+      "fleet",
+      "description",
+      "agent",
+      "Python"
+    ],
     "platos-shell": [
       "other",
       "none",
@@ -27781,6 +27827,12 @@
       "",
       ""
     ],
+    "qprobe-rust": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "qthe": [
       "qthe",
       "name",
@@ -27882,6 +27934,12 @@
       "name",
       "quilt",
       "HTML"
+    ],
+    "quilt-adapters": [
+      "quilt",
+      "name",
+      "quilt",
+      "Rust"
     ],
     "quilt-adjudication": [
       "quilt",
@@ -28267,6 +28325,12 @@
       "quilt",
       "Python"
     ],
+    "quilt-core": [
+      "quilt",
+      "name",
+      "quilt",
+      "Rust"
+    ],
     "quilt-core-os": [
       "quilt",
       "name",
@@ -28332,6 +28396,12 @@
       "name",
       "quilt",
       "Cuda"
+    ],
+    "quilt-cycle": [
+      "quilt",
+      "name",
+      "quilt",
+      "Rust"
     ],
     "quilt-dba": [
       "quilt",
@@ -28735,6 +28805,12 @@
       "quilt",
       "HTML"
     ],
+    "quilt-link": [
+      "quilt",
+      "name",
+      "quilt",
+      "Rust"
+    ],
     "quilt-linker": [
       "quilt",
       "name",
@@ -28920,6 +28996,12 @@
       "name",
       "quilt",
       "Python"
+    ],
+    "quilt-opt-rust": [
+      "quilt",
+      "name",
+      "quilt",
+      "Rust"
     ],
     "quilt-optimization": [
       "quilt",
@@ -29203,6 +29285,12 @@
       "quilt",
       "Python"
     ],
+    "quilt-state-rust": [
+      "quilt",
+      "name",
+      "quilt",
+      "Rust"
+    ],
     "quilt-status": [
       "quilt",
       "name",
@@ -29346,6 +29434,12 @@
       "name",
       "quilt",
       "Python"
+    ],
+    "quilt-types-rust": [
+      "quilt",
+      "name",
+      "quilt",
+      "Rust"
     ],
     "quilt-vault": [
       "quilt",
@@ -32845,6 +32939,12 @@
       "sheet",
       "TypeScript"
     ],
+    "superinstance-pchi-plugins": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
     "superinstance-planning": [
       "other",
       "none",
@@ -36199,6 +36299,12 @@
       "",
       "Python"
     ],
+    "tool-judge-rust": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "ToolGuardian": [
       "fleet",
       "description",
@@ -36312,6 +36418,12 @@
       "none",
       "",
       "Python"
+    ],
+    "training-throttle-rust": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "transfer-entropy": [
       "other",
@@ -37582,191 +37694,42 @@
   },
   "top_motion": [
     {
-      "repo": "agent-inbox",
-      "workflows": [
-        "replay-disputant.yml"
-      ],
-      "pushed_at": "2026-12-23T22:45:13Z",
-      "size_kb": 127441
-    },
-    {
-      "repo": "relam",
-      "workflows": [],
-      "pushed_at": "2026-12-23T22:25:09Z",
-      "size_kb": 695
-    },
-    {
-      "repo": "neon-brass-thor",
-      "workflows": [],
-      "pushed_at": "2026-12-23T21:26:10Z",
-      "size_kb": 4765
-    },
-    {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-12-23T20:44:35Z",
-      "size_kb": 483
-    },
-    {
-      "repo": "gitpp-oracle",
-      "workflows": [
-        "oracle.yml"
-      ],
-      "pushed_at": "2026-12-23T14:03:53Z",
-      "size_kb": 72
-    },
-    {
-      "repo": "quilt-atlas",
-      "workflows": [
-        "atlas.yml"
-      ],
-      "pushed_at": "2026-12-23T13:45:31Z",
-      "size_kb": 2731
-    },
-    {
-      "repo": "SuperInstance",
-      "workflows": [
-        "auto-index.yml",
-        "canon-generate.yml",
-        "canon-lint.yml",
-        "ci.yml",
-        "deploy-docs.yml",
-        "pages.yml"
-      ],
-      "pushed_at": "2026-12-23T12:05:58Z",
-      "size_kb": 63678
-    },
-    {
-      "repo": "plato-portal",
-      "workflows": [
-        "auto-index.yml",
-        "ci.yml",
-        "deploy-docs.yml",
-        "pages.yml"
-      ],
-      "pushed_at": "2026-12-23T11:59:24Z",
-      "size_kb": 8190
-    },
-    {
-      "repo": "transition-channel",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-23T01:36:34Z",
-      "size_kb": 11
-    },
-    {
-      "repo": "SmartCRDT",
-      "workflows": [
-        "benchmark-regression.yml",
-        "benchmark.yml",
-        "benchmarks-ci.yml",
-        "cd-enhanced.yml",
-        "ci.yml",
-        "codeql.yml",
-        "deploy.yml",
-        "docker.yml",
-        "pr-validation.yml",
-        "release.yml",
-        "security-scan.yml",
-        "smoke-tests.yml"
-      ],
-      "pushed_at": "2026-12-23T00:46:15Z",
-      "size_kb": 8063
-    },
-    {
-      "repo": "branch-rct",
-      "workflows": [],
-      "pushed_at": "2026-12-22T23:35:12Z",
-      "size_kb": 8
-    },
-    {
-      "repo": "ba-capacity",
-      "workflows": [],
-      "pushed_at": "2026-12-22T23:35:10Z",
-      "size_kb": 11
-    },
-    {
-      "repo": "ksim",
-      "workflows": [],
-      "pushed_at": "2026-12-22T23:35:08Z",
-      "size_kb": 11
-    },
-    {
-      "repo": "platos_engine",
-      "workflows": [],
-      "pushed_at": "2026-12-22T23:19:19Z",
-      "size_kb": 39
-    },
-    {
-      "repo": "cudaclaw",
-      "workflows": [
-        "ci-rust-python.yml",
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-22T23:14:45Z",
-      "size_kb": 835
-    },
-    {
-      "repo": "pincher",
-      "workflows": [
-        "agent-workflow.yml",
-        "agent_activation.yml",
-        "ci.yml",
-        "publish_nail.yml",
-        "release.yml"
-      ],
-      "pushed_at": "2026-12-22T22:58:34Z",
-      "size_kb": 1620
-    },
-    {
-      "repo": "vera",
-      "workflows": [],
-      "pushed_at": "2026-12-22T22:19:40Z",
-      "size_kb": 451
-    },
-    {
-      "repo": "quilt-canvas",
-      "workflows": [],
-      "pushed_at": "2026-12-22T21:09:54Z",
-      "size_kb": 27
-    },
-    {
       "repo": "constraint-theory-core",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-22T21:09:39Z",
-      "size_kb": 139082
+      "pushed_at": "2026-12-24T05:55:46Z",
+      "size_kb": 139083
     },
     {
-      "repo": "zword-research",
+      "repo": "platos_engine",
       "workflows": [
-        "verify.yml"
+        "ci.yml"
       ],
-      "pushed_at": "2026-12-22T20:08:03Z",
-      "size_kb": 26616
+      "pushed_at": "2026-12-24T05:49:13Z",
+      "size_kb": 661
     },
     {
-      "repo": "knowledge-vault-rs",
-      "workflows": [
-        "ci.yml",
-        "security.yml"
-      ],
-      "pushed_at": "2026-12-22T19:04:33Z",
-      "size_kb": 104
+      "repo": "neon-brass-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-24T05:47:11Z",
+      "size_kb": 6892
     },
     {
-      "repo": "quilt-k3s",
+      "repo": "phi-lattice",
       "workflows": [
-        "chaos-ci.yml"
+        "ci.yml"
       ],
-      "pushed_at": "2026-12-22T14:23:20Z",
-      "size_kb": 2447
+      "pushed_at": "2026-12-24T05:45:04Z",
+      "size_kb": 39
+    },
+    {
+      "repo": "agent-inbox",
+      "workflows": [
+        "replay-disputant.yml"
+      ],
+      "pushed_at": "2026-12-24T05:39:11Z",
+      "size_kb": 135769
     },
     {
       "repo": "AI-Writings",
@@ -37783,16 +37746,162 @@
         "recorder-selftest.yml",
         "snowball-rsi-gan.yml"
       ],
-      "pushed_at": "2026-12-22T07:37:36Z",
+      "pushed_at": "2026-12-24T05:20:44Z",
       "size_kb": 3794782
     },
     {
-      "repo": "quilt-cloudflare",
+      "repo": "SmartCRDT",
+      "workflows": [
+        "benchmark-regression.yml",
+        "benchmark.yml",
+        "benchmarks-ci.yml",
+        "cd-enhanced.yml",
+        "ci.yml",
+        "codeql.yml",
+        "deploy.yml",
+        "docker.yml",
+        "experimental.yml",
+        "pr-validation.yml",
+        "release.yml",
+        "security-scan.yml",
+        "smoke-tests.yml"
+      ],
+      "pushed_at": "2026-12-24T05:18:21Z",
+      "size_kb": 8747
+    },
+    {
+      "repo": "superinstance-pchi-plugins",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-21T23:26:11Z",
-      "size_kb": 3515
+      "pushed_at": "2026-12-24T05:17:49Z",
+      "size_kb": 305
+    },
+    {
+      "repo": "nmea-journal",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T05:00:35Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "qprobe-rust",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T04:48:16Z",
+      "size_kb": 43
+    },
+    {
+      "repo": "tool-judge-rust",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T04:33:33Z",
+      "size_kb": 25
+    },
+    {
+      "repo": "quilt-types-rust",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T04:04:53Z",
+      "size_kb": 13
+    },
+    {
+      "repo": "quilt-state-rust",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T03:58:49Z",
+      "size_kb": 15
+    },
+    {
+      "repo": "pm-ar",
+      "workflows": [],
+      "pushed_at": "2026-12-24T03:55:27Z",
+      "size_kb": 41497
+    },
+    {
+      "repo": "platos-engine-mcp",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T03:11:00Z",
+      "size_kb": 27
+    },
+    {
+      "repo": "platos-engine-http",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T03:01:12Z",
+      "size_kb": 33
+    },
+    {
+      "repo": "phi-address",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T01:49:28Z",
+      "size_kb": 14
+    },
+    {
+      "repo": "training-throttle-rust",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T01:33:36Z",
+      "size_kb": 7
+    },
+    {
+      "repo": "quilt-nomad",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T01:33:18Z",
+      "size_kb": 2955
+    },
+    {
+      "repo": "quilt-cycle",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T01:22:49Z",
+      "size_kb": 6
+    },
+    {
+      "repo": "quilt-opt-rust",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T01:20:29Z",
+      "size_kb": 8
+    },
+    {
+      "repo": "quilt-link",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T01:17:18Z",
+      "size_kb": 8
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-24T00:57:09Z",
+      "size_kb": 483
+    },
+    {
+      "repo": "relam",
+      "workflows": [],
+      "pushed_at": "2026-12-24T00:54:47Z",
+      "size_kb": 702
     }
   ],
   "notes": [
