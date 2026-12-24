@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-24T06:00:31.560Z",
+  "generated_at_utc": "2026-12-24T13:50:09.803Z",
   "account": "SuperInstance",
-  "total_repos": 5377,
+  "total_repos": 5380,
   "pages_fetched": 54,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2854,
+    "other": 2857,
     "fleet": 1624,
     "qthe": 466,
     "quilt": 329,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2854
+      "other": 2857
     },
     "description": {
       "fleet": 1212,
@@ -1929,6 +1929,7 @@
       "peanut-gallery-turbovec",
       "pedigree",
       "penrose",
+      "penrose-ks",
       "penrose-lattice",
       "penrose-memory-palace-early-version",
       "percept-plugs",
@@ -2323,6 +2324,7 @@
       "resonance-engine",
       "resonant-consensus",
       "reverse-actualization",
+      "Reverse-Actualization-Harness",
       "reversible-logic",
       "reviews",
       "rhythm-math-c",
@@ -2767,6 +2769,7 @@
       "TrendRadar",
       "tri-quarter-toolbox",
       "Tripartite1",
+      "triple-snap",
       "triplet-miner",
       "triplet-miner-rs",
       "tropical-algebra",
@@ -7107,7 +7110,7 @@
       "quilt",
       "name",
       "quilt",
-      ""
+      "Python"
     ],
     "bech32-encode": [
       "other",
@@ -25325,6 +25328,12 @@
       "",
       "Python"
     ],
+    "penrose-ks": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "penrose-lattice": [
       "other",
       "none",
@@ -30300,6 +30309,12 @@
       ""
     ],
     "reverse-actualization": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
+    "Reverse-Actualization-Harness": [
       "other",
       "none",
       "",
@@ -36509,6 +36524,12 @@
       "",
       "Rust"
     ],
+    "triple-snap": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "triplet-miner": [
       "other",
       "none",
@@ -37694,214 +37715,210 @@
   },
   "top_motion": [
     {
-      "repo": "constraint-theory-core",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T05:55:46Z",
-      "size_kb": 139083
-    },
-    {
-      "repo": "platos_engine",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T05:49:13Z",
-      "size_kb": 661
-    },
-    {
-      "repo": "neon-brass-thor",
+      "repo": "relam",
       "workflows": [],
-      "pushed_at": "2026-12-24T05:47:11Z",
-      "size_kb": 6892
-    },
-    {
-      "repo": "phi-lattice",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T05:45:04Z",
-      "size_kb": 39
+      "pushed_at": "2026-12-24T13:47:09Z",
+      "size_kb": 702
     },
     {
       "repo": "agent-inbox",
       "workflows": [
         "replay-disputant.yml"
       ],
-      "pushed_at": "2026-12-24T05:39:11Z",
-      "size_kb": 135769
+      "pushed_at": "2026-12-24T13:04:30Z",
+      "size_kb": 128007
     },
     {
-      "repo": "AI-Writings",
+      "repo": "neon-brass-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-24T12:38:07Z",
+      "size_kb": 8521
+    },
+    {
+      "repo": "SuperInstance",
       "workflows": [
-        "bruno-adr.yml",
+        "auto-index.yml",
+        "canon-generate.yml",
+        "canon-lint.yml",
         "ci.yml",
-        "corpus-guard.yml",
-        "corpus.yml",
-        "landing-page.yml",
-        "probe-aiw-vault.yml",
-        "publish-jev-client.yml",
-        "publish-jev-core.yml",
-        "publish-jev-decide.yml",
-        "recorder-selftest.yml",
-        "snowball-rsi-gan.yml"
+        "deploy-docs.yml",
+        "pages.yml"
       ],
-      "pushed_at": "2026-12-24T05:20:44Z",
-      "size_kb": 3794782
+      "pushed_at": "2026-12-24T12:14:45Z",
+      "size_kb": 65858
     },
     {
-      "repo": "SmartCRDT",
+      "repo": "plato-portal",
       "workflows": [
-        "benchmark-regression.yml",
+        "auto-index.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml"
+      ],
+      "pushed_at": "2026-12-24T12:07:11Z",
+      "size_kb": 8345
+    },
+    {
+      "repo": "zword-research",
+      "workflows": [
+        "verify.yml"
+      ],
+      "pushed_at": "2026-12-24T11:16:15Z",
+      "size_kb": 26752
+    },
+    {
+      "repo": "exocortex-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T11:16:06Z",
+      "size_kb": 84
+    },
+    {
+      "repo": "exocortex",
+      "workflows": [
+        "ci.yml",
+        "publish.yml"
+      ],
+      "pushed_at": "2026-12-24T11:14:54Z",
+      "size_kb": 297
+    },
+    {
+      "repo": "superinstance-spreadsheet",
+      "workflows": [],
+      "pushed_at": "2026-12-24T11:06:18Z",
+      "size_kb": 66
+    },
+    {
+      "repo": "symmetry-math",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T11:05:30Z",
+      "size_kb": 51
+    },
+    {
+      "repo": "cocapn-sdk",
+      "workflows": [
+        "ci-node.yml",
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-24T11:03:06Z",
+      "size_kb": 32
+    },
+    {
+      "repo": "sdk",
+      "workflows": [
+        "test.yml"
+      ],
+      "pushed_at": "2026-12-24T11:02:35Z",
+      "size_kb": 141
+    },
+    {
+      "repo": "flux-runtime",
+      "workflows": [
         "benchmark.yml",
-        "benchmarks-ci.yml",
-        "cd-enhanced.yml",
         "ci.yml",
-        "codeql.yml",
-        "deploy.yml",
-        "docker.yml",
-        "experimental.yml",
-        "pr-validation.yml",
-        "release.yml",
-        "security-scan.yml",
-        "smoke-tests.yml"
+        "publish.yml",
+        "release.yml"
       ],
-      "pushed_at": "2026-12-24T05:18:21Z",
-      "size_kb": 8747
+      "pushed_at": "2026-12-24T11:01:47Z",
+      "size_kb": 4148
     },
     {
-      "repo": "superinstance-pchi-plugins",
+      "repo": "plato-torch",
+      "workflows": [
+        "ci-python.yml"
+      ],
+      "pushed_at": "2026-12-24T10:59:19Z",
+      "size_kb": 242
+    },
+    {
+      "repo": "palaver-math-pypi",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-24T05:17:49Z",
-      "size_kb": 305
-    },
-    {
-      "repo": "nmea-journal",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T05:00:35Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "qprobe-rust",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T04:48:16Z",
+      "pushed_at": "2026-12-24T10:59:15Z",
       "size_kb": 43
     },
     {
-      "repo": "tool-judge-rust",
+      "repo": "ternary-science",
+      "workflows": [
+        "ci.yml",
+        "publish.yml"
+      ],
+      "pushed_at": "2026-12-24T10:59:11Z",
+      "size_kb": 54
+    },
+    {
+      "repo": "plato-core-rs",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-24T04:33:33Z",
-      "size_kb": 25
+      "pushed_at": "2026-12-24T10:59:07Z",
+      "size_kb": 41
     },
     {
-      "repo": "quilt-types-rust",
+      "repo": "categorical-agents",
+      "workflows": [
+        "ci.yml",
+        "publish.yml"
+      ],
+      "pushed_at": "2026-12-24T10:59:03Z",
+      "size_kb": 8815
+    },
+    {
+      "repo": "flux-core",
+      "workflows": [
+        "ci.yml",
+        "publish.yml"
+      ],
+      "pushed_at": "2026-12-24T10:58:58Z",
+      "size_kb": 254
+    },
+    {
+      "repo": "quilt-cloudflare",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-24T04:04:53Z",
-      "size_kb": 13
+      "pushed_at": "2026-12-24T10:57:25Z",
+      "size_kb": 3572
     },
     {
-      "repo": "quilt-state-rust",
+      "repo": "sunset-ecosystem",
+      "workflows": [
+        "ci.yml",
+        "code-review-personas.yml",
+        "commit-caster.yml",
+        "release.yml",
+        "security.yml"
+      ],
+      "pushed_at": "2026-12-24T10:54:57Z",
+      "size_kb": 74050
+    },
+    {
+      "repo": "tensor-spline",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-24T03:58:49Z",
-      "size_kb": 15
+      "pushed_at": "2026-12-24T10:54:33Z",
+      "size_kb": 4555
     },
     {
-      "repo": "pm-ar",
-      "workflows": [],
-      "pushed_at": "2026-12-24T03:55:27Z",
-      "size_kb": 41497
-    },
-    {
-      "repo": "platos-engine-mcp",
+      "repo": "plato-papers",
       "workflows": [
-        "ci.yml"
+        "ci-python.yml"
       ],
-      "pushed_at": "2026-12-24T03:11:00Z",
-      "size_kb": 27
+      "pushed_at": "2026-12-24T10:54:29Z",
+      "size_kb": 20
     },
     {
-      "repo": "platos-engine-http",
+      "repo": "plato-meta-tiles",
       "workflows": [
-        "ci.yml"
+        "ci-python.yml"
       ],
-      "pushed_at": "2026-12-24T03:01:12Z",
-      "size_kb": 33
-    },
-    {
-      "repo": "phi-address",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T01:49:28Z",
-      "size_kb": 14
-    },
-    {
-      "repo": "training-throttle-rust",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T01:33:36Z",
-      "size_kb": 7
-    },
-    {
-      "repo": "quilt-nomad",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T01:33:18Z",
-      "size_kb": 2955
-    },
-    {
-      "repo": "quilt-cycle",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T01:22:49Z",
-      "size_kb": 6
-    },
-    {
-      "repo": "quilt-opt-rust",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T01:20:29Z",
-      "size_kb": 8
-    },
-    {
-      "repo": "quilt-link",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-24T01:17:18Z",
-      "size_kb": 8
-    },
-    {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-12-24T00:57:09Z",
-      "size_kb": 483
-    },
-    {
-      "repo": "relam",
-      "workflows": [],
-      "pushed_at": "2026-12-24T00:54:47Z",
-      "size_kb": 702
+      "pushed_at": "2026-12-24T10:54:24Z",
+      "size_kb": 19
     }
   ],
   "notes": [
