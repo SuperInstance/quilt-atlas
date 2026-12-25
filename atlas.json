@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T05:57:50.639Z",
+  "generated_at_utc": "2026-12-25T13:43:31.898Z",
   "account": "SuperInstance",
   "total_repos": 5381,
   "pages_fetched": 54,
@@ -37722,183 +37722,201 @@
   },
   "top_motion": [
     {
-      "repo": "neon-brass-thor",
-      "workflows": [],
-      "pushed_at": "2026-12-25T05:35:15Z",
-      "size_kb": 9544
-    },
-    {
-      "repo": "Reverse-Actualization-Harness",
-      "workflows": [],
-      "pushed_at": "2026-12-25T05:29:52Z",
-      "size_kb": 113
-    },
-    {
-      "repo": "pythagorean48-codes",
+      "repo": "plato-portal",
       "workflows": [
-        "rust-ci.yml"
-      ],
-      "pushed_at": "2026-12-25T05:28:08Z",
-      "size_kb": 27687
-    },
-    {
-      "repo": "qthe",
-      "workflows": [
+        "auto-index.yml",
         "ci.yml",
-        "groq-seat.yml"
+        "deploy-docs.yml",
+        "python.yml"
       ],
-      "pushed_at": "2026-12-25T05:27:56Z",
-      "size_kb": 6434
+      "pushed_at": "2026-12-25T11:56:09Z",
+      "size_kb": 8579
     },
     {
-      "repo": "pythagorean48",
+      "repo": "cudaclaw",
+      "workflows": [
+        "ci-rust-python.yml",
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-25T09:36:59Z",
+      "size_kb": 950
+    },
+    {
+      "repo": "ternary-types",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-25T05:27:54Z",
-      "size_kb": 17765
+      "pushed_at": "2026-12-25T09:36:57Z",
+      "size_kb": 74
     },
     {
-      "repo": "flux-isa-edge",
-      "workflows": [],
-      "pushed_at": "2026-12-25T05:25:40Z",
-      "size_kb": 265574
-    },
-    {
-      "repo": "snap-lut",
-      "workflows": [],
-      "pushed_at": "2026-12-25T05:22:25Z",
-      "size_kb": 19
-    },
-    {
-      "repo": "zword-research",
+      "repo": "ternary-lattice",
       "workflows": [
-        "verify.yml"
+        "ci.yml"
       ],
-      "pushed_at": "2026-12-25T05:21:56Z",
-      "size_kb": 26974
+      "pushed_at": "2026-12-25T09:33:34Z",
+      "size_kb": 33
     },
     {
-      "repo": "flux-isa-std",
-      "workflows": [],
-      "pushed_at": "2026-12-25T05:18:27Z",
-      "size_kb": 49606
+      "repo": "silo-core",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-25T09:33:13Z",
+      "size_kb": 26
+    },
+    {
+      "repo": "categorical-agents",
+      "workflows": [
+        "ci.yml",
+        "publish.yml"
+      ],
+      "pushed_at": "2026-12-25T09:21:04Z",
+      "size_kb": 8816
+    },
+    {
+      "repo": "exocortex-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-25T09:20:55Z",
+      "size_kb": 85
+    },
+    {
+      "repo": "plato-core-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-25T09:20:40Z",
+      "size_kb": 42
+    },
+    {
+      "repo": "ternary-science",
+      "workflows": [
+        "ci.yml",
+        "publish.yml"
+      ],
+      "pushed_at": "2026-12-25T09:20:26Z",
+      "size_kb": 55
+    },
+    {
+      "repo": "penrose-ks",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-25T09:20:10Z",
+      "size_kb": 12
+    },
+    {
+      "repo": "penrose-memory",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-25T09:19:56Z",
+      "size_kb": 5406
+    },
+    {
+      "repo": "phi-lattice",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-25T09:19:28Z",
+      "size_kb": 215
+    },
+    {
+      "repo": "triple-snap",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-25T09:19:11Z",
+      "size_kb": 33
     },
     {
       "repo": "constraint-theory-core",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-25T05:15:59Z",
-      "size_kb": 139225
+      "pushed_at": "2026-12-25T09:18:06Z",
+      "size_kb": 139326
     },
     {
-      "repo": "superinstance-hdc-core",
+      "repo": "platos_engine",
       "workflows": [
-        "ci.yml"
+        "ci.yml",
+        "publish.yml"
       ],
-      "pushed_at": "2026-12-25T05:12:47Z",
-      "size_kb": 101213
+      "pushed_at": "2026-12-25T08:49:42Z",
+      "size_kb": 769
     },
     {
-      "repo": "flux-isa-mini",
+      "repo": "flux-isa-edge",
       "workflows": [],
-      "pushed_at": "2026-12-25T05:10:38Z",
-      "size_kb": 6129
+      "pushed_at": "2026-12-25T08:47:12Z",
+      "size_kb": 265602
     },
     {
-      "repo": "flux-isa-c",
+      "repo": "flux-isa-std",
       "workflows": [],
-      "pushed_at": "2026-12-25T05:10:18Z",
-      "size_kb": 39
-    },
-    {
-      "repo": "ternary-matrix",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T05:07:31Z",
-      "size_kb": 16
-    },
-    {
-      "repo": "channel-capacity",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T05:00:49Z",
-      "size_kb": 10
-    },
-    {
-      "repo": "flux-isa",
-      "workflows": [
-        "ci-python.yml"
-      ],
-      "pushed_at": "2026-12-25T04:55:49Z",
-      "size_kb": 114
-    },
-    {
-      "repo": "constraint-playground",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T04:46:53Z",
-      "size_kb": 11
-    },
-    {
-      "repo": "guard2mask",
-      "workflows": [
-        "ci-rust-python.yml"
-      ],
-      "pushed_at": "2026-12-25T04:45:46Z",
-      "size_kb": 45348
-    },
-    {
-      "repo": "symplectic-opt",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T04:43:49Z",
-      "size_kb": 6253
+      "pushed_at": "2026-12-25T08:47:03Z",
+      "size_kb": 49625
     },
     {
       "repo": "platos-engine-http",
       "workflows": [
-        "ci.yml"
+        "ci.yml",
+        "publish.yml"
       ],
-      "pushed_at": "2026-12-25T04:27:40Z",
-      "size_kb": 71
+      "pushed_at": "2026-12-25T08:45:15Z",
+      "size_kb": 91
     },
     {
       "repo": "platos-engine-mcp",
       "workflows": [
-        "ci.yml"
+        "ci.yml",
+        "publish.yml"
       ],
-      "pushed_at": "2026-12-25T04:27:36Z",
-      "size_kb": 83
+      "pushed_at": "2026-12-25T08:45:12Z",
+      "size_kb": 107
+    },
+    {
+      "repo": "Reverse-Actualization-Harness",
+      "workflows": [],
+      "pushed_at": "2026-12-25T08:43:57Z",
+      "size_kb": 118
     },
     {
       "repo": "agent-inbox",
       "workflows": [
         "replay-disputant.yml"
       ],
-      "pushed_at": "2026-12-25T04:24:07Z",
-      "size_kb": 130988
+      "pushed_at": "2026-12-25T08:37:24Z",
+      "size_kb": 131058
     },
     {
-      "repo": "platos_engine",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T03:48:13Z",
-      "size_kb": 748
+      "repo": "neon-brass-thor",
+      "workflows": [],
+      "pushed_at": "2026-12-25T08:37:09Z",
+      "size_kb": 11520
     },
     {
-      "repo": "constraint-theory-py",
+      "repo": "zero-poc",
       "workflows": [
-        "clean.yml"
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
       ],
-      "pushed_at": "2026-12-25T03:33:27Z",
-      "size_kb": 141
+      "pushed_at": "2026-12-25T07:34:04Z",
+      "size_kb": 399
+    },
+    {
+      "repo": "CognitiveEngine",
+      "workflows": [
+        "ci.yml",
+        "docker.yml",
+        "release.yml"
+      ],
+      "pushed_at": "2026-12-25T07:33:02Z",
+      "size_kb": 985
     }
   ],
   "notes": [
