@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-26T12:59:08.053Z",
+  "generated_at_utc": "2026-12-26T21:48:05.203Z",
   "account": "SuperInstance",
-  "total_repos": 5386,
+  "total_repos": 5387,
   "pages_fetched": 54,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2862,
+    "other": 2863,
     "fleet": 1625,
     "qthe": 466,
     "quilt": 329,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2862
+      "other": 2863
     },
     "description": {
       "fleet": 1213,
@@ -1119,6 +1119,7 @@
       "free-probability",
       "free-probability-c",
       "freecps",
+      "freecps-rs",
       "freefall-thor",
       "frobenius-norm",
       "FrontendHub",
@@ -17539,6 +17540,12 @@
       "none",
       "",
       "Python"
+    ],
+    "freecps-rs": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "freefall-thor": [
       "other",
@@ -37757,227 +37764,187 @@
   },
   "top_motion": [
     {
-      "repo": "SuperInstance",
+      "repo": "webgpu-profiler",
       "workflows": [
-        "auto-index.yml",
-        "canon-generate.yml",
-        "canon-lint.yml",
-        "ci.yml",
-        "deploy-docs.yml",
-        "pages.yml",
-        "publish-pypi.yml"
+        "ci-node.yml",
+        "ci.yml"
       ],
-      "pushed_at": "2026-12-26T11:33:13Z",
-      "size_kb": 66429
+      "pushed_at": "2026-12-26T21:42:47Z",
+      "size_kb": 364
     },
     {
-      "repo": "plato-portal",
+      "repo": "flux-energy",
       "workflows": [
-        "auto-index.yml",
-        "ci.yml",
-        "code-review.yml",
-        "deploy-docs.yml",
-        "python.yml"
+        "ci.yml"
       ],
-      "pushed_at": "2026-12-26T11:26:23Z",
-      "size_kb": 8781
+      "pushed_at": "2026-12-26T21:33:33Z",
+      "size_kb": 15
+    },
+    {
+      "repo": "flux-compass",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T21:29:19Z",
+      "size_kb": 29
+    },
+    {
+      "repo": "eisenstein-quantize",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T21:27:42Z",
+      "size_kb": 23810
+    },
+    {
+      "repo": "flux-ese-parser",
+      "workflows": [],
+      "pushed_at": "2026-12-26T21:24:37Z",
+      "size_kb": 16
+    },
+    {
+      "repo": "eisenstein-tools",
+      "workflows": [],
+      "pushed_at": "2026-12-26T21:24:10Z",
+      "size_kb": 15
+    },
+    {
+      "repo": "eisenstein-bench",
+      "workflows": [],
+      "pushed_at": "2026-12-26T21:21:49Z",
+      "size_kb": 11
+    },
+    {
+      "repo": "flux-evolve",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T21:21:38Z",
+      "size_kb": 22
+    },
+    {
+      "repo": "flux-ephemeral",
+      "workflows": [],
+      "pushed_at": "2026-12-26T21:21:27Z",
+      "size_kb": 5
+    },
+    {
+      "repo": "flux-dream-cycle",
+      "workflows": [],
+      "pushed_at": "2026-12-26T21:21:19Z",
+      "size_kb": 15290
+    },
+    {
+      "repo": "flux-census",
+      "workflows": [],
+      "pushed_at": "2026-12-26T21:20:49Z",
+      "size_kb": 5
+    },
+    {
+      "repo": "freecps-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T21:19:18Z",
+      "size_kb": 108
+    },
+    {
+      "repo": "freecps",
+      "workflows": [
+        "ci.yml",
+        "code-review.yml"
+      ],
+      "pushed_at": "2026-12-26T21:09:10Z",
+      "size_kb": 2401
+    },
+    {
+      "repo": "quilt-base",
+      "workflows": [
+        "build.yml",
+        "code-review.yml",
+        "cve-scan.yml"
+      ],
+      "pushed_at": "2026-12-26T19:49:55Z",
+      "size_kb": 2316
     },
     {
       "repo": "PersonalLog",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-26T10:00:25Z",
-      "size_kb": 11322
-    },
-    {
-      "repo": "dodecet-encoder",
-      "workflows": [
-        "ci.yml",
-        "release.yml",
-        "test-coverage.yml",
-        "wasm-build.yml"
-      ],
-      "pushed_at": "2026-12-26T10:00:07Z",
-      "size_kb": 728
-    },
-    {
-      "repo": "quilt-cloudflare",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-26T10:00:06Z",
-      "size_kb": 3583
-    },
-    {
-      "repo": "lau-game-theory-agents",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-26T10:00:01Z",
-      "size_kb": 67
-    },
-    {
-      "repo": "webgpu-profiler",
-      "workflows": [
-        "ci-node.yml",
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-26T09:59:40Z",
-      "size_kb": 364
-    },
-    {
-      "repo": "gitpp-reading-room",
-      "workflows": [],
-      "pushed_at": "2026-12-26T09:59:24Z",
-      "size_kb": 23092
-    },
-    {
-      "repo": "quilt-jetson",
-      "workflows": [
-        "ci-trigger-guard.yml",
-        "ci.yml",
-        "release.yml"
-      ],
-      "pushed_at": "2026-12-26T09:59:14Z",
-      "size_kb": 3193
-    },
-    {
-      "repo": "quilt-fleet",
-      "workflows": [
-        "ci.yml",
-        "release.yml"
-      ],
-      "pushed_at": "2026-12-26T09:58:45Z",
-      "size_kb": 3414
+      "pushed_at": "2026-12-26T18:59:04Z",
+      "size_kb": 11323
     },
     {
       "repo": "vera",
       "workflows": [],
-      "pushed_at": "2026-12-26T09:58:29Z",
-      "size_kb": 457
+      "pushed_at": "2026-12-26T18:58:46Z",
+      "size_kb": 462
     },
     {
-      "repo": "quilt-k3s",
+      "repo": "plato-audio-jepa",
       "workflows": [
-        "chaos-ci.yml",
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T18:58:29Z",
+      "size_kb": 23705
+    },
+    {
+      "repo": "plato-tile-cache",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2026-12-26T18:57:57Z",
+      "size_kb": 14
+    },
+    {
+      "repo": "plato-tile-validate",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2026-12-26T18:57:51Z",
+      "size_kb": 14
+    },
+    {
+      "repo": "plato-tile-dedup",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2026-12-26T18:57:47Z",
+      "size_kb": 19
+    },
+    {
+      "repo": "plato-relay",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2026-12-26T18:57:31Z",
+      "size_kb": 29
+    },
+    {
+      "repo": "plato-room-context",
+      "workflows": [
+        "ci-rust-python.yml",
         "code-review.yml"
       ],
-      "pushed_at": "2026-12-26T09:58:00Z",
-      "size_kb": 2489
+      "pushed_at": "2026-12-26T18:57:27Z",
+      "size_kb": 28
     },
     {
-      "repo": "knowledge-vault",
+      "repo": "lau-hodge-theory",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-26T09:57:37Z",
-      "size_kb": 77
+      "pushed_at": "2026-12-26T18:57:22Z",
+      "size_kb": 54
     },
     {
-      "repo": "hwscan",
+      "repo": "plato-ternary-bridge",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-26T09:57:36Z",
-      "size_kb": 41
-    },
-    {
-      "repo": "quilt-pincher",
-      "workflows": [
-        "ci.yml",
-        "publish.yml"
-      ],
-      "pushed_at": "2026-12-26T09:57:27Z",
-      "size_kb": 3051
-    },
-    {
-      "repo": "quilt-nomad",
-      "workflows": [
-        "ci.yml",
-        "publish.yml"
-      ],
-      "pushed_at": "2026-12-26T09:57:04Z",
-      "size_kb": 3000
-    },
-    {
-      "repo": "quilt-elf",
-      "workflows": [
-        "ci.yml",
-        "publish.yml"
-      ],
-      "pushed_at": "2026-12-26T09:56:45Z",
-      "size_kb": 2905
-    },
-    {
-      "repo": "quilt-ai",
-      "workflows": [
-        "ci.yml",
-        "publish.yml"
-      ],
-      "pushed_at": "2026-12-26T09:56:40Z",
-      "size_kb": 147
-    },
-    {
-      "repo": "holonomy-consensus",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-26T09:56:40Z",
-      "size_kb": 34860
-    },
-    {
-      "repo": "quilt-evolve",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-26T09:56:29Z",
-      "size_kb": 6203
-    },
-    {
-      "repo": "git-agent",
-      "workflows": [
-        "ci.yml",
-        "release.yml"
-      ],
-      "pushed_at": "2026-12-26T09:55:44Z",
-      "size_kb": 384
-    },
-    {
-      "repo": "SmartCRDT",
-      "workflows": [
-        "benchmark-regression.yml",
-        "benchmark.yml",
-        "benchmarks-ci.yml",
-        "cd-enhanced.yml",
-        "ci.yml",
-        "codeql.yml",
-        "deploy.yml",
-        "docker.yml",
-        "experimental.yml",
-        "pr-validation.yml",
-        "release.yml",
-        "security-scan.yml",
-        "smoke-tests.yml"
-      ],
-      "pushed_at": "2026-12-26T09:55:39Z",
-      "size_kb": 9117
-    },
-    {
-      "repo": "lau-shell-transport",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-26T09:55:32Z",
-      "size_kb": 48
-    },
-    {
-      "repo": "ternary-checkpoint",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-26T09:55:26Z",
-      "size_kb": 58
+      "pushed_at": "2026-12-26T18:57:18Z",
+      "size_kb": 7120
     }
   ],
   "notes": [
