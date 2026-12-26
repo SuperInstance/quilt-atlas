@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-25T22:52:04.844Z",
+  "generated_at_utc": "2026-12-26T05:50:36.487Z",
   "account": "SuperInstance",
-  "total_repos": 5383,
+  "total_repos": 5386,
   "pages_fetched": 54,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2859,
+    "other": 2862,
     "fleet": 1625,
     "qthe": 466,
     "quilt": 329,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2859
+      "other": 2862
     },
     "description": {
       "fleet": 1213,
@@ -894,6 +894,7 @@
       "financial-conservation",
       "finite-difference-pde",
       "fir-filter",
+      "first-bits",
       "fisher-information",
       "fisher-rao",
       "fishermanscopilot",
@@ -1117,6 +1118,7 @@
       "free-energy",
       "free-probability",
       "free-probability-c",
+      "freecps",
       "freefall-thor",
       "frobenius-norm",
       "FrontendHub",
@@ -2797,6 +2799,7 @@
       "UI",
       "ui-design-system",
       "Understand-Anything",
+      "undisguise",
       "unicode-rs",
       "UniRL",
       "universal-import-export",
@@ -13541,6 +13544,12 @@
       "",
       "Rust"
     ],
+    "first-bits": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "fisher-information": [
       "other",
       "none",
@@ -16335,7 +16344,7 @@
       "fleet",
       "description",
       "fleet",
-      "Rust"
+      "Python"
     ],
     "flux-isa-authority": [
       "qthe",
@@ -17524,6 +17533,12 @@
       "description",
       "fleet",
       "Rust"
+    ],
+    "freecps": [
+      "other",
+      "none",
+      "",
+      ""
     ],
     "freefall-thor": [
       "other",
@@ -20265,7 +20280,7 @@
       "other",
       "none",
       "",
-      ""
+      "Rust"
     ],
     "lattice-climate": [
       "other",
@@ -25851,7 +25866,7 @@
       "other",
       "none",
       "",
-      "Rust"
+      "Python"
     ],
     "plato-deploy-policy": [
       "other",
@@ -26097,7 +26112,7 @@
       "other",
       "none",
       "",
-      "Rust"
+      "Python"
     ],
     "plato-gpu": [
       "other",
@@ -26457,7 +26472,7 @@
       "other",
       "none",
       "",
-      "Rust"
+      "Python"
     ],
     "plato-quickstart": [
       "fleet",
@@ -26613,7 +26628,7 @@
       "other",
       "none",
       "",
-      "Rust"
+      "Python"
     ],
     "plato-room-security-audit": [
       "other",
@@ -27015,7 +27030,7 @@
       "other",
       "none",
       "",
-      "Rust"
+      "Python"
     ],
     "plato-tile-ranker": [
       "other",
@@ -36719,6 +36734,12 @@
       "",
       ""
     ],
+    "undisguise": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "unicode-rs": [
       "other",
       "none",
@@ -37736,202 +37757,214 @@
   },
   "top_motion": [
     {
-      "repo": "zero-poc",
+      "repo": "bid-engine-rs",
       "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
+        "ci.yml"
       ],
-      "pushed_at": "2026-12-25T20:40:28Z",
-      "size_kb": 400
+      "pushed_at": "2026-12-26T05:46:26Z",
+      "size_kb": 18
     },
     {
-      "repo": "gitpp-oracle",
+      "repo": "db-internals",
       "workflows": [
-        "oracle.yml"
+        "ci.yml"
       ],
-      "pushed_at": "2026-12-25T18:50:08Z",
-      "size_kb": 78
+      "pushed_at": "2026-12-26T05:46:23Z",
+      "size_kb": 29
     },
     {
-      "repo": "categorical-agents",
+      "repo": "cathedral-probe",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T05:46:20Z",
+      "size_kb": 53
+    },
+    {
+      "repo": "evo-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T05:46:17Z",
+      "size_kb": 25
+    },
+    {
+      "repo": "decision-tree-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T05:46:14Z",
+      "size_kb": 31129
+    },
+    {
+      "repo": "optimization-algorithms",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T05:46:11Z",
+      "size_kb": 29
+    },
+    {
+      "repo": "convex-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T05:46:08Z",
+      "size_kb": 29
+    },
+    {
+      "repo": "ab-testing-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T05:46:05Z",
+      "size_kb": 16
+    },
+    {
+      "repo": "CognitiveEngine",
+      "workflows": [
+        "ci.yml",
+        "docker.yml",
+        "release.yml"
+      ],
+      "pushed_at": "2026-12-26T05:43:52Z",
+      "size_kb": 985
+    },
+    {
+      "repo": "SuperInstance",
+      "workflows": [
+        "auto-index.yml",
+        "canon-generate.yml",
+        "canon-lint.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml",
+        "publish-pypi.yml"
+      ],
+      "pushed_at": "2026-12-26T05:38:11Z",
+      "size_kb": 65869
+    },
+    {
+      "repo": "freecps",
+      "workflows": [],
+      "pushed_at": "2026-12-26T05:33:23Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "quilt-swarm",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T05:26:23Z",
+      "size_kb": 3426
+    },
+    {
+      "repo": "quilt-pincher",
       "workflows": [
         "ci.yml",
         "publish.yml"
       ],
-      "pushed_at": "2026-12-25T18:27:04Z",
-      "size_kb": 8827
+      "pushed_at": "2026-12-26T05:24:49Z",
+      "size_kb": 3047
     },
     {
-      "repo": "ternary-science",
+      "repo": "webgpu-profiler",
+      "workflows": [
+        "ci-node.yml",
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T05:24:33Z",
+      "size_kb": 355
+    },
+    {
+      "repo": "PersonalLog",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T05:23:55Z",
+      "size_kb": 10995
+    },
+    {
+      "repo": "superz-vessel",
+      "workflows": [
+        "ci-python.yml",
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-26T05:14:32Z",
+      "size_kb": 1172
+    },
+    {
+      "repo": "sunset-ecosystem",
       "workflows": [
         "ci.yml",
-        "publish.yml"
+        "code-review-personas.yml",
+        "commit-caster.yml",
+        "release.yml",
+        "security.yml"
       ],
-      "pushed_at": "2026-12-25T18:27:03Z",
-      "size_kb": 64
+      "pushed_at": "2026-12-26T05:14:27Z",
+      "size_kb": 74051
     },
     {
       "repo": "pythagorean48-codes",
       "workflows": [
         "rust-ci.yml"
       ],
-      "pushed_at": "2026-12-25T18:23:51Z",
-      "size_kb": 27698
+      "pushed_at": "2026-12-26T05:14:23Z",
+      "size_kb": 27699
     },
     {
-      "repo": "phi-lattice",
+      "repo": "prism",
       "workflows": [
-        "ci.yml"
+        "ci-rust.yml"
       ],
-      "pushed_at": "2026-12-25T18:20:41Z",
-      "size_kb": 222
+      "pushed_at": "2026-12-26T05:14:18Z",
+      "size_kb": 1995
     },
     {
-      "repo": "triple-snap",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:19:59Z",
-      "size_kb": 38
-    },
-    {
-      "repo": "tack-and-tell",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:19:38Z",
-      "size_kb": 13
-    },
-    {
-      "repo": "ternary-lattice",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:19:01Z",
-      "size_kb": 38
-    },
-    {
-      "repo": "silo-core",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:18:22Z",
-      "size_kb": 30
-    },
-    {
-      "repo": "ternary-types",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:17:36Z",
-      "size_kb": 83
-    },
-    {
-      "repo": "cudaclaw",
+      "repo": "plato-training-casino",
       "workflows": [
         "ci-rust-python.yml",
-        "ci.yml"
+        "code-review.yml"
       ],
-      "pushed_at": "2026-12-25T18:16:22Z",
-      "size_kb": 977
+      "pushed_at": "2026-12-26T05:14:13Z",
+      "size_kb": 29
     },
     {
-      "repo": "constraint-theory-core",
+      "repo": "plato-torch",
       "workflows": [
-        "ci.yml"
+        "ci-python.yml",
+        "code-review.yml"
       ],
-      "pushed_at": "2026-12-25T18:16:18Z",
-      "size_kb": 139384
+      "pushed_at": "2026-12-26T05:14:08Z",
+      "size_kb": 326
     },
     {
-      "repo": "qthe",
+      "repo": "plato-tile-split",
       "workflows": [
-        "ci.yml",
-        "groq-seat.yml"
+        "ci-rust-python.yml",
+        "code-review.yml"
       ],
-      "pushed_at": "2026-12-25T18:16:05Z",
-      "size_kb": 6487
+      "pushed_at": "2026-12-26T05:14:03Z",
+      "size_kb": 24
     },
     {
-      "repo": "exocortex-rs",
+      "repo": "plato-tile-ranker",
       "workflows": [
-        "ci.yml"
+        "ci-rust-python.yml",
+        "code-review.yml"
       ],
-      "pushed_at": "2026-12-25T18:15:12Z",
-      "size_kb": 91
+      "pushed_at": "2026-12-26T05:13:58Z",
+      "size_kb": 26
     },
     {
-      "repo": "pythagorean48",
+      "repo": "plato-tile-query",
       "workflows": [
-        "ci.yml"
+        "ci-rust-python.yml",
+        "code-review.yml"
       ],
-      "pushed_at": "2026-12-25T18:15:08Z",
-      "size_kb": 17792
-    },
-    {
-      "repo": "plato-core-rs",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:14:33Z",
-      "size_kb": 52
-    },
-    {
-      "repo": "superinstance-hdc-core",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:14:26Z",
-      "size_kb": 101254
-    },
-    {
-      "repo": "ternary-matrix",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:13:28Z",
-      "size_kb": 43
-    },
-    {
-      "repo": "penrose-memory",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:13:11Z",
-      "size_kb": 5416
-    },
-    {
-      "repo": "guard2mask",
-      "workflows": [
-        "ci-rust-python.yml"
-      ],
-      "pushed_at": "2026-12-25T18:12:45Z",
-      "size_kb": 45350
-    },
-    {
-      "repo": "symplectic-opt",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:12:01Z",
-      "size_kb": 6255
-    },
-    {
-      "repo": "penrose-ks",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:06:33Z",
-      "size_kb": 13
-    },
-    {
-      "repo": "fair-shake",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-25T18:04:45Z",
-      "size_kb": 13
+      "pushed_at": "2026-12-26T05:13:53Z",
+      "size_kb": 33
     }
   ],
   "notes": [
