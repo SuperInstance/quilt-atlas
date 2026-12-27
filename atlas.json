@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-27T05:41:58.142Z",
+  "generated_at_utc": "2026-12-27T13:12:58.170Z",
   "account": "SuperInstance",
-  "total_repos": 5387,
-  "pages_fetched": 54,
+  "total_repos": 5453,
+  "pages_fetched": 55,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2863,
-    "fleet": 1625,
-    "qthe": 466,
+    "other": 2925,
+    "fleet": 1628,
+    "qthe": 467,
     "quilt": 329,
     "jev": 60,
     "latent": 19,
@@ -16,11 +16,11 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2863
+      "other": 2925
     },
     "description": {
-      "fleet": 1213,
-      "qthe": 431,
+      "fleet": 1216,
+      "qthe": 432,
       "quilt": 56,
       "jev": 30,
       "latent": 6,
@@ -44,6 +44,7 @@
       "ab-testing-c",
       "ab-testing-rs",
       "aboracle",
+      "acausal-core",
       "ACE-Step-1.5",
       "acg_protocol",
       "activation-fn",
@@ -79,6 +80,7 @@
       "agent-ensemble",
       "agent-field",
       "agent-loop",
+      "agent-perception",
       "agent-rhythm-rs",
       "agent-riff-v3",
       "agent-riff-v4",
@@ -114,6 +116,7 @@
       "anomaly-detect",
       "ant-colony",
       "anti-gan-test",
+      "anytime-valid",
       "api-doc-generator",
       "api-gateway",
       "api-versioner",
@@ -175,8 +178,10 @@
       "bayesian-inference",
       "Bayesian-Multi-Armed-Bandits",
       "bayesian-update",
+      "bayesopt-core",
       "bc-thor",
       "bch-code",
+      "bearing-uncertainty",
       "bech32-encode",
       "bench-compare",
       "bench-runner",
@@ -227,6 +232,7 @@
       "businesslog-ai-pages",
       "businesslog-app",
       "bwt-compress",
+      "by-bearing",
       "bytecode-gen",
       "caas-api",
       "cacapn",
@@ -264,6 +270,7 @@
       "cellular-automata",
       "cellular-automata-rs",
       "Central-Error-Manager",
+      "certified-spectral-gap",
       "cf-native-backend",
       "cfd-rs",
       "cfg-analyzer",
@@ -313,6 +320,7 @@
       "cns-monitor",
       "cns-substrate",
       "coach-player",
+      "coboundary-core",
       "cocapn-ada",
       "cocapn-ai-pages",
       "cocapn-architecture",
@@ -403,6 +411,7 @@
       "conservation-cli",
       "conservation-composer",
       "conservation-conformance",
+      "conservation-core",
       "conservation-docs",
       "conservation-enforcer",
       "conservation-enforcer-rs",
@@ -450,6 +459,7 @@
       "constraint-bench-suite",
       "constraint-demos",
       "constraint-dialect",
+      "constraint-diffusion",
       "constraint-dsl",
       "constraint-dynamics",
       "constraint-gpu-kernels",
@@ -483,6 +493,7 @@
       "constraint-theory-web",
       "constraint-theory-web-1",
       "constraint-toolkit",
+      "constraint-traces",
       "constraint-viz",
       "constraints",
       "constrainttheory-ml-demo",
@@ -656,8 +667,11 @@
       "dataflow-analysis",
       "dataval-rs",
       "db-internals",
+      "dcp-core",
       "dead-reckoning-engine",
       "deadband-constrained",
+      "deadband-filter",
+      "deadband-primitive",
       "deadband-protocol",
       "deadband-python",
       "deadband-snr",
@@ -736,12 +750,14 @@
       "ds4",
       "dscode",
       "dsh-assessment",
+      "dst-core",
       "dual-band-guard",
       "dual-connection",
       "duke-lab",
       "dynamic-sandbox",
       "Dynamic-Theming",
       "dynamical-systems",
+      "e-process",
       "ec2mud",
       "ecc-rs",
       "ecosystem-conservation",
@@ -795,7 +811,9 @@
       "encodec-pytorch",
       "energy-budget",
       "entropy-code",
+      "entropy-codec",
       "entropy-conservation",
+      "entropy-estimators",
       "entropy-flow-py",
       "entropy-flow-rs",
       "entropy-gpu-rs",
@@ -819,6 +837,7 @@
       "error-forest",
       "error-forest-hub",
       "escalation-engine",
+      "escrow-crdt",
       "ESP32-Plane-Radar",
       "etcd-client",
       "euler-lagrange",
@@ -829,6 +848,8 @@
       "evo-rs",
       "Evolver",
       "evolving-sheaf-c",
+      "evolving-state-ledger",
+      "exact-int-linalg",
       "examples",
       "exception-handler",
       "exocortex-ast-cpp",
@@ -1060,6 +1081,7 @@
       "flux-verify-api",
       "flux-visual-editor",
       "flux-vm",
+      "flux-vm-core",
       "flux-vm-dispatch",
       "flux-vm-gpu",
       "flux-vm-ts",
@@ -1126,6 +1148,7 @@
       "frontends",
       "frozen-model-rl",
       "fs-layout",
+      "fuel-meter",
       "Full-stack-Free-Movie-Streaming-Website",
       "func-analysis",
       "functional-graph",
@@ -1148,6 +1171,7 @@
       "gatekeeper-as-flux-early-version",
       "gauge",
       "gauss-markov",
+      "gaussian-eisenstein",
       "gem-conservation-guardian",
       "gem-render-guardian",
       "gem-storage-guardian",
@@ -1295,6 +1319,7 @@
       "Hardware-Aware-Flagging",
       "hardware-capability-profiler",
       "harmonic-analysis",
+      "harmonic-entropy",
       "harmonic-plr-rs",
       "harness-toolkit",
       "hav-flux-bridge",
@@ -1365,6 +1390,7 @@
       "incubator",
       "inference-optimizer",
       "info-geo",
+      "info-geometry-cert",
       "information-geometry",
       "information-theory",
       "innovation-portfolio",
@@ -1380,6 +1406,7 @@
       "intercontext-map",
       "interp-spline",
       "interval-tree-rs",
+      "invariant-flow",
       "ipc-equipment",
       "isa-convergence-tools",
       "isa-v3-draft",
@@ -1388,6 +1415,7 @@
       "jacquard-anchors",
       "jam",
       "jazz-voicing-engine",
+      "jazz-voicing-engine-rs",
       "jc1-ct-bridge",
       "jester-plato-bridge",
       "jetson-compass",
@@ -1419,7 +1447,9 @@
       "kungfu",
       "l-system-rs",
       "l10n-rs",
+      "labeled-array",
       "ladder",
+      "laminar-guard",
       "landauer",
       "lapce-coverage-gap",
       "last-mile",
@@ -1637,11 +1667,13 @@
       "line-sweep-rs",
       "lineage-tracker",
       "linear-algebra-rs",
+      "linear-budget",
       "lingbot-map",
       "linguistic-polyformalism-shell",
       "linguistic-spectral",
       "liteparse-coverage",
       "live-emergence",
+      "lll-certified",
       "llm-cost-calculator",
       "LLMs-from-scratch-early-version",
       "llvm-project",
@@ -1710,6 +1742,7 @@
       "MakerLog",
       "makerlog-ai",
       "makerlog-ai-pages",
+      "manski-bounds",
       "mapper-graph",
       "marine-gpu-edge",
       "markov-blanket",
@@ -1717,6 +1750,7 @@
       "markov-chain-rs",
       "mask-lock-clips",
       "mask-locked-inference-chip",
+      "math-agent-core",
       "matrix-rs",
       "mavis-axui-feedback",
       "mavis-self-review",
@@ -1760,6 +1794,7 @@
       "mist-lab",
       "mist-voice",
       "mitochondria",
+      "mixing-certificates",
       "mmx-toolkit",
       "model-breaking",
       "model-check",
@@ -1795,6 +1830,7 @@
       "multi-model-adversarial-testing",
       "multi-provider-router",
       "multibot",
+      "multivalued-logic",
       "murex",
       "murex-test-repo",
       "murmur-plato-bridge",
@@ -1839,6 +1875,7 @@
       "nmea-bridge",
       "nmea-journal",
       "noether-guard",
+      "noether-integrators",
       "noise-gen-rs",
       "normal-form",
       "notebooklm-bridge",
@@ -1850,8 +1887,10 @@
       "numerics-interp",
       "numerics-ode",
       "nursery-v2",
+      "nuts-core",
       "nv-uefi-unlocker",
       "observation-primitive-rs",
+      "obstruction-consensus",
       "octomap",
       "octomap-conservation-poc",
       "ode-solver",
@@ -1894,6 +1933,7 @@
       "openshell-pythagorean48",
       "opensmile",
       "operational-fiction",
+      "operator-valued-free",
       "optimal-control",
       "optimization-algorithms",
       "optimized-system-monitor",
@@ -1901,6 +1941,7 @@
       "oracle1-workspace",
       "orations-metal",
       "org-audit",
+      "origin-centric-frames",
       "os-concepts",
       "Otherhere",
       "othismos",
@@ -1922,6 +1963,7 @@
       "paradigm-edges",
       "paradigm-edges-turbovec",
       "parentlog-ai",
+      "partial-identification-lp",
       "particle-swarm",
       "particle-system",
       "partition-tolerance",
@@ -2113,6 +2155,7 @@
       "plato-tile-cache",
       "plato-tile-cascade",
       "plato-tile-client",
+      "plato-tile-core",
       "plato-tile-dedup",
       "plato-tile-encoder",
       "plato-tile-export",
@@ -2196,6 +2239,8 @@
       "prompt-compiler",
       "prompt-rs",
       "promptscript",
+      "proof-carrying-decision",
+      "proof-carrying-generation",
       "proof-game-sync",
       "proof-physics-sim",
       "proof-vector-search",
@@ -2205,6 +2250,7 @@
       "protocol-adapters",
       "provenance-chain",
       "provider-abstraction-layer",
+      "pslq-stern-brocot",
       "ptx-bench",
       "ptx-room",
       "PuddnHead",
@@ -2212,6 +2258,7 @@
       "purplepincher-supersite",
       "PX4-Autopilot",
       "px4-conservation-poc",
+      "pythagorean-exact",
       "pythagorean-quantize",
       "pythagorean48",
       "pythagorean48-codes",
@@ -2238,6 +2285,7 @@
       "rate-limiter",
       "rate-limiter-rs",
       "rate-limiting-service",
+      "rational-rotations",
       "rational-rs",
       "rc-20260824-01",
       "rc-20260824-02",
@@ -2250,6 +2298,7 @@
       "rc-20260824-10",
       "rc-20260824-11",
       "rd",
+      "reactive-cells",
       "readme-generator",
       "Real-Time-Collaboration",
       "RealLog",
@@ -2359,6 +2408,7 @@
       "room-micro-models",
       "room-render",
       "room-topology",
+      "root-lattices",
       "Rotational-Transformer",
       "routing-table",
       "RTSnavigator",
@@ -2403,7 +2453,9 @@
       "semantic-field",
       "semantic-store",
       "sensor-bridge",
+      "sensor-geometry",
       "sensor-plato-bridge",
+      "seqe-guard",
       "serde",
       "serialize-rs",
       "servo-mind",
@@ -2417,6 +2469,7 @@
       "sheaf-cohomology",
       "sheaf-dynamics",
       "sheaf-laplacian",
+      "sheaf-persistence",
       "sheaf-persistence-bundle",
       "sheaf-spectral",
       "shell",
@@ -2463,6 +2516,8 @@
       "simulated-anneal",
       "simulated-annealing-c",
       "simulation-ledger",
+      "sinkhorn-certified",
+      "sinkhorn-core",
       "siyuan",
       "skenna",
       "sketch-composite-headspace",
@@ -2520,6 +2575,8 @@
       "spectral-est",
       "spectral-explorer",
       "spectral-fingerprint",
+      "spectral-gap",
+      "spectral-gap-cert",
       "spectral-graph-agent-c",
       "spectral-graph-core",
       "spectral-graph-v2",
@@ -2528,6 +2585,7 @@
       "spectral-music-v2",
       "spectral-transport",
       "spectro",
+      "splat-lattice",
       "splat-room",
       "splay-tree-rs",
       "spline-instrument",
@@ -2623,6 +2681,7 @@
       "sweep",
       "symbiont-network",
       "symbol-table",
+      "symbolic-music-core",
       "symmetry-math",
       "symmetry-math-c",
       "symmetry-math-npm",
@@ -2632,6 +2691,7 @@
       "symplectic-opt-rs",
       "symplectic-physics",
       "symplectic-spin",
+      "symreg-core",
       "sync-primitive",
       "synesis-architecture",
       "synesis-cloud-app",
@@ -2737,6 +2797,7 @@
       "tile-neon",
       "tile-opencl",
       "tile-refiner",
+      "tile-refiner-rs",
       "timeseries-db",
       "tiny-ecs",
       "tiny-neural",
@@ -2873,6 +2934,7 @@
       "west-african-math-c",
       "west-african-math-rs",
       "wheelhouse-game",
+      "which-way",
       "whistle",
       "why",
       "wiki",
@@ -3178,6 +3240,7 @@
       "copilotkit",
       "coq-unified",
       "cosmic-web",
+      "cost-algebra",
       "court",
       "court-jester",
       "crab",
@@ -3307,6 +3370,7 @@
       "erised-fleet-table",
       "erised-mirror",
       "error-catalog",
+      "escrow-budget",
       "event-bus",
       "evolutionary-strategy",
       "evolving-sheaf-rs",
@@ -4408,6 +4472,7 @@
       "symphony-runtime",
       "symplectic-fleet",
       "synclink-protocol",
+      "synergy-brainstorming",
       "synesis",
       "synesis-agents",
       "synesis-benches",
@@ -4991,6 +5056,7 @@
       "ternary-zkp",
       "three-forms-of-evidence",
       "three-forms-of-forgetting",
+      "trit-algebra",
       "warp-ternary-vote",
       "witness-is-prediction",
       "witness-spec",
@@ -5565,6 +5631,12 @@
       "lane",
       "Python"
     ],
+    "acausal-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "ACE-Step-1.5": [
       "other",
       "none",
@@ -6069,6 +6141,12 @@
       "agent",
       "Rust"
     ],
+    "agent-perception": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "agent-personal-space": [
       "fleet",
       "description",
@@ -6548,6 +6626,12 @@
       "none",
       "",
       "Shell"
+    ],
+    "anytime-valid": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "ap-compiler": [
       "fleet",
@@ -7095,6 +7179,12 @@
       "",
       "Rust"
     ],
+    "bayesopt-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "bc-thor": [
       "other",
       "none",
@@ -7118,6 +7208,12 @@
       "name",
       "quilt",
       "Python"
+    ],
+    "bearing-uncertainty": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "bech32-encode": [
       "other",
@@ -7516,6 +7612,12 @@
       "Python"
     ],
     "bwt-compress": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "by-bearing": [
       "other",
       "none",
       "",
@@ -7965,6 +8067,12 @@
       "",
       "Python"
     ],
+    "certified-spectral-gap": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "cf-deployments": [
       "fleet",
       "description",
@@ -8395,6 +8503,12 @@
       "fleet",
       "description",
       "agent",
+      "Rust"
+    ],
+    "coboundary-core": [
+      "other",
+      "none",
+      "",
       "Rust"
     ],
     "cocapn": [
@@ -9399,6 +9513,12 @@
       "",
       "Python"
     ],
+    "conservation-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "conservation-docs": [
       "other",
       "none",
@@ -9753,6 +9873,12 @@
       "",
       "C++"
     ],
+    "constraint-diffusion": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "constraint-dsl": [
       "other",
       "none",
@@ -9993,6 +10119,12 @@
       "",
       "Python"
     ],
+    "constraint-traces": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "constraint-viz": [
       "other",
       "none",
@@ -10214,6 +10346,12 @@
       "none",
       "",
       "Python"
+    ],
+    "cost-algebra": [
+      "fleet",
+      "description",
+      "receipt",
+      "Rust"
     ],
     "cost-analysis": [
       "other",
@@ -11571,6 +11709,12 @@
       "",
       "Rust"
     ],
+    "dcp-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "dead-reckoning-engine": [
       "other",
       "none",
@@ -11582,6 +11726,18 @@
       "none",
       "",
       ""
+    ],
+    "deadband-filter": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "deadband-primitive": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "deadband-protocol": [
       "other",
@@ -12255,6 +12411,12 @@
       "",
       ""
     ],
+    "dst-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "dual-band-guard": [
       "other",
       "none",
@@ -12310,6 +12472,12 @@
       ""
     ],
     "dynamical-systems": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "e-process": [
       "other",
       "none",
       "",
@@ -12723,6 +12891,12 @@
       "",
       "Rust"
     ],
+    "entropy-codec": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "entropy-conservation": [
       "other",
       "none",
@@ -12733,6 +12907,12 @@
       "fleet",
       "description",
       "fleet",
+      "Rust"
+    ],
+    "entropy-estimators": [
+      "other",
+      "none",
+      "",
       "Rust"
     ],
     "entropy-flow-py": [
@@ -12963,6 +13143,18 @@
       "",
       "Python"
     ],
+    "escrow-budget": [
+      "fleet",
+      "description",
+      "agent",
+      "Rust"
+    ],
+    "escrow-crdt": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "ESP-Flasher": [
       "qthe",
       "description",
@@ -13057,6 +13249,18 @@
       "fleet",
       "description",
       "fleet|agent",
+      "Rust"
+    ],
+    "evolving-state-ledger": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "exact-int-linalg": [
+      "other",
+      "none",
+      "",
       "Rust"
     ],
     "examples": [
@@ -16989,6 +17193,12 @@
       "fleet",
       "Rust"
     ],
+    "flux-vm-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "flux-vm-dispatch": [
       "other",
       "none",
@@ -17607,6 +17817,12 @@
       "",
       "Rust"
     ],
+    "fuel-meter": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "Full-stack-Free-Movie-Streaming-Website": [
       "other",
       "none",
@@ -17746,6 +17962,12 @@
       "Python"
     ],
     "gauss-markov": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "gaussian-eisenstein": [
       "other",
       "none",
       "",
@@ -18933,6 +19155,12 @@
       "",
       "Rust"
     ],
+    "harmonic-entropy": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "harmonic-plr-rs": [
       "other",
       "none",
@@ -19611,6 +19839,12 @@
       "",
       "Rust"
     ],
+    "info-geometry-cert": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "information-geometry": [
       "other",
       "none",
@@ -19755,6 +19989,12 @@
       "jepa",
       "Python"
     ],
+    "invariant-flow": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "ipc-equipment": [
       "other",
       "none",
@@ -19814,6 +20054,12 @@
       "none",
       "",
       "Python"
+    ],
+    "jazz-voicing-engine-rs": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "jc1-ct-bridge": [
       "other",
@@ -20259,11 +20505,23 @@
       "",
       ""
     ],
+    "labeled-array": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "ladder": [
       "other",
       "none",
       "",
       "Python"
+    ],
+    "laminar-guard": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "landauer": [
       "other",
@@ -22455,6 +22713,12 @@
       "",
       "Rust"
     ],
+    "linear-budget": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "lingbot-map": [
       "other",
       "none",
@@ -22514,6 +22778,12 @@
       "name",
       "quilt",
       ""
+    ],
+    "lll-certified": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "llm-cost-calculator": [
       "other",
@@ -23025,6 +23295,12 @@
       "",
       "JavaScript"
     ],
+    "manski-bounds": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "mapper-agent": [
       "fleet",
       "description",
@@ -23090,6 +23366,12 @@
       "none",
       "",
       "Python"
+    ],
+    "math-agent-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "matrix-rs": [
       "other",
@@ -23517,6 +23799,12 @@
       "agent",
       ""
     ],
+    "mixing-certificates": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "mmx-toolkit": [
       "other",
       "none",
@@ -23846,6 +24134,12 @@
       "none",
       "",
       "Python"
+    ],
+    "multivalued-logic": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "MuOxi": [
       "fleet",
@@ -24309,6 +24603,12 @@
       "",
       "Rust"
     ],
+    "noether-integrators": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "noise-gen-rs": [
       "other",
       "none",
@@ -24381,6 +24681,12 @@
       "",
       "Python"
     ],
+    "nuts-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "nv-uefi-unlocker": [
       "other",
       "none",
@@ -24404,6 +24710,12 @@
       "description",
       "fleet",
       ""
+    ],
+    "obstruction-consensus": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "octomap": [
       "other",
@@ -24849,6 +25161,12 @@
       "",
       "Python"
     ],
+    "operator-valued-free": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "optimal-control": [
       "other",
       "none",
@@ -24944,6 +25262,12 @@
       "none",
       "",
       ""
+    ],
+    "origin-centric-frames": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "os-concepts": [
       "other",
@@ -25274,6 +25598,12 @@
       "description",
       "agent",
       "Python"
+    ],
+    "partial-identification-lp": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "particle-swarm": [
       "other",
@@ -26931,6 +27261,12 @@
       "",
       "Python"
     ],
+    "plato-tile-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "plato-tile-current": [
       "fleet",
       "description",
@@ -27669,6 +28005,18 @@
       "",
       "TypeScript"
     ],
+    "proof-carrying-decision": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "proof-carrying-generation": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "proof-game-sync": [
       "other",
       "none",
@@ -27747,6 +28095,12 @@
       "",
       "Python"
     ],
+    "pslq-stern-brocot": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "ptx-bench": [
       "other",
       "none",
@@ -27824,6 +28178,12 @@
       "none",
       "",
       "Python"
+    ],
+    "pythagorean-exact": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "pythagorean-quantize": [
       "other",
@@ -29673,6 +30033,12 @@
       "",
       "Python"
     ],
+    "rational-rotations": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "rational-rs": [
       "other",
       "none",
@@ -29744,6 +30110,12 @@
       "none",
       "",
       "Shell"
+    ],
+    "reactive-cells": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "readme-generator": [
       "other",
@@ -30573,6 +30945,12 @@
       "",
       "Rust"
     ],
+    "root-lattices": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "ropesight": [
       "fleet",
       "description",
@@ -30963,6 +31341,12 @@
       "fleet",
       "TypeScript"
     ],
+    "sensor-geometry": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "sensor-mesh": [
       "fleet",
       "description",
@@ -30974,6 +31358,12 @@
       "none",
       "",
       "Python"
+    ],
+    "seqe-guard": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "serde": [
       "other",
@@ -31084,6 +31474,12 @@
       "Rust"
     ],
     "sheaf-laplacian": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "sheaf-persistence": [
       "other",
       "none",
       "",
@@ -31618,6 +32014,18 @@
       "C"
     ],
     "simulation-ledger": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "sinkhorn-certified": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "sinkhorn-core": [
       "other",
       "none",
       "",
@@ -32163,6 +32571,18 @@
       "fleet",
       "Rust"
     ],
+    "spectral-gap": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "spectral-gap-cert": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "spectral-graph-agent-c": [
       "other",
       "none",
@@ -32240,6 +32660,12 @@
       "none",
       "",
       "Python"
+    ],
+    "splat-lattice": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "splat-room": [
       "other",
@@ -33237,6 +33663,12 @@
       "",
       "Rust"
     ],
+    "symbolic-music-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "symmetry-math": [
       "other",
       "none",
@@ -33309,6 +33741,12 @@
       "",
       "Rust"
     ],
+    "symreg-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "sync-primitive": [
       "other",
       "none",
@@ -33319,6 +33757,12 @@
       "fleet",
       "description",
       "agent",
+      "Python"
+    ],
+    "synergy-brainstorming": [
+      "fleet",
+      "description",
+      "fleet",
       "Python"
     ],
     "synesis": [
@@ -36243,6 +36687,12 @@
       "",
       "Python"
     ],
+    "tile-refiner-rs": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "timeseries-db": [
       "other",
       "none",
@@ -36577,6 +37027,12 @@
       "other",
       "none",
       "",
+      "Rust"
+    ],
+    "trit-algebra": [
+      "qthe",
+      "description",
+      "ternary",
       "Rust"
     ],
     "tropical-algebra": [
@@ -37317,6 +37773,12 @@
       "",
       "HTML"
     ],
+    "which-way": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "whisper-sync": [
       "fleet",
       "description",
@@ -37764,189 +38226,199 @@
   },
   "top_motion": [
     {
-      "repo": "memory-crystal-early-version",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T05:41:39Z",
-      "size_kb": 38
+      "repo": "synergy-brainstorming",
+      "workflows": [],
+      "pushed_at": "2026-12-27T13:08:47Z",
+      "size_kb": 429
     },
     {
-      "repo": "lau-agent-shell",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T05:30:23Z",
-      "size_kb": 15
-    },
-    {
-      "repo": "renormalization-group",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T05:30:14Z",
-      "size_kb": 27
-    },
-    {
-      "repo": "plato-training-casino",
-      "workflows": [
-        "ci-rust-python.yml",
-        "code-review.yml"
-      ],
-      "pushed_at": "2026-12-27T05:30:04Z",
-      "size_kb": 31
-    },
-    {
-      "repo": "flux-index-rs",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T05:29:45Z",
-      "size_kb": 9
-    },
-    {
-      "repo": "constraint-audio",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T05:29:18Z",
-      "size_kb": 42
-    },
-    {
-      "repo": "holodeck-core",
+      "repo": "flux-ast",
       "workflows": [
         "ci-rust.yml"
       ],
-      "pushed_at": "2026-12-27T05:29:01Z",
-      "size_kb": 27
+      "pushed_at": "2026-12-27T13:00:28Z",
+      "size_kb": 11
     },
     {
-      "repo": "snapkit-rs",
+      "repo": "plato-kernel",
+      "workflows": [
+        "ci-rust.yml",
+        "code-review.yml"
+      ],
+      "pushed_at": "2026-12-27T12:59:25Z",
+      "size_kb": 191
+    },
+    {
+      "repo": "plato-deploy-policy",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2026-12-27T12:59:23Z",
+      "size_kb": 21
+    },
+    {
+      "repo": "lau-information-geometry",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-27T12:59:22Z",
+      "size_kb": 43
+    },
+    {
+      "repo": "lau-category-theory",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-27T12:59:19Z",
+      "size_kb": 46
+    },
+    {
+      "repo": "flux-lucid",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-27T12:59:03Z",
+      "size_kb": 20952
+    },
+    {
+      "repo": "sheaf-persistence",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-27T12:56:09Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "cost-algebra",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-27T12:56:03Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "info-geometry-cert",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-27T12:55:55Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "SuperInstance",
+      "workflows": [
+        "auto-index.yml",
+        "canon-generate.yml",
+        "canon-lint.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml",
+        "publish-pypi.yml"
+      ],
+      "pushed_at": "2026-12-27T12:55:54Z",
+      "size_kb": 53064
+    },
+    {
+      "repo": "partial-identification-lp",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-27T12:55:49Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "e-process",
       "workflows": [],
-      "pushed_at": "2026-12-27T05:28:31Z",
-      "size_kb": 20388
+      "pushed_at": "2026-12-27T12:49:44Z",
+      "size_kb": 37
     },
     {
-      "repo": "uv-cache-guardian",
+      "repo": "spectral-gap-cert",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-27T05:28:07Z",
-      "size_kb": 40
+      "pushed_at": "2026-12-27T12:49:43Z",
+      "size_kb": 11
     },
     {
-      "repo": "lau-shell-lifecycle",
+      "repo": "spectral-gap",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-27T05:27:58Z",
-      "size_kb": 16
+      "pushed_at": "2026-12-27T12:49:41Z",
+      "size_kb": 11
     },
     {
-      "repo": "evolving-sheaf-rs",
+      "repo": "deadband-primitive",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-27T05:27:53Z",
-      "size_kb": 18
+      "pushed_at": "2026-12-27T12:49:34Z",
+      "size_kb": 7
     },
     {
-      "repo": "topo-sonata",
+      "repo": "pslq-stern-brocot",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-27T05:26:55Z",
-      "size_kb": 24689
+      "pushed_at": "2026-12-27T12:48:24Z",
+      "size_kb": 8
     },
     {
-      "repo": "fleet-ensemble",
-      "workflows": [],
-      "pushed_at": "2026-12-27T05:26:42Z",
-      "size_kb": 238
-    },
-    {
-      "repo": "ternary-dockyard",
+      "repo": "ternary-entropy",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-27T05:26:04Z",
-      "size_kb": 14
+      "pushed_at": "2026-12-27T12:39:54Z",
+      "size_kb": 12550
     },
     {
-      "repo": "lau-diffusion-agents",
+      "repo": "ternary-core",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-27T05:25:30Z",
-      "size_kb": 40
-    },
-    {
-      "repo": "grand-pattern-rs",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T05:25:20Z",
-      "size_kb": 12
-    },
-    {
-      "repo": "capability-spec-rs",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T05:25:09Z",
-      "size_kb": 49
-    },
-    {
-      "repo": "ternary-grammar",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T05:24:49Z",
-      "size_kb": 16
-    },
-    {
-      "repo": "ternary-tidelight",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T05:24:41Z",
+      "pushed_at": "2026-12-27T12:39:51Z",
       "size_kb": 19
     },
     {
-      "repo": "quilt-vm-wasm",
-      "workflows": [],
-      "pushed_at": "2026-12-27T05:24:00Z",
-      "size_kb": 63
-    },
-    {
-      "repo": "strategy-transfer",
+      "repo": "dst-core",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-27T05:23:57Z",
+      "pushed_at": "2026-12-27T11:56:42Z",
+      "size_kb": 15
+    },
+    {
+      "repo": "reactive-cells",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-27T11:52:51Z",
+      "size_kb": 15
+    },
+    {
+      "repo": "nuts-core",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-27T11:49:05Z",
+      "size_kb": 21
+    },
+    {
+      "repo": "symreg-core",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-27T11:41:34Z",
       "size_kb": 16
     },
     {
-      "repo": "ternary-fence",
+      "repo": "sinkhorn-core",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-27T05:23:51Z",
-      "size_kb": 17
-    },
-    {
-      "repo": "session-miner",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T05:23:13Z",
-      "size_kb": 33
-    },
-    {
-      "repo": "monge-rs",
-      "workflows": [],
-      "pushed_at": "2026-12-27T05:22:33Z",
-      "size_kb": 20
+      "pushed_at": "2026-12-27T11:38:56Z",
+      "size_kb": 19
     }
   ],
   "notes": [
