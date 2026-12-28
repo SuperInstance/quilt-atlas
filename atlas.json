@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-28T06:24:24.606Z",
+  "generated_at_utc": "2026-12-28T22:25:47.570Z",
   "account": "SuperInstance",
-  "total_repos": 5498,
-  "pages_fetched": 55,
+  "total_repos": 5508,
+  "pages_fetched": 56,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2968,
-    "fleet": 1629,
+    "other": 2977,
+    "fleet": 1630,
     "qthe": 468,
     "quilt": 329,
     "jev": 60,
@@ -16,10 +16,10 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2968
+      "other": 2977
     },
     "description": {
-      "fleet": 1217,
+      "fleet": 1218,
       "qthe": 433,
       "quilt": 56,
       "jev": 30,
@@ -75,6 +75,7 @@
       "adinkra-math",
       "adinkra-math-npm",
       "adinkra-math-pypi",
+      "adoption-gate",
       "agent-cadence-progress",
       "agent-dna",
       "agent-ensemble",
@@ -684,6 +685,7 @@
       "deadband-sync",
       "debug-dwarf",
       "decentralized-uav-grid",
+      "decision-battery",
       "decision-ledger",
       "decision-tree-rs",
       "deckboss-1",
@@ -709,7 +711,9 @@
       "deployment-rollback",
       "describe-device",
       "desire-loop",
+      "determinism-cert",
       "dev-agent",
+      "device-fit-cert",
       "device-router",
       "dial-ecology",
       "dial-space-explorer",
@@ -850,6 +854,7 @@
       "error-forest-hub",
       "escalation-engine",
       "escrow-crdt",
+      "escrow-governor",
       "ESP32-Plane-Radar",
       "etcd-client",
       "euler-lagrange",
@@ -2287,6 +2292,7 @@
       "PX4-Autopilot",
       "px4-conservation-poc",
       "pythagorean-exact",
+      "pythagorean-hodograph",
       "pythagorean-quantize",
       "pythagorean48",
       "pythagorean48-codes",
@@ -2540,6 +2546,7 @@
       "si-symplectic-gossip",
       "si-terminal",
       "si-tropical-attention",
+      "si1-runner",
       "signal-chain",
       "signal-router",
       "signal-transduction",
@@ -2632,6 +2639,7 @@
       "spring-mass",
       "sprinter-onboarding",
       "stage",
+      "staleness-cone",
       "StarBench",
       "starship-jetsonclaw1",
       "startup-ai",
@@ -2877,6 +2885,7 @@
       "treap-rs",
       "TrendRadar",
       "tri-quarter-toolbox",
+      "Tripartite-LFM",
       "Tripartite1",
       "triple-snap",
       "triplet-miner",
@@ -3371,6 +3380,7 @@
       "dify",
       "discovery-mad-libs",
       "distill-pipeline",
+      "dl-governor",
       "dmlog-agent",
       "DMLogn8n",
       "doc-writer-vessel",
@@ -5891,6 +5901,12 @@
       "description",
       "agent",
       "Rust"
+    ],
+    "adoption-gate": [
+      "other",
+      "none",
+      "",
+      "Python"
     ],
     "adversarial-red-team": [
       "fleet",
@@ -11874,6 +11890,12 @@
       "",
       ""
     ],
+    "decision-battery": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
     "decision-ledger": [
       "other",
       "none",
@@ -12084,6 +12106,12 @@
       "",
       "Python"
     ],
+    "determinism-cert": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
     "dev-agent": [
       "other",
       "none",
@@ -12095,6 +12123,12 @@
       "description",
       "fleet",
       "TypeScript"
+    ],
+    "device-fit-cert": [
+      "other",
+      "none",
+      "",
+      "Python"
     ],
     "device-router": [
       "other",
@@ -12286,6 +12320,12 @@
       "other",
       "none",
       "",
+      "Rust"
+    ],
+    "dl-governor": [
+      "fleet",
+      "description",
+      "fleet",
       "Rust"
     ],
     "DMLog": [
@@ -13279,6 +13319,12 @@
       "Rust"
     ],
     "escrow-crdt": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "escrow-governor": [
       "other",
       "none",
       "",
@@ -18190,7 +18236,7 @@
       "other",
       "none",
       "",
-      "GDScript"
+      "Python"
     ],
     "gh-dungeons": [
       "other",
@@ -28410,6 +28456,12 @@
       "",
       "Rust"
     ],
+    "pythagorean-hodograph": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "pythagorean-quantize": [
       "other",
       "none",
@@ -32184,6 +32236,12 @@
       "fleet",
       "Rust"
     ],
+    "si1-runner": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
     "sia": [
       "fleet",
       "description",
@@ -33061,6 +33119,12 @@
       "Python"
     ],
     "stage": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "staleness-cone": [
       "other",
       "none",
       "",
@@ -37302,6 +37366,12 @@
       "fleet|agent",
       ""
     ],
+    "Tripartite-LFM": [
+      "other",
+      "none",
+      "",
+      ""
+    ],
     "tripartite-room": [
       "fleet",
       "description",
@@ -38541,203 +38611,186 @@
   },
   "top_motion": [
     {
-      "repo": "gettysburg-sim",
+      "repo": "entropy-production",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T22:15:42Z",
+      "size_kb": 29
+    },
+    {
+      "repo": "entropy-conservation-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T22:04:34Z",
+      "size_kb": 15
+    },
+    {
+      "repo": "si-spectral-gap",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T21:53:25Z",
+      "size_kb": 8
+    },
+    {
+      "repo": "spectral-graph-agent-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T21:42:22Z",
+      "size_kb": 17
+    },
+    {
+      "repo": "si-fibration-timing",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T21:31:19Z",
+      "size_kb": 4390
+    },
+    {
+      "repo": "Tripartite-LFM",
       "workflows": [],
-      "pushed_at": "2026-12-28T06:10:22Z",
+      "pushed_at": "2026-12-28T21:30:44Z",
       "size_kb": 0
     },
     {
-      "repo": "zero-poc",
-      "workflows": [
-        "react.yml",
-        "telegram.yml",
-        "think.yml"
-      ],
-      "pushed_at": "2026-12-28T06:01:27Z",
-      "size_kb": 407
-    },
-    {
-      "repo": "room-topology",
+      "repo": "ternary-chaos",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-28T05:37:34Z",
-      "size_kb": 31
+      "pushed_at": "2026-12-28T21:20:16Z",
+      "size_kb": 24
     },
     {
-      "repo": "flux-perception",
+      "repo": "lau-functional-analysis",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-28T05:30:53Z",
-      "size_kb": 9653
+      "pushed_at": "2026-12-28T21:09:14Z",
+      "size_kb": 26
     },
     {
-      "repo": "sindy-core",
+      "repo": "lau-conservation-spectral",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-28T05:30:51Z",
-      "size_kb": 7
+      "pushed_at": "2026-12-28T20:58:10Z",
+      "size_kb": 35
     },
     {
-      "repo": "lau-contact-geometry",
+      "repo": "tiny-neural",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-28T05:26:20Z",
-      "size_kb": 33
+      "pushed_at": "2026-12-28T20:47:22Z",
+      "size_kb": 26
     },
     {
-      "repo": "tropical-geometry",
+      "repo": "spectral-emotions",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-28T05:14:58Z",
-      "size_kb": 1451
+      "pushed_at": "2026-12-28T20:36:04Z",
+      "size_kb": 11
     },
     {
-      "repo": "algebraic-geometry",
+      "repo": "step-back-topology",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-28T05:04:01Z",
-      "size_kb": 27
+      "pushed_at": "2026-12-28T20:25:03Z",
+      "size_kb": 6241
     },
     {
-      "repo": "simulation-first-index",
-      "workflows": [],
-      "pushed_at": "2026-12-28T05:03:34Z",
-      "size_kb": 78
-    },
-    {
-      "repo": "superinstance-pchi-plugins",
+      "repo": "lau-measure-theory",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-28T04:58:35Z",
-      "size_kb": 330
+      "pushed_at": "2026-12-28T20:13:59Z",
+      "size_kb": 28
     },
     {
-      "repo": "agent-manifold",
+      "repo": "forge-conservation",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-28T04:52:48Z",
-      "size_kb": 30
-    },
-    {
-      "repo": "synergy-brainstorming",
-      "workflows": [],
-      "pushed_at": "2026-12-28T04:50:24Z",
-      "size_kb": 1018
-    },
-    {
-      "repo": "linear-algebra-rs",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-28T04:41:43Z",
-      "size_kb": 8785
-    },
-    {
-      "repo": "constraint-native-papers",
-      "workflows": [],
-      "pushed_at": "2026-12-28T04:10:50Z",
-      "size_kb": 5507
-    },
-    {
-      "repo": "stage",
-      "workflows": [
-        "night.yml"
-      ],
-      "pushed_at": "2026-12-28T03:17:05Z",
-      "size_kb": 47
-    },
-    {
-      "repo": "AI-Writings",
-      "workflows": [
-        "bruno-adr.yml",
-        "ci.yml",
-        "corpus-guard.yml",
-        "corpus.yml",
-        "landing-page.yml",
-        "probe-aiw-vault.yml",
-        "publish-jev-client.yml",
-        "publish-jev-core.yml",
-        "publish-jev-decide.yml",
-        "recorder-selftest.yml",
-        "snowball-rsi-gan.yml"
-      ],
-      "pushed_at": "2026-12-28T02:18:05Z",
-      "size_kb": 3794994
-    },
-    {
-      "repo": "SuperInstance-papers",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-28T01:58:39Z",
-      "size_kb": 33689
-    },
-    {
-      "repo": "SuperInstance",
-      "workflows": [
-        "anti-strip.yml",
-        "auto-index.yml",
-        "canon-generate.yml",
-        "canon-lint.yml",
-        "ci.yml",
-        "deploy-docs.yml",
-        "pages.yml",
-        "publish-pypi.yml"
-      ],
-      "pushed_at": "2026-12-28T01:43:39Z",
-      "size_kb": 54061
-    },
-    {
-      "repo": "constraint-governor",
-      "workflows": [],
-      "pushed_at": "2026-12-28T01:12:23Z",
+      "pushed_at": "2026-12-28T20:02:55Z",
       "size_kb": 14
     },
     {
-      "repo": "vera",
-      "workflows": [],
-      "pushed_at": "2026-12-28T00:30:26Z",
-      "size_kb": 468
-    },
-    {
-      "repo": "deadband-link-unoq",
+      "repo": "si-topological-protect",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-28T00:24:12Z",
-      "size_kb": 16
+      "pushed_at": "2026-12-28T19:51:52Z",
+      "size_kb": 9
     },
     {
-      "repo": "relam",
-      "workflows": [],
-      "pushed_at": "2026-12-27T23:31:10Z",
-      "size_kb": 778
-    },
-    {
-      "repo": "relam-audit",
-      "workflows": [],
-      "pushed_at": "2026-12-27T23:02:21Z",
-      "size_kb": 10
-    },
-    {
-      "repo": "agent-inbox",
+      "repo": "lau-modular-agents",
       "workflows": [
-        "dr_round.py",
-        "file_disputes.py",
-        "replay-disputant.yml",
-        "replay_sample.py",
-        "select_sample.py"
+        "ci.yml"
       ],
-      "pushed_at": "2026-12-27T22:56:56Z",
-      "size_kb": 132571
+      "pushed_at": "2026-12-28T19:40:50Z",
+      "size_kb": 37
+    },
+    {
+      "repo": "lau-quantum-topology-agents",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T19:29:44Z",
+      "size_kb": 41
+    },
+    {
+      "repo": "lau-quantum-groups-agents",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T19:18:49Z",
+      "size_kb": 29
+    },
+    {
+      "repo": "deadband-sync",
+      "workflows": [],
+      "pushed_at": "2026-12-28T19:18:25Z",
+      "size_kb": 31
+    },
+    {
+      "repo": "si1-runner",
+      "workflows": [],
+      "pushed_at": "2026-12-28T19:17:14Z",
+      "size_kb": 44
+    },
+    {
+      "repo": "escrow-governor",
+      "workflows": [],
+      "pushed_at": "2026-12-28T19:13:27Z",
+      "size_kb": 20
+    },
+    {
+      "repo": "escrow-crdt",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T19:13:15Z",
+      "size_kb": 22
+    },
+    {
+      "repo": "escrow-budget",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T19:13:03Z",
+      "size_kb": 36
+    },
+    {
+      "repo": "decision-battery",
+      "workflows": [],
+      "pushed_at": "2026-12-28T19:12:51Z",
+      "size_kb": 42
     }
   ],
   "notes": [
