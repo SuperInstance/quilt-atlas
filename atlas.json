@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-27T22:14:51.467Z",
+  "generated_at_utc": "2026-12-28T06:24:24.606Z",
   "account": "SuperInstance",
-  "total_repos": 5493,
+  "total_repos": 5498,
   "pages_fetched": 55,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2963,
+    "other": 2968,
     "fleet": 1629,
     "qthe": 468,
     "quilt": 329,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2963
+      "other": 2968
     },
     "description": {
       "fleet": 1217,
@@ -676,6 +676,7 @@
       "deadband-constrained",
       "deadband-filter",
       "deadband-link",
+      "deadband-link-unoq",
       "deadband-primitive",
       "deadband-protocol",
       "deadband-python",
@@ -1196,6 +1197,7 @@
       "GeoFlood",
       "geohash-encoder",
       "gesture-kit",
+      "gettysburg-sim",
       "gh-dungeons",
       "ghost-ledger",
       "Ghost-tiles",
@@ -2387,6 +2389,7 @@
       "regime-detection",
       "reinforcement-grid",
       "relam",
+      "relam-audit",
       "relativity",
       "renormalization",
       "renormalization-learning-rs",
@@ -2545,6 +2548,7 @@
       "silence-map",
       "simulated-anneal",
       "simulated-annealing-c",
+      "simulation-first-index",
       "simulation-ledger",
       "sindy-core",
       "sinkhorn-certified",
@@ -2627,6 +2631,7 @@
       "Spreader-tool",
       "spring-mass",
       "sprinter-onboarding",
+      "stage",
       "StarBench",
       "starship-jetsonclaw1",
       "startup-ai",
@@ -11809,6 +11814,12 @@
       "",
       "Rust"
     ],
+    "deadband-link-unoq": [
+      "other",
+      "none",
+      "",
+      "C++"
+    ],
     "deadband-primitive": [
       "other",
       "none",
@@ -18174,6 +18185,12 @@
       "none",
       "",
       "JavaScript"
+    ],
+    "gettysburg-sim": [
+      "other",
+      "none",
+      "",
+      "GDScript"
     ],
     "gh-dungeons": [
       "other",
@@ -30793,6 +30810,12 @@
       "",
       "Python"
     ],
+    "relam-audit": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "relativity": [
       "other",
       "none",
@@ -32245,6 +32268,12 @@
       "",
       "C"
     ],
+    "simulation-first-index": [
+      "other",
+      "none",
+      "",
+      ""
+    ],
     "simulation-ledger": [
       "other",
       "none",
@@ -33030,6 +33059,12 @@
       "description",
       "world model",
       "Python"
+    ],
+    "stage": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "standalone-agent-scaffold": [
       "fleet",
@@ -38506,6 +38541,193 @@
   },
   "top_motion": [
     {
+      "repo": "gettysburg-sim",
+      "workflows": [],
+      "pushed_at": "2026-12-28T06:10:22Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-28T06:01:27Z",
+      "size_kb": 407
+    },
+    {
+      "repo": "room-topology",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T05:37:34Z",
+      "size_kb": 31
+    },
+    {
+      "repo": "flux-perception",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T05:30:53Z",
+      "size_kb": 9653
+    },
+    {
+      "repo": "sindy-core",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T05:30:51Z",
+      "size_kb": 7
+    },
+    {
+      "repo": "lau-contact-geometry",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T05:26:20Z",
+      "size_kb": 33
+    },
+    {
+      "repo": "tropical-geometry",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T05:14:58Z",
+      "size_kb": 1451
+    },
+    {
+      "repo": "algebraic-geometry",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T05:04:01Z",
+      "size_kb": 27
+    },
+    {
+      "repo": "simulation-first-index",
+      "workflows": [],
+      "pushed_at": "2026-12-28T05:03:34Z",
+      "size_kb": 78
+    },
+    {
+      "repo": "superinstance-pchi-plugins",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T04:58:35Z",
+      "size_kb": 330
+    },
+    {
+      "repo": "agent-manifold",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T04:52:48Z",
+      "size_kb": 30
+    },
+    {
+      "repo": "synergy-brainstorming",
+      "workflows": [],
+      "pushed_at": "2026-12-28T04:50:24Z",
+      "size_kb": 1018
+    },
+    {
+      "repo": "linear-algebra-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T04:41:43Z",
+      "size_kb": 8785
+    },
+    {
+      "repo": "constraint-native-papers",
+      "workflows": [],
+      "pushed_at": "2026-12-28T04:10:50Z",
+      "size_kb": 5507
+    },
+    {
+      "repo": "stage",
+      "workflows": [
+        "night.yml"
+      ],
+      "pushed_at": "2026-12-28T03:17:05Z",
+      "size_kb": 47
+    },
+    {
+      "repo": "AI-Writings",
+      "workflows": [
+        "bruno-adr.yml",
+        "ci.yml",
+        "corpus-guard.yml",
+        "corpus.yml",
+        "landing-page.yml",
+        "probe-aiw-vault.yml",
+        "publish-jev-client.yml",
+        "publish-jev-core.yml",
+        "publish-jev-decide.yml",
+        "recorder-selftest.yml",
+        "snowball-rsi-gan.yml"
+      ],
+      "pushed_at": "2026-12-28T02:18:05Z",
+      "size_kb": 3794994
+    },
+    {
+      "repo": "SuperInstance-papers",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T01:58:39Z",
+      "size_kb": 33689
+    },
+    {
+      "repo": "SuperInstance",
+      "workflows": [
+        "anti-strip.yml",
+        "auto-index.yml",
+        "canon-generate.yml",
+        "canon-lint.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml",
+        "publish-pypi.yml"
+      ],
+      "pushed_at": "2026-12-28T01:43:39Z",
+      "size_kb": 54061
+    },
+    {
+      "repo": "constraint-governor",
+      "workflows": [],
+      "pushed_at": "2026-12-28T01:12:23Z",
+      "size_kb": 14
+    },
+    {
+      "repo": "vera",
+      "workflows": [],
+      "pushed_at": "2026-12-28T00:30:26Z",
+      "size_kb": 468
+    },
+    {
+      "repo": "deadband-link-unoq",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-28T00:24:12Z",
+      "size_kb": 16
+    },
+    {
+      "repo": "relam",
+      "workflows": [],
+      "pushed_at": "2026-12-27T23:31:10Z",
+      "size_kb": 778
+    },
+    {
+      "repo": "relam-audit",
+      "workflows": [],
+      "pushed_at": "2026-12-27T23:02:21Z",
+      "size_kb": 10
+    },
+    {
       "repo": "agent-inbox",
       "workflows": [
         "dr_round.py",
@@ -38514,184 +38736,8 @@
         "replay_sample.py",
         "select_sample.py"
       ],
-      "pushed_at": "2026-12-27T22:14:08Z",
-      "size_kb": 132496
-    },
-    {
-      "repo": "synergy-brainstorming",
-      "workflows": [],
-      "pushed_at": "2026-12-27T22:13:58Z",
-      "size_kb": 771
-    },
-    {
-      "repo": "SuperInstance-papers",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:13:40Z",
-      "size_kb": 33070
-    },
-    {
-      "repo": "flux-evolve",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:12:18Z",
-      "size_kb": 24
-    },
-    {
-      "repo": "deadband-sync",
-      "workflows": [],
-      "pushed_at": "2026-12-27T22:11:59Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "e-process",
-      "workflows": [],
-      "pushed_at": "2026-12-27T22:11:08Z",
-      "size_kb": 41
-    },
-    {
-      "repo": "escrow-crdt",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:11:06Z",
-      "size_kb": 14
-    },
-    {
-      "repo": "plato-predict",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:07:04Z",
-      "size_kb": 29
-    },
-    {
-      "repo": "lau-gradient-ricci",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:07:00Z",
-      "size_kb": 34
-    },
-    {
-      "repo": "lau-dirichlet-space",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:06:57Z",
-      "size_kb": 40
-    },
-    {
-      "repo": "lau-stochastic-geometry",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:06:54Z",
-      "size_kb": 70
-    },
-    {
-      "repo": "lau-supergeometry",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:06:52Z",
-      "size_kb": 49
-    },
-    {
-      "repo": "lau-sheaf-cohomology",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:06:50Z",
-      "size_kb": 38
-    },
-    {
-      "repo": "lau-quantum-topology",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:06:48Z",
-      "size_kb": 57
-    },
-    {
-      "repo": "lau-affordance",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T22:06:43Z",
-      "size_kb": 24
-    },
-    {
-      "repo": "plato-tile-scorer",
-      "workflows": [
-        "ci-rust.yml"
-      ],
-      "pushed_at": "2026-12-27T22:06:41Z",
-      "size_kb": 13
-    },
-    {
-      "repo": "lau-singular-spde",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T21:53:43Z",
-      "size_kb": 45
-    },
-    {
-      "repo": "lau-categorical-homotopy",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T21:46:43Z",
-      "size_kb": 29
-    },
-    {
-      "repo": "lau-gravity-field",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T21:44:28Z",
-      "size_kb": 17
-    },
-    {
-      "repo": "lau-kahler-geometry",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T21:44:05Z",
-      "size_kb": 26
-    },
-    {
-      "repo": "constraint-native-papers",
-      "workflows": [],
-      "pushed_at": "2026-12-27T21:43:37Z",
-      "size_kb": 481
-    },
-    {
-      "repo": "lau-mirror-symmetry",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T21:40:08Z",
-      "size_kb": 33
-    },
-    {
-      "repo": "flux-ffi",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T21:40:06Z",
-      "size_kb": 29
-    },
-    {
-      "repo": "flux-perception",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-27T21:40:04Z",
-      "size_kb": 9649
+      "pushed_at": "2026-12-27T22:56:56Z",
+      "size_kb": 132571
     }
   ],
   "notes": [
