@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-29T07:02:14.998Z",
+  "generated_at_utc": "2026-12-29T19:56:26.000Z",
   "account": "SuperInstance",
-  "total_repos": 5509,
+  "total_repos": 5510,
   "pages_fetched": 56,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2977,
+    "other": 2978,
     "fleet": 1631,
     "qthe": 468,
     "quilt": 329,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2977
+      "other": 2978
     },
     "description": {
       "fleet": 1219,
@@ -1319,6 +1319,7 @@
       "graphite-geometric-algebra",
       "graphql-rs",
       "gravity-well-protocol",
+      "gridclaw",
       "griot-math",
       "griot-math-c",
       "griot-math-pypi",
@@ -19204,6 +19205,12 @@
       "description",
       "fleet|agent",
       "Go"
+    ],
+    "gridclaw": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "griot-math": [
       "other",
@@ -38618,193 +38625,185 @@
   },
   "top_motion": [
     {
-      "repo": "morse-theory",
-      "workflows": [
-        "ci.yml",
-        "publish.yml"
-      ],
-      "pushed_at": "2026-12-29T06:52:09Z",
-      "size_kb": 7
-    },
-    {
-      "repo": "lau-tensor-midi",
+      "repo": "kintsugi-math-wasm",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T06:41:05Z",
+      "pushed_at": "2026-12-29T19:51:37Z",
+      "size_kb": 11
+    },
+    {
+      "repo": "griot-math-wasm",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T19:40:33Z",
+      "size_kb": 10
+    },
+    {
+      "repo": "ternary-electromagnetism",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T19:29:28Z",
+      "size_kb": 16
+    },
+    {
+      "repo": "headspace-rs",
+      "workflows": [],
+      "pushed_at": "2026-12-29T19:18:48Z",
+      "size_kb": 46
+    },
+    {
+      "repo": "fleet-ecology",
+      "workflows": [],
+      "pushed_at": "2026-12-29T19:18:05Z",
+      "size_kb": 7798
+    },
+    {
+      "repo": "lau-combinatorics",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T19:03:59Z",
+      "size_kb": 29
+    },
+    {
+      "repo": "evolutionary-strategy",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T18:52:54Z",
+      "size_kb": 15
+    },
+    {
+      "repo": "combinatorics",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T18:42:07Z",
+      "size_kb": 25
+    },
+    {
+      "repo": "ternary-sheaf",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T18:30:49Z",
+      "size_kb": 16
+    },
+    {
+      "repo": "ternary-homology",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T18:18:29Z",
       "size_kb": 20
     },
     {
-      "repo": "lau-neural-networks",
+      "repo": "lau-number-theory",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T06:30:02Z",
-      "size_kb": 28
+      "pushed_at": "2026-12-29T18:07:32Z",
+      "size_kb": 59498
     },
     {
-      "repo": "decision-battery",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T06:21:26Z",
-      "size_kb": 42
-    },
-    {
-      "repo": "lau-gpu-compute",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T06:19:01Z",
-      "size_kb": 29
-    },
-    {
-      "repo": "ternary-lattice-gc",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T06:08:01Z",
-      "size_kb": 6865
-    },
-    {
-      "repo": "ternary-crystal",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T05:56:53Z",
-      "size_kb": 15
-    },
-    {
-      "repo": "lau-stochastic-homotopy",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T05:45:50Z",
-      "size_kb": 48
-    },
-    {
-      "repo": "lau-fluid-dynamics",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T05:45:36Z",
-      "size_kb": 35
-    },
-    {
-      "repo": "terminal-spectral-harness",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T05:34:40Z",
-      "size_kb": 15
-    },
-    {
-      "repo": "plato-spectral",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T05:23:43Z",
-      "size_kb": 8885
-    },
-    {
-      "repo": "lau-kalman-hodge",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T05:12:50Z",
-      "size_kb": 29
-    },
-    {
-      "repo": "lau-ecosystem-unified",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T05:01:30Z",
-      "size_kb": 35
-    },
-    {
-      "repo": "emergent-coupling",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T04:50:13Z",
-      "size_kb": 12
-    },
-    {
-      "repo": "witness-topology-rs",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T04:39:08Z",
-      "size_kb": 21
-    },
-    {
-      "repo": "lau-symplectic-geometry",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T04:28:05Z",
-      "size_kb": 35
-    },
-    {
-      "repo": "lau-cryptography",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T04:17:16Z",
-      "size_kb": 75671
-    },
-    {
-      "repo": "grand-pattern-topology",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T04:05:57Z",
-      "size_kb": 14
-    },
-    {
-      "repo": "grand-pattern-experiments",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T04:05:51Z",
-      "size_kb": 6281
-    },
-    {
-      "repo": "sheaf-laplacian",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T03:51:38Z",
-      "size_kb": 5063
-    },
-    {
-      "repo": "topological-flow",
+      "repo": "constraint-governor",
       "workflows": [],
-      "pushed_at": "2026-12-29T03:40:32Z",
-      "size_kb": 7
+      "pushed_at": "2026-12-29T18:00:41Z",
+      "size_kb": 114
     },
     {
-      "repo": "quantum-thermo",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T03:29:28Z",
-      "size_kb": 33
-    },
-    {
-      "repo": "lau-topological-data-analysis",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T03:18:38Z",
-      "size_kb": 34
-    },
-    {
-      "repo": "Tripartite-LFM",
+      "repo": "deadband-sync",
       "workflows": [],
-      "pushed_at": "2026-12-29T01:57:52Z",
-      "size_kb": 979
+      "pushed_at": "2026-12-29T18:00:39Z",
+      "size_kb": 78
+    },
+    {
+      "repo": "seqe-guard",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T18:00:37Z",
+      "size_kb": 84
+    },
+    {
+      "repo": "e-process",
+      "workflows": [],
+      "pushed_at": "2026-12-29T18:00:35Z",
+      "size_kb": 129
+    },
+    {
+      "repo": "quilt",
+      "workflows": [
+        "ci.yml",
+        "publish-rubygems.yml"
+      ],
+      "pushed_at": "2026-12-29T18:00:08Z",
+      "size_kb": 15852
+    },
+    {
+      "repo": "categorical-coordination",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T17:56:22Z",
+      "size_kb": 6970
+    },
+    {
+      "repo": "adjunction",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T17:45:21Z",
+      "size_kb": 27
+    },
+    {
+      "repo": "ternary-tensor-parallel",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T17:34:17Z",
+      "size_kb": 16
+    },
+    {
+      "repo": "ternary-ecology",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T17:23:14Z",
+      "size_kb": 16
+    },
+    {
+      "repo": "signaling-games",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T17:23:07Z",
+      "size_kb": 26
+    },
+    {
+      "repo": "si-variational-bayes",
+      "workflows": [],
+      "pushed_at": "2026-12-29T17:22:59Z",
+      "size_kb": 61383
+    },
+    {
+      "repo": "bayesian-game",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T17:11:42Z",
+      "size_kb": 9871
+    },
+    {
+      "repo": "lau-persistent-homology",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T17:00:39Z",
+      "size_kb": 36
     }
   ],
   "notes": [
