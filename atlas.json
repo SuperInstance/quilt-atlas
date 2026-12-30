@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-29T19:56:26.000Z",
+  "generated_at_utc": "2026-12-30T06:19:59.460Z",
   "account": "SuperInstance",
-  "total_repos": 5510,
+  "total_repos": 5521,
   "pages_fetched": 56,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2978,
+    "other": 2989,
     "fleet": 1631,
     "qthe": 468,
     "quilt": 329,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2978
+      "other": 2989
     },
     "description": {
       "fleet": 1219,
@@ -62,6 +62,7 @@
       "activelog-claude",
       "ActiveLog-MVP",
       "ActiveLog-TechnicalRepo",
+      "actor-clocks",
       "actor-dispatcher",
       "actor-pool",
       "actor-router",
@@ -82,6 +83,7 @@
       "agent-field",
       "agent-loop",
       "agent-perception",
+      "agent-playtest",
       "agent-rhythm-rs",
       "agent-riff-v3",
       "agent-riff-v4",
@@ -118,6 +120,7 @@
       "ant-colony",
       "anti-gan-test",
       "anytime-valid",
+      "anytime-valid-quantized",
       "api-doc-generator",
       "api-gateway",
       "api-versioner",
@@ -772,6 +775,7 @@
       "Dynamic-Theming",
       "dynamical-systems",
       "e-currency",
+      "e-fixed",
       "e-process",
       "ec2mud",
       "ecc-rs",
@@ -788,6 +792,7 @@
       "edge-llama",
       "Edge-Native",
       "edge-weight",
+      "edge-witness",
       "edgenative-ai",
       "editors",
       "education",
@@ -1331,6 +1336,7 @@
       "grpc-rust",
       "guard-constraints",
       "guard-dsl",
+      "guard-order",
       "guard2mask",
       "guard2mask-gpu",
       "guardc",
@@ -1394,6 +1400,8 @@
       "home-ai",
       "homology-engine",
       "homomorphic-hash",
+      "honest-core",
+      "honest-silence",
       "horse-shell",
       "huffman-entropy",
       "hwscan",
@@ -2648,6 +2656,7 @@
       "state-machine",
       "statechart-core",
       "statemachine-rs",
+      "statement-fidelity",
       "statistical-learning",
       "step-back-operator",
       "step-back-topology",
@@ -2657,6 +2666,7 @@
       "streamer",
       "streaming-response-handler",
       "string-search-rs",
+      "strip-check",
       "studies",
       "study-smartcomponent",
       "study-weird-roblox-ai",
@@ -2838,6 +2848,7 @@
       "thought-amplifier",
       "tick-engine",
       "tick-engine-v2",
+      "tick-tape",
       "tidepool",
       "tile-chain",
       "tile-compiler",
@@ -5820,6 +5831,12 @@
       "",
       ""
     ],
+    "actor-clocks": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "actor-dispatcher": [
       "other",
       "none",
@@ -6233,6 +6250,12 @@
       "description",
       "agent",
       "Rust"
+    ],
+    "agent-playtest": [
+      "other",
+      "none",
+      "",
+      ""
     ],
     "agent-polyrhythm": [
       "fleet",
@@ -6701,6 +6724,12 @@
       "none",
       "",
       "Rust"
+    ],
+    "anytime-valid-quantized": [
+      "other",
+      "none",
+      "",
+      "Lean"
     ],
     "ap-compiler": [
       "fleet",
@@ -12642,6 +12671,12 @@
       "",
       "Rust"
     ],
+    "e-fixed": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "e-process": [
       "other",
       "none",
@@ -12773,6 +12808,12 @@
       "none",
       "",
       "JavaScript"
+    ],
+    "edge-witness": [
+      "other",
+      "none",
+      "",
+      "Python"
     ],
     "edgenative-ai": [
       "other",
@@ -19302,6 +19343,12 @@
       "",
       ""
     ],
+    "guard-order": [
+      "other",
+      "none",
+      "",
+      "Lean"
+    ],
     "guard2mask": [
       "other",
       "none",
@@ -19837,6 +19884,18 @@
       "Rust"
     ],
     "homomorphic-hash": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "honest-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "honest-silence": [
       "other",
       "none",
       "",
@@ -33198,6 +33257,12 @@
       "",
       ""
     ],
+    "statement-fidelity": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
     "statistical-learning": [
       "other",
       "none",
@@ -33277,6 +33342,12 @@
       "Python"
     ],
     "string-search-rs": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "strip-check": [
       "other",
       "none",
       "",
@@ -37002,6 +37073,12 @@
       "",
       "Rust"
     ],
+    "tick-tape": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "tide-pool": [
       "fleet",
       "description",
@@ -38625,185 +38702,195 @@
   },
   "top_motion": [
     {
-      "repo": "kintsugi-math-wasm",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T19:51:37Z",
-      "size_kb": 11
-    },
-    {
-      "repo": "griot-math-wasm",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T19:40:33Z",
-      "size_kb": 10
-    },
-    {
-      "repo": "ternary-electromagnetism",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T19:29:28Z",
-      "size_kb": 16
-    },
-    {
-      "repo": "headspace-rs",
+      "repo": "Tripartite-LFM",
       "workflows": [],
-      "pushed_at": "2026-12-29T19:18:48Z",
-      "size_kb": 46
+      "pushed_at": "2026-12-30T06:19:38Z",
+      "size_kb": 1090
     },
     {
-      "repo": "fleet-ecology",
+      "repo": "anytime-valid-quantized",
       "workflows": [],
-      "pushed_at": "2026-12-29T19:18:05Z",
-      "size_kb": 7798
+      "pushed_at": "2026-12-30T05:48:47Z",
+      "size_kb": 64
     },
     {
-      "repo": "lau-combinatorics",
+      "repo": "edge-witness",
+      "workflows": [],
+      "pushed_at": "2026-12-30T05:43:19Z",
+      "size_kb": 41
+    },
+    {
+      "repo": "guard-order",
+      "workflows": [],
+      "pushed_at": "2026-12-30T05:34:45Z",
+      "size_kb": 13
+    },
+    {
+      "repo": "statement-fidelity",
+      "workflows": [],
+      "pushed_at": "2026-12-30T05:05:15Z",
+      "size_kb": 48
+    },
+    {
+      "repo": "agent-playtest",
+      "workflows": [],
+      "pushed_at": "2026-12-30T05:01:05Z",
+      "size_kb": 23
+    },
+    {
+      "repo": "AI-Writings",
+      "workflows": [
+        "bruno-adr.yml",
+        "ci.yml",
+        "corpus-guard.yml",
+        "corpus.yml",
+        "landing-page.yml",
+        "probe-aiw-vault.yml",
+        "publish-jev-client.yml",
+        "publish-jev-core.yml",
+        "publish-jev-decide.yml",
+        "recorder-selftest.yml",
+        "snowball-rsi-gan.yml"
+      ],
+      "pushed_at": "2026-12-30T03:14:11Z",
+      "size_kb": 3795395
+    },
+    {
+      "repo": "casting-call",
+      "workflows": [
+        "ci.yml",
+        "tests.yml"
+      ],
+      "pushed_at": "2026-12-30T02:58:11Z",
+      "size_kb": 540
+    },
+    {
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2026-12-30T02:57:17Z",
+      "size_kb": 413
+    },
+    {
+      "repo": "gridclaw",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T19:03:59Z",
-      "size_kb": 29
+      "pushed_at": "2026-12-30T00:24:56Z",
+      "size_kb": 83
     },
     {
-      "repo": "evolutionary-strategy",
+      "repo": "ternary-current",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T18:52:54Z",
-      "size_kb": 15
-    },
-    {
-      "repo": "combinatorics",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T18:42:07Z",
-      "size_kb": 25
-    },
-    {
-      "repo": "ternary-sheaf",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T18:30:49Z",
-      "size_kb": 16
-    },
-    {
-      "repo": "ternary-homology",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T18:18:29Z",
+      "pushed_at": "2026-12-29T23:13:41Z",
       "size_kb": 20
     },
     {
-      "repo": "lau-number-theory",
+      "repo": "ternary-routing",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T18:07:32Z",
-      "size_kb": 59498
+      "pushed_at": "2026-12-29T23:02:39Z",
+      "size_kb": 18
     },
     {
-      "repo": "constraint-governor",
+      "repo": "ternary-optimizer",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T22:51:35Z",
+      "size_kb": 32
+    },
+    {
+      "repo": "ternary-grad",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T22:51:25Z",
+      "size_kb": 20
+    },
+    {
+      "repo": "ternary-distill",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T22:40:30Z",
+      "size_kb": 17
+    },
+    {
+      "repo": "lau-collections",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T22:29:32Z",
+      "size_kb": 13
+    },
+    {
+      "repo": "plato-serialize",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T22:29:12Z",
+      "size_kb": 15
+    },
+    {
+      "repo": "plato-runtime",
       "workflows": [],
-      "pushed_at": "2026-12-29T18:00:41Z",
-      "size_kb": 114
+      "pushed_at": "2026-12-29T22:18:02Z",
+      "size_kb": 35
     },
     {
-      "repo": "deadband-sync",
-      "workflows": [],
-      "pushed_at": "2026-12-29T18:00:39Z",
-      "size_kb": 78
-    },
-    {
-      "repo": "seqe-guard",
+      "repo": "lau-relativity",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T18:00:37Z",
-      "size_kb": 84
+      "pushed_at": "2026-12-29T22:17:52Z",
+      "size_kb": 25
     },
     {
-      "repo": "e-process",
-      "workflows": [],
-      "pushed_at": "2026-12-29T18:00:35Z",
-      "size_kb": 129
-    },
-    {
-      "repo": "quilt",
-      "workflows": [
-        "ci.yml",
-        "publish-rubygems.yml"
-      ],
-      "pushed_at": "2026-12-29T18:00:08Z",
-      "size_kb": 15852
-    },
-    {
-      "repo": "categorical-coordination",
+      "repo": "ternary-reservoir",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T17:56:22Z",
-      "size_kb": 6970
-    },
-    {
-      "repo": "adjunction",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T17:45:21Z",
-      "size_kb": 27
-    },
-    {
-      "repo": "ternary-tensor-parallel",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T17:34:17Z",
+      "pushed_at": "2026-12-29T22:04:12Z",
       "size_kb": 16
     },
     {
-      "repo": "ternary-ecology",
+      "repo": "ternary-membrane",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T17:23:14Z",
+      "pushed_at": "2026-12-29T21:53:10Z",
+      "size_kb": 20
+    },
+    {
+      "repo": "ternary-epidemic",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-29T21:42:07Z",
       "size_kb": 16
     },
     {
-      "repo": "signaling-games",
+      "repo": "ternary-envelope",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T17:23:07Z",
-      "size_kb": 26
+      "pushed_at": "2026-12-29T21:31:04Z",
+      "size_kb": 14
     },
     {
-      "repo": "si-variational-bayes",
-      "workflows": [],
-      "pushed_at": "2026-12-29T17:22:59Z",
-      "size_kb": 61383
-    },
-    {
-      "repo": "bayesian-game",
+      "repo": "ternary-crossfader",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T17:11:42Z",
-      "size_kb": 9871
-    },
-    {
-      "repo": "lau-persistent-homology",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T17:00:39Z",
-      "size_kb": 36
+      "pushed_at": "2026-12-29T21:20:03Z",
+      "size_kb": 17
     }
   ],
   "notes": [
