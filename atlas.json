@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-30T06:19:59.460Z",
+  "generated_at_utc": "2026-12-30T19:29:48.394Z",
   "account": "SuperInstance",
-  "total_repos": 5521,
+  "total_repos": 5562,
   "pages_fetched": 56,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 2989,
-    "fleet": 1631,
-    "qthe": 468,
+    "other": 3023,
+    "fleet": 1632,
+    "qthe": 474,
     "quilt": 329,
     "jev": 60,
     "latent": 19,
@@ -16,11 +16,11 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 2989
+      "other": 3023
     },
     "description": {
-      "fleet": 1219,
-      "qthe": 433,
+      "fleet": 1220,
+      "qthe": 438,
       "quilt": 56,
       "jev": 30,
       "latent": 6,
@@ -28,7 +28,7 @@
     },
     "name": {
       "quilt": 273,
-      "qthe": 35,
+      "qthe": 36,
       "fleet": 412,
       "jev": 30,
       "moth": 22,
@@ -45,8 +45,10 @@
       "ab-testing-rs",
       "aboracle",
       "acausal-core",
+      "account-model",
       "ACE-Step-1.5",
       "acg_protocol",
+      "ackermann_function",
       "activation-fn",
       "active-inference",
       "active-probe",
@@ -172,6 +174,7 @@
       "baml",
       "band-ensemble-rs",
       "bandit-learner",
+      "bare-lattice",
       "base58-check",
       "base60-lattice",
       "BasicC2",
@@ -215,6 +218,7 @@
       "bootcamp-engine",
       "bottle-seed",
       "bounded-model",
+      "box-state",
       "bplus-tree",
       "braid-group-rs",
       "branch-bound",
@@ -247,6 +251,9 @@
       "cache-rs",
       "caching-service",
       "caching-service-rs",
+      "camel-codec",
+      "camel-exact",
+      "camel-guard",
       "canary-3lang",
       "canary-release",
       "candor",
@@ -294,6 +301,7 @@
       "cheetahclaws",
       "cheflog-ai",
       "chern-classes",
+      "chess-core",
       "chess-dojo-v2",
       "chess-engine",
       "chiaroscuro",
@@ -305,6 +313,7 @@
       "circuit-breaker-archive",
       "circuit-breaker-rs",
       "circuitbreaker-rs",
+      "claim-surface",
       "Claude-Abstraction",
       "claude-code-vessel",
       "Claude-PRISM-CF",
@@ -512,6 +521,7 @@
       "container-runtime",
       "context-limits",
       "context-serializer",
+      "continued-fractions",
       "conversation-archive",
       "conversation-toolkit",
       "convex-hull-rs",
@@ -565,6 +575,7 @@
       "cross-compile-checker",
       "crypto-primitives",
       "crypto-rs",
+      "csfl-sync",
       "csi-snap",
       "csp-rs",
       "ct-api-reference",
@@ -715,6 +726,7 @@
       "describe-device",
       "desire-loop",
       "determinism-cert",
+      "deterministic-transcendental",
       "dev-agent",
       "device-fit-cert",
       "device-router",
@@ -872,6 +884,7 @@
       "evolving-sheaf-c",
       "evolving-state-ledger",
       "exact-int-linalg",
+      "exact-units",
       "examples",
       "exception-handler",
       "exocortex-ast-cpp",
@@ -929,6 +942,7 @@
       "fibonacci-fence",
       "fibonacci-growth",
       "fibonacci-heap",
+      "fidelity-cert",
       "fiedler-universal",
       "field-core",
       "field-evolution-early-version",
@@ -1208,6 +1222,7 @@
       "geohash-encoder",
       "gesture-kit",
       "gettysburg-sim",
+      "gguf-mmap",
       "gh-dungeons",
       "ghost-ledger",
       "Ghost-tiles",
@@ -1377,7 +1392,6 @@
       "hexgrid-gen",
       "higher-abstraction-vocabularies-1",
       "hn-sim",
-      "hnf-lattice",
       "hoare-logic",
       "hodge-belief",
       "hodge-belief-c",
@@ -1439,6 +1453,7 @@
       "intention-field-rs",
       "intercontext-map",
       "interp-spline",
+      "interval-core",
       "interval-tree-rs",
       "invariant-flow",
       "invariant-ledger",
@@ -1688,10 +1703,14 @@
       "lau-worldgen",
       "lawful-optics",
       "lawlog-ai",
+      "lean-export-index",
+      "lean-export-shard",
+      "lean-trust-scan",
       "legacy-ai",
       "lever-runner",
       "lever-runner-synthesis",
       "lever-runner-wasm",
+      "lexer-conformance-corpus",
       "lexical-substrate",
       "liath",
       "libgdx",
@@ -1779,6 +1798,7 @@
       "MakerLog",
       "makerlog-ai",
       "makerlog-ai-pages",
+      "manifest-audit-verifier",
       "manski-bounds",
       "mapper-graph",
       "marine-gpu-edge",
@@ -1790,6 +1810,7 @@
       "math-agent-core",
       "math-anim-core",
       "matrix-rs",
+      "matrix-sim",
       "mavis-axui-feedback",
       "mavis-self-review",
       "mavis-sfm",
@@ -1804,6 +1825,7 @@
       "membership-api",
       "memory",
       "memory-crystal-early-version",
+      "memory-phase",
       "memory-plimpsest",
       "memory-visualization",
       "mercury",
@@ -1857,6 +1879,7 @@
       "morphogenesis",
       "morse-theory",
       "motion-planning",
+      "motion-replay-cert",
       "mpc-certified",
       "MPC-Orchestration-Optimization",
       "mud-agent",
@@ -1914,6 +1937,7 @@
       "nightlog-ai",
       "nmea-bridge",
       "nmea-journal",
+      "no-exec-assert",
       "noether-guard",
       "noether-integrators",
       "noise-gen-rs",
@@ -1993,6 +2017,7 @@
       "oxide-pipeline",
       "paced-seam",
       "pacemaker",
+      "packaging-hygiene-lint",
       "packet-capture",
       "page-replace",
       "palaver-math",
@@ -2055,6 +2080,7 @@
       "plato-backtest",
       "plato-browser",
       "plato-calibration-early-version",
+      "plato-chess-room",
       "plato-cli",
       "plato-client",
       "plato-client-js",
@@ -2617,6 +2643,7 @@
       "spacetime-plato",
       "sparse-matrix",
       "sparsest-cut-cert",
+      "spasim-matrix",
       "spatial-registry",
       "spectral-cayley",
       "spectral-clustering",
@@ -2794,6 +2821,7 @@
       "temporal-compress",
       "temporal-flux",
       "temporal-logic",
+      "tensor-region-merge",
       "tensor-spline",
       "terax-ai",
       "terminal-forecast-harness",
@@ -2843,6 +2871,7 @@
       "the-technician-courses",
       "thermal-budget",
       "thermodynamics",
+      "thor-metal",
       "thor-night-programme",
       "thor-rom",
       "thought-amplifier",
@@ -2946,6 +2975,8 @@
       "venue-personality",
       "vera",
       "vera-native",
+      "verdict-log",
+      "verdict-weight",
       "vessel",
       "vessel-agent-system",
       "vessel-bridge",
@@ -2989,6 +3020,9 @@
       "websocket-fabric",
       "websocket-fabric-v2",
       "websocket-rs",
+      "weight-audit-kit",
+      "weight-diff",
+      "weight-lattice",
       "wesley",
       "wesley-cns-adapter",
       "wesley-curriculum",
@@ -4584,6 +4618,7 @@
       "tide-pool",
       "tile-memory-early-version",
       "tiny-agent-protocol",
+      "tiny-chess-agent",
       "tminus-dispatcher",
       "tminus-ecosystem-review",
       "token-budget-energy",
@@ -4672,7 +4707,10 @@
       "baton-router",
       "beta-test-elena",
       "beta-test-priya",
+      "bvh-canon",
       "c-ternary",
+      "camel",
+      "camel-cam-core",
       "canon-claim",
       "canon-graph",
       "canon-hash",
@@ -4691,6 +4729,7 @@
       "conservation-verify",
       "conservation-verify-c",
       "cuda-fpga-toolkit",
+      "determinism-harness",
       "dory-seedpicker",
       "eisenstein-quantize",
       "ESP-Flasher",
@@ -4708,6 +4747,7 @@
       "grove-ast",
       "grove-compiler",
       "headspace",
+      "hnf-lattice",
       "huffman-code",
       "jetson-grand-design",
       "lever-runner-carapace",
@@ -5126,6 +5166,7 @@
       "three-forms-of-forgetting",
       "trit-algebra",
       "warp-ternary-vote",
+      "weight-journal",
       "witness-is-prediction",
       "witness-spec",
       "witness-validation"
@@ -5711,6 +5752,12 @@
       "",
       "Rust"
     ],
+    "account-model": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "ACE-Step-1.5": [
       "other",
       "none",
@@ -5727,6 +5774,12 @@
       "qthe",
       "description",
       "canon",
+      "Rust"
+    ],
+    "ackermann_function": [
+      "other",
+      "none",
+      "",
       "Rust"
     ],
     "activation-fn": [
@@ -6729,7 +6782,7 @@
       "other",
       "none",
       "",
-      "Lean"
+      "Python"
     ],
     "ap-compiler": [
       "fleet",
@@ -7169,6 +7222,12 @@
       "",
       ""
     ],
+    "bare-lattice": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "bare-metal-plato": [
       "fleet",
       "description",
@@ -7565,6 +7624,12 @@
       "",
       "Rust"
     ],
+    "box-state": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "bplus-tree": [
       "other",
       "none",
@@ -7709,6 +7774,12 @@
       "",
       "Python"
     ],
+    "bvh-canon": [
+      "qthe",
+      "name",
+      "canon",
+      "Rust"
+    ],
     "bwt-compress": [
       "other",
       "none",
@@ -7794,6 +7865,36 @@
       "Python"
     ],
     "caching-service-rs": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "camel": [
+      "qthe",
+      "description",
+      "canon",
+      "Python"
+    ],
+    "camel-cam-core": [
+      "qthe",
+      "description",
+      "canon",
+      "Rust"
+    ],
+    "camel-codec": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "camel-exact": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "camel-guard": [
       "other",
       "none",
       "",
@@ -8333,6 +8434,12 @@
       "",
       "Rust"
     ],
+    "chess-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "chess-dojo-v2": [
       "other",
       "none",
@@ -8410,6 +8517,12 @@
       "none",
       "",
       ""
+    ],
+    "claim-surface": [
+      "other",
+      "none",
+      "",
+      "Lean"
     ],
     "clark-agent": [
       "fleet",
@@ -10349,6 +10462,12 @@
       "",
       "TypeScript"
     ],
+    "continued-fractions": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "continuum-runtime": [
       "quilt",
       "description",
@@ -10821,6 +10940,12 @@
       "fleet",
       "description",
       "fleet|agent",
+      "Rust"
+    ],
+    "csfl-sync": [
+      "other",
+      "none",
+      "",
       "Rust"
     ],
     "csi-snap": [
@@ -12142,6 +12267,18 @@
       "none",
       "",
       "Python"
+    ],
+    "determinism-harness": [
+      "qthe",
+      "description",
+      "canon",
+      "Rust"
+    ],
+    "deterministic-transcendental": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "dev-agent": [
       "other",
@@ -13481,6 +13618,12 @@
       "",
       "Rust"
     ],
+    "exact-units": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "examples": [
       "other",
       "none",
@@ -13899,6 +14042,12 @@
       "fleet",
       "description",
       "agent",
+      "Rust"
+    ],
+    "fidelity-cert": [
+      "other",
+      "none",
+      "",
       "Rust"
     ],
     "fiedler-universal": [
@@ -18281,6 +18430,12 @@
       "",
       "Python"
     ],
+    "gguf-mmap": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "gh-dungeons": [
       "other",
       "none",
@@ -19347,7 +19502,7 @@
       "other",
       "none",
       "",
-      "Lean"
+      "Python"
     ],
     "guard2mask": [
       "other",
@@ -19704,9 +19859,9 @@
       "Python"
     ],
     "hnf-lattice": [
-      "other",
-      "none",
-      "",
+      "qthe",
+      "description",
+      "canon",
       "Rust"
     ],
     "hoare-logic": [
@@ -20262,6 +20417,12 @@
       ""
     ],
     "interp-spline": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "interval-core": [
       "other",
       "none",
       "",
@@ -22889,6 +23050,24 @@
       "quilt",
       "Python"
     ],
+    "lean-export-index": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "lean-export-shard": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "lean-trust-scan": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "ledger-continuity": [
       "fleet",
       "description",
@@ -22920,6 +23099,12 @@
       "Python"
     ],
     "lever-runner-wasm": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "lexer-conformance-corpus": [
       "other",
       "none",
       "",
@@ -23603,6 +23788,12 @@
       "",
       "JavaScript"
     ],
+    "manifest-audit-verifier": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "manski-bounds": [
       "other",
       "none",
@@ -23688,6 +23879,12 @@
       "Rust"
     ],
     "matrix-rs": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "matrix-sim": [
       "other",
       "none",
       "",
@@ -23878,6 +24075,12 @@
       "description",
       "agent",
       "Rust"
+    ],
+    "memory-phase": [
+      "other",
+      "none",
+      "",
+      "Python"
     ],
     "memory-plimpsest": [
       "other",
@@ -24336,6 +24539,12 @@
       "TypeScript"
     ],
     "motion-planning": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "motion-replay-cert": [
       "other",
       "none",
       "",
@@ -24916,6 +25125,12 @@
       "name",
       "quilt",
       "Python"
+    ],
+    "no-exec-assert": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "noether-bridge": [
       "fleet",
@@ -25835,6 +26050,12 @@
       "",
       "JavaScript"
     ],
+    "packaging-hygiene-lint": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "packet-capture": [
       "other",
       "none",
@@ -26392,6 +26613,12 @@
       "description",
       "fleet",
       "Python"
+    ],
+    "plato-chess-room": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "plato-cli": [
       "other",
@@ -32891,6 +33118,12 @@
       "",
       "Rust"
     ],
+    "spasim-matrix": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "spatial-registry": [
       "other",
       "none",
@@ -34558,6 +34791,12 @@
       "description",
       "fleet",
       "Python"
+    ],
+    "tensor-region-merge": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "tensor-spline": [
       "other",
@@ -37031,6 +37270,12 @@
       "",
       "Rust"
     ],
+    "thor-metal": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
     "thor-night-programme": [
       "other",
       "none",
@@ -37158,6 +37403,12 @@
       "Rust"
     ],
     "tiny-agent-protocol": [
+      "fleet",
+      "description",
+      "agent",
+      "Rust"
+    ],
+    "tiny-chess-agent": [
       "fleet",
       "description",
       "agent",
@@ -37823,6 +38074,18 @@
       "",
       "Python"
     ],
+    "verdict-log": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "verdict-weight": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "vessel": [
       "other",
       "none",
@@ -38188,6 +38451,30 @@
       "none",
       "",
       ""
+    ],
+    "weight-audit-kit": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "weight-diff": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "weight-journal": [
+      "qthe",
+      "description",
+      "canon",
+      "Rust"
+    ],
+    "weight-lattice": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "wesley": [
       "other",
@@ -38702,42 +38989,6 @@
   },
   "top_motion": [
     {
-      "repo": "Tripartite-LFM",
-      "workflows": [],
-      "pushed_at": "2026-12-30T06:19:38Z",
-      "size_kb": 1090
-    },
-    {
-      "repo": "anytime-valid-quantized",
-      "workflows": [],
-      "pushed_at": "2026-12-30T05:48:47Z",
-      "size_kb": 64
-    },
-    {
-      "repo": "edge-witness",
-      "workflows": [],
-      "pushed_at": "2026-12-30T05:43:19Z",
-      "size_kb": 41
-    },
-    {
-      "repo": "guard-order",
-      "workflows": [],
-      "pushed_at": "2026-12-30T05:34:45Z",
-      "size_kb": 13
-    },
-    {
-      "repo": "statement-fidelity",
-      "workflows": [],
-      "pushed_at": "2026-12-30T05:05:15Z",
-      "size_kb": 48
-    },
-    {
-      "repo": "agent-playtest",
-      "workflows": [],
-      "pushed_at": "2026-12-30T05:01:05Z",
-      "size_kb": 23
-    },
-    {
       "repo": "AI-Writings",
       "workflows": [
         "bruno-adr.yml",
@@ -38752,17 +39003,92 @@
         "recorder-selftest.yml",
         "snowball-rsi-gan.yml"
       ],
-      "pushed_at": "2026-12-30T03:14:11Z",
-      "size_kb": 3795395
+      "pushed_at": "2026-12-30T19:26:30Z",
+      "size_kb": 3795571
     },
     {
-      "repo": "casting-call",
+      "repo": "gguf-mmap",
       "workflows": [
-        "ci.yml",
-        "tests.yml"
+        "ci.yml"
       ],
-      "pushed_at": "2026-12-30T02:58:11Z",
-      "size_kb": 540
+      "pushed_at": "2026-12-30T19:23:58Z",
+      "size_kb": 11691
+    },
+    {
+      "repo": "Tripartite-LFM",
+      "workflows": [],
+      "pushed_at": "2026-12-30T19:15:06Z",
+      "size_kb": 1063
+    },
+    {
+      "repo": "bvh-canon",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-30T19:14:03Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "groove-analyzer",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-30T19:07:40Z",
+      "size_kb": 2335
+    },
+    {
+      "repo": "motion-replay-cert",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-30T18:56:02Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "csfl-sync",
+      "workflows": [],
+      "pushed_at": "2026-12-30T18:52:18Z",
+      "size_kb": 300
+    },
+    {
+      "repo": "spasim-matrix",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-30T18:48:58Z",
+      "size_kb": 30
+    },
+    {
+      "repo": "plato-chess-room",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-30T18:48:56Z",
+      "size_kb": 46
+    },
+    {
+      "repo": "matrix-sim",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-30T18:47:05Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "chess-core",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-30T18:46:56Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "box-state",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-30T18:32:55Z",
+      "size_kb": 15
     },
     {
       "repo": "zero-poc",
@@ -38771,126 +39097,88 @@
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2026-12-30T02:57:17Z",
-      "size_kb": 413
+      "pushed_at": "2026-12-30T18:07:25Z",
+      "size_kb": 414
     },
     {
-      "repo": "gridclaw",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-30T00:24:56Z",
-      "size_kb": 83
-    },
-    {
-      "repo": "ternary-current",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T23:13:41Z",
-      "size_kb": 20
-    },
-    {
-      "repo": "ternary-routing",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T23:02:39Z",
-      "size_kb": 18
-    },
-    {
-      "repo": "ternary-optimizer",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T22:51:35Z",
-      "size_kb": 32
-    },
-    {
-      "repo": "ternary-grad",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T22:51:25Z",
-      "size_kb": 20
-    },
-    {
-      "repo": "ternary-distill",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T22:40:30Z",
-      "size_kb": 17
-    },
-    {
-      "repo": "lau-collections",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T22:29:32Z",
-      "size_kb": 13
-    },
-    {
-      "repo": "plato-serialize",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-29T22:29:12Z",
-      "size_kb": 15
-    },
-    {
-      "repo": "plato-runtime",
+      "repo": "weight-audit-kit",
       "workflows": [],
-      "pushed_at": "2026-12-29T22:18:02Z",
-      "size_kb": 35
+      "pushed_at": "2026-12-30T18:03:23Z",
+      "size_kb": 39
     },
     {
-      "repo": "lau-relativity",
+      "repo": "determinism-cert",
+      "workflows": [],
+      "pushed_at": "2026-12-30T17:41:34Z",
+      "size_kb": 23
+    },
+    {
+      "repo": "adoption-gate",
+      "workflows": [],
+      "pushed_at": "2026-12-30T17:41:32Z",
+      "size_kb": 27
+    },
+    {
+      "repo": "spreadsheet-engine",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T22:17:52Z",
-      "size_kb": 25
+      "pushed_at": "2026-12-30T17:29:49Z",
+      "size_kb": 55929
     },
     {
-      "repo": "ternary-reservoir",
+      "repo": "bare-lattice",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T22:04:12Z",
-      "size_kb": 16
+      "pushed_at": "2026-12-30T17:29:18Z",
+      "size_kb": 74
     },
     {
-      "repo": "ternary-membrane",
+      "repo": "weight-journal",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T21:53:10Z",
-      "size_kb": 20
+      "pushed_at": "2026-12-30T17:29:17Z",
+      "size_kb": 50
     },
     {
-      "repo": "ternary-epidemic",
+      "repo": "camel-codec",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T21:42:07Z",
-      "size_kb": 16
+      "pushed_at": "2026-12-30T17:29:16Z",
+      "size_kb": 24
     },
     {
-      "repo": "ternary-envelope",
+      "repo": "lean-export-index",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T21:31:04Z",
-      "size_kb": 14
+      "pushed_at": "2026-12-30T17:29:14Z",
+      "size_kb": 90
     },
     {
-      "repo": "ternary-crossfader",
+      "repo": "camel-guard",
+      "workflows": [],
+      "pushed_at": "2026-12-30T17:11:05Z",
+      "size_kb": 23
+    },
+    {
+      "repo": "fidelity-cert",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-29T21:20:03Z",
-      "size_kb": 17
+      "pushed_at": "2026-12-30T16:42:39Z",
+      "size_kb": 46
+    },
+    {
+      "repo": "camel-cam-core",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2026-12-30T16:42:37Z",
+      "size_kb": 38
     }
   ],
   "notes": [
