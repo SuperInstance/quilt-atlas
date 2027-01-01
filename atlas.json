@@ -1,35 +1,35 @@
 {
-  "generated_at_utc": "2026-12-31T23:35:05.138Z",
+  "generated_at_utc": "2027-01-01T06:52:05.674Z",
   "account": "SuperInstance",
-  "total_repos": 5669,
-  "pages_fetched": 57,
+  "total_repos": 5703,
+  "pages_fetched": 58,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 3114,
-    "fleet": 1644,
-    "qthe": 476,
+    "other": 3118,
+    "fleet": 1668,
+    "qthe": 481,
     "quilt": 330,
     "jev": 60,
     "latent": 19,
-    "moth": 26
+    "moth": 27
   },
   "families_by_stage": {
     "none": {
-      "other": 3114
+      "other": 3118
     },
     "description": {
-      "fleet": 1229,
-      "qthe": 440,
+      "fleet": 1238,
+      "qthe": 445,
       "quilt": 57,
       "jev": 30,
       "latent": 6,
-      "moth": 4
+      "moth": 5
     },
     "name": {
       "quilt": 273,
+      "fleet": 430,
       "qthe": 36,
-      "fleet": 415,
       "jev": 30,
       "moth": 22,
       "latent": 13
@@ -151,6 +151,7 @@
       "auction-theory",
       "audio-mixer",
       "audio-pipeline",
+      "audio-render-cert",
       "audit-log",
       "audit-trail",
       "Auto-Backup-Compression-Encryption",
@@ -224,7 +225,6 @@
       "bootcamp-engine",
       "bottle-seed",
       "bounded-model",
-      "box-state",
       "bplus-tree",
       "braid-group-rs",
       "branch-bound",
@@ -291,7 +291,9 @@
       "cellular-automata",
       "cellular-automata-rs",
       "Central-Error-Manager",
+      "cert-telemetry",
       "certified-spectral-gap",
+      "certisum",
       "cf-native-backend",
       "cfd-rs",
       "cfg-analyzer",
@@ -431,7 +433,6 @@
       "consensus",
       "consensus-protocol",
       "consensus-raft",
-      "consensus-watch",
       "conservation-action",
       "conservation-anomaly",
       "conservation-api",
@@ -595,7 +596,6 @@
       "cross-compile-checker",
       "crypto-primitives",
       "crypto-rs",
-      "csfl-sync",
       "csi-snap",
       "csp-rs",
       "ct-api-reference",
@@ -746,7 +746,6 @@
       "deployment-rollback",
       "describe-device",
       "desire-loop",
-      "determinism-cert",
       "deterministic-transcendental",
       "dev-agent",
       "device-fit-cert",
@@ -807,7 +806,6 @@
       "dual-connection",
       "duke-lab",
       "durable-workflow-core",
-      "dyadic-exact",
       "dyadic-residual",
       "dyadic-view",
       "dynamic-sandbox",
@@ -890,6 +888,7 @@
       "Equipment-Memory-Hierarchy",
       "Equipment-NLP-Explainer",
       "Equipment-Teacher-Student",
+      "erasure-class-cert",
       "ergodic-theory",
       "ergodic-transport-c",
       "erised",
@@ -929,7 +928,6 @@
       "exotica_nlopt_solver",
       "experiment-wheel",
       "experiments",
-      "expert-forge",
       "exponential-family",
       "expr-bytecode",
       "expr-eval",
@@ -967,6 +965,7 @@
       "ferment-constraints",
       "fft-core",
       "fft-rs",
+      "fiat-shamir-binding-lint",
       "fiber-bundle",
       "fibonacci-fence",
       "fibonacci-growth",
@@ -1178,6 +1177,7 @@
       "fold-bout",
       "fold-bout-2",
       "fold-compression",
+      "folding-claim-a",
       "font-rasterizer",
       "font_atlas_packager",
       "foodlog-ai",
@@ -1255,7 +1255,6 @@
       "geohash-encoder",
       "gesture-kit",
       "gettysburg-sim",
-      "gguf-mmap",
       "gh-dungeons",
       "ghost-ledger",
       "Ghost-tiles",
@@ -1505,6 +1504,7 @@
       "jazz-voicing-engine",
       "jazz-voicing-engine-rs",
       "jc1-ct-bridge",
+      "jcs-rb",
       "jester-plato-bridge",
       "jetson-compass",
       "jira-cli",
@@ -1534,6 +1534,7 @@
       "knowledge-vault-rs",
       "ksim",
       "kungfu",
+      "kv-tier",
       "l-system-rs",
       "l10n-rs",
       "labeled-array",
@@ -1891,6 +1892,7 @@
       "minimax-code",
       "minimax-worker",
       "mirror-recorder",
+      "missing-heartbeat",
       "mist-game",
       "mist-lab",
       "mist-voice",
@@ -1910,7 +1912,6 @@
       "modly",
       "modular-arithmetic",
       "module-registry",
-      "moe-scan",
       "moe-sheaf",
       "moldmaker",
       "monitoring-dashboard",
@@ -1948,6 +1949,7 @@
       "musiclog-ai",
       "mux-demux",
       "mvcc-tx",
+      "mx-block-exact",
       "Mycelium",
       "mycelium-ai",
       "mycelium-route",
@@ -2002,6 +2004,7 @@
       "notebooklm-bridge",
       "noteweave",
       "npc-town",
+      "ns-lean-bridge",
       "number-theory",
       "number-theory-core",
       "numeric-integration-rs",
@@ -2010,7 +2013,6 @@
       "nursery-v2",
       "nuts-core",
       "nv-uefi-unlocker",
-      "nvfp4-codec",
       "observation-primitive-rs",
       "obstruction-consensus",
       "occupancy-snap",
@@ -2116,7 +2118,6 @@
       "persona-forge",
       "personallog-ai-pages",
       "personlog-ai",
-      "perspect",
       "petlog-ai",
       "phase-five-research",
       "phi-address",
@@ -2383,6 +2384,7 @@
       "proof-game-sync",
       "proof-physics-sim",
       "proof-replay",
+      "proof-statement-cert",
       "proof-vector-search",
       "proofs",
       "proposals",
@@ -2407,6 +2409,7 @@
       "qdrant",
       "qoder-action",
       "qprobe-rust",
+      "qroom",
       "quality-gate-stream",
       "Quanta",
       "quartermaster-gc",
@@ -2418,6 +2421,7 @@
       "quipu-math-c",
       "quipu-math-npm",
       "quipu-math-wasm",
+      "quorum-cert",
       "r-tree-rs",
       "rag-indexer",
       "ramsey-cert",
@@ -2452,6 +2456,7 @@
       "rebac-equipment",
       "receipt-explorer",
       "receipt-ledger",
+      "receipt-rail",
       "recognition-cert",
       "recovered-copy-20260824-ACE-Step-1.5",
       "recovered-copy-20260824-agent-writings-archive",
@@ -2724,8 +2729,6 @@
       "spacetime-plato",
       "sparse-matrix",
       "sparsest-cut-cert",
-      "spasim-gpu",
-      "spasim-matrix",
       "spatial-registry",
       "spectral-cayley",
       "spectral-clustering",
@@ -2746,6 +2749,8 @@
       "spectral-music-v2",
       "spectral-transport",
       "spectro",
+      "spectro-core",
+      "speedplan-cert",
       "splat-lattice",
       "splat-room",
       "splay-tree-rs",
@@ -3038,7 +3043,6 @@
       "ues-protocol",
       "UI",
       "ui-design-system",
-      "uma-guard",
       "Understand-Anything",
       "undisguise",
       "unicode-rs",
@@ -3063,6 +3067,7 @@
       "venue-personality",
       "vera",
       "vera-native",
+      "verdict-bind",
       "verdict-log",
       "verdict-weight",
       "vessel",
@@ -3111,7 +3116,6 @@
       "websocket-fabric-v2",
       "websocket-rs",
       "weight-audit-kit",
-      "weight-diff",
       "weight-lattice",
       "wesley",
       "wesley-cns-adapter",
@@ -3262,6 +3266,7 @@
       "api-playground",
       "archives",
       "arena-combat-analyst-1",
+      "attempt-complete",
       "attention-economy",
       "autoclaw",
       "autocoder",
@@ -3292,6 +3297,7 @@
       "bootstrap-spark",
       "bordercollie",
       "bottle-protocol",
+      "box-state",
       "brand-assets",
       "brothers-keeper",
       "businesslog-1",
@@ -3319,6 +3325,7 @@
       "CCC",
       "ccc-os",
       "cellular-automata-agent",
+      "certain-memory-cert",
       "cf-deployments",
       "character-agent-integration",
       "character-arc",
@@ -3403,6 +3410,7 @@
       "conductor",
       "confidence-c",
       "config-vault",
+      "consensus-watch",
       "consensus-weave",
       "conservation-law-rs",
       "conservation-protocol",
@@ -3446,6 +3454,7 @@
       "crdt-sync",
       "cross-pollination",
       "crystal-lattice",
+      "csfl-sync",
       "cuda-a2a",
       "cuda-adaptive-rate",
       "cuda-assembler",
@@ -3511,8 +3520,10 @@
       "DeepGEMM",
       "deepseek-reasoner-vessel",
       "delta-shape",
+      "delta-slot-cross-hw",
       "demo-memory",
       "dependency-scanner",
+      "determinism-cert",
       "device-discovery",
       "dial-theory-rs",
       "dify",
@@ -3536,6 +3547,7 @@
       "dropbox",
       "dry-dock",
       "dungeon-syncopation",
+      "dyadic-exact",
       "ecosystem-dashboard",
       "EDDI",
       "edge-ledger",
@@ -3571,7 +3583,9 @@
       "exocortex-fleet-chapel",
       "exocortex-rs",
       "experience-pipeline",
+      "expert-forge",
       "f170-experiment-kit",
+      "fabric-mcp-core",
       "federation-protocol",
       "fiber-category",
       "fibonacci-growth-v2",
@@ -3895,6 +3909,7 @@
       "fleet-survey",
       "fleet-symmetry-analyzer",
       "fleet-synapse",
+      "fleet-tape",
       "fleet-templates",
       "fleet-ternary-music",
       "fleet-timecapsule",
@@ -4022,6 +4037,7 @@
       "frozen-clock-lab",
       "frozen-intelligence",
       "garden",
+      "gguf-mmap",
       "ghost-track",
       "git-agent",
       "git-agent-codespace",
@@ -4285,6 +4301,7 @@
       "mavis-pincher",
       "mavis-pincher-pages",
       "mavis-workspace",
+      "megatheorem-receipt",
       "MemEye",
       "memory-cloud",
       "memory-palace",
@@ -4293,6 +4310,7 @@
       "meta-fleet",
       "meta-loop-evolver",
       "mitochondrial-ra",
+      "moe-scan",
       "monad-composition",
       "monge-fleet",
       "monge-fleet-test",
@@ -4335,6 +4353,7 @@
       "niche-lineage",
       "noether-bridge",
       "nursery",
+      "nvfp4-codec",
       "observatory",
       "open-agents",
       "open-fleet-safety",
@@ -4383,6 +4402,7 @@
       "oxide-fleet",
       "oxide-flux-runtime",
       "oxide-sandbox",
+      "p3109-format-cert",
       "page-agent",
       "paper-zero-crypto-fleet-security",
       "paperclip",
@@ -4403,6 +4423,7 @@
       "personallog-1",
       "personallog-agent",
       "personallog-ai",
+      "perspect",
       "plato",
       "plato-a2a",
       "plato-address",
@@ -4538,6 +4559,7 @@
       "scheduler-agent",
       "scheduling-rs",
       "schema-evolution",
+      "scitt-lineage-receipt",
       "score-table",
       "scummvm-prototype",
       "sdk",
@@ -4563,6 +4585,7 @@
       "shiplog",
       "si-bench",
       "si-catalog",
+      "si-chromium",
       "si-conductor",
       "si-conservation-diffusion",
       "si-conservation-gauge-live",
@@ -4621,6 +4644,8 @@
       "soundcrab",
       "sovereign-identity",
       "spacedrive-fleet",
+      "spasim-gpu",
+      "spasim-matrix",
       "spectral-deadband-v2",
       "spectral-fleet",
       "spectral-fleet-rs",
@@ -4728,6 +4753,7 @@
       "topo-merge",
       "topology-anomaly-detector",
       "trail-agent",
+      "training-order-cert",
       "trinity-marine-station",
       "tripartite-agent",
       "tripartite-room",
@@ -4735,6 +4761,7 @@
       "tripartite-rs-archive",
       "trust-agent",
       "trust-graph",
+      "uma-guard",
       "unspoken-resonance",
       "VaaS",
       "vector-novelty",
@@ -4755,6 +4782,7 @@
       "wasserstein-agents",
       "wasserstein-agents-rs",
       "watch-follow",
+      "weight-diff",
       "whisper-sync",
       "witness-anchor",
       "witness-topology",
@@ -4810,6 +4838,7 @@
       "baton-router",
       "beta-test-elena",
       "beta-test-priya",
+      "bitplane-ternary",
       "bvh-canon",
       "c-ternary",
       "camel",
@@ -4844,6 +4873,7 @@
       "flux-isa-authority",
       "flux-realm",
       "gc-pid-bridge",
+      "gcode-diff",
       "git.pp-spec",
       "gpu-bench-lab",
       "gpu-ternary-engine",
@@ -4852,6 +4882,7 @@
       "headspace",
       "hnf-lattice",
       "huffman-code",
+      "inverse-pull",
       "jcs-float",
       "jetson-grand-design",
       "lever-runner-carapace",
@@ -4865,6 +4896,7 @@
       "native-conservation-core",
       "observation-primitive",
       "opcode-canon",
+      "origami-deviation-cert",
       "oxide-barrier",
       "oxide-canary",
       "oxide-capacity",
@@ -4934,6 +4966,7 @@
       "superinstance-protocol",
       "superinstance-ternary-wavelet",
       "superinstance-website",
+      "tapscript-resonance",
       "ternary-accumulator",
       "ternary-activation",
       "ternary-active-inference",
@@ -5692,6 +5725,7 @@
       "ternary-world"
     ],
     "moth": [
+      "devils-seat",
       "dungeon-micromoth",
       "eval-seal",
       "fleet-midi-quantum",
@@ -7077,6 +7111,12 @@
       "",
       "Python"
     ],
+    "attempt-complete": [
+      "fleet",
+      "description",
+      "fleet",
+      "Rust"
+    ],
     "attention-daemon-early-version": [
       "other",
       "none",
@@ -7102,6 +7142,12 @@
       "Rust"
     ],
     "audio-pipeline": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "audio-render-cert": [
       "other",
       "none",
       "",
@@ -7647,6 +7693,12 @@
       "",
       "Rust"
     ],
+    "bitplane-ternary": [
+      "qthe",
+      "description",
+      "ternary",
+      "Rust"
+    ],
     "blake2-tree": [
       "other",
       "none",
@@ -7780,9 +7832,9 @@
       "Rust"
     ],
     "box-state": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "box-state",
       "Rust"
     ],
     "bplus-tree": [
@@ -8445,7 +8497,25 @@
       "",
       "Python"
     ],
+    "cert-telemetry": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "certain-memory-cert": [
+      "fleet",
+      "description",
+      "receipt",
+      "Rust"
+    ],
     "certified-spectral-gap": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "certisum": [
       "other",
       "none",
       "",
@@ -9874,9 +9944,9 @@
       "Rust"
     ],
     "consensus-watch": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "consensus-watch",
       "Rust"
     ],
     "consensus-weave": [
@@ -11182,9 +11252,9 @@
       "Rust"
     ],
     "csfl-sync": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "csfl-sync",
       "Rust"
     ],
     "csi-snap": [
@@ -12447,6 +12517,12 @@
       "receipt",
       "JavaScript"
     ],
+    "delta-slot-cross-hw": [
+      "fleet",
+      "description",
+      "receipt",
+      "Rust"
+    ],
     "demo": [
       "other",
       "none",
@@ -12508,9 +12584,9 @@
       "Python"
     ],
     "determinism-cert": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "determinism-cert",
       "Rust"
     ],
     "determinism-harness": [
@@ -12548,6 +12624,12 @@
       "none",
       "",
       "Python"
+    ],
+    "devils-seat": [
+      "moth",
+      "description",
+      "seal",
+      "Rust"
     ],
     "dial-ecology": [
       "other",
@@ -13048,9 +13130,9 @@
       "Rust"
     ],
     "dyadic-exact": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "dyadic-exact",
       "Rust"
     ],
     "dyadic-residual": [
@@ -13701,6 +13783,12 @@
       "",
       "TypeScript"
     ],
+    "erasure-class-cert": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "ergodic-theory": [
       "other",
       "none",
@@ -13735,7 +13823,7 @@
       "other",
       "none",
       "",
-      "JavaScript"
+      "Rust"
     ],
     "erised-fleet-table": [
       "fleet",
@@ -14056,9 +14144,9 @@
       "Python"
     ],
     "expert-forge": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "expert-forge",
       "Rust"
     ],
     "exponential-family": [
@@ -14138,6 +14226,12 @@
       "none",
       "",
       "TypeScript"
+    ],
+    "fabric-mcp-core": [
+      "fleet",
+      "description",
+      "agent",
+      "Rust"
     ],
     "factor-graph-core": [
       "other",
@@ -14302,6 +14396,12 @@
       "Rust"
     ],
     "fft-rs": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "fiat-shamir-binding-lint": [
       "other",
       "none",
       "",
@@ -16413,6 +16513,12 @@
       "fleet",
       "TypeScript"
     ],
+    "fleet-tape": [
+      "fleet",
+      "name",
+      "fleet",
+      "Ruby"
+    ],
     "fleet-templates": [
       "fleet",
       "name",
@@ -18141,6 +18247,12 @@
       "",
       "Python"
     ],
+    "folding-claim-a": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "folding-order": [
       "fleet",
       "description",
@@ -18717,6 +18829,12 @@
       "ternary",
       "Rust"
     ],
+    "gcode-diff": [
+      "qthe",
+      "description",
+      "canon",
+      "Rust"
+    ],
     "gem-conservation-guardian": [
       "other",
       "none",
@@ -18778,9 +18896,9 @@
       "Python"
     ],
     "gguf-mmap": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "gguf-mmap",
       "Rust"
     ],
     "gh-dungeons": [
@@ -20829,6 +20947,12 @@
       "",
       "Rust"
     ],
+    "inverse-pull": [
+      "qthe",
+      "description",
+      "ternary",
+      "Rust"
+    ],
     "ipc-equipment": [
       "other",
       "none",
@@ -20918,6 +21042,12 @@
       "description",
       "canon",
       "Rust"
+    ],
+    "jcs-rb": [
+      "other",
+      "none",
+      "",
+      "Ruby"
     ],
     "jepa-core": [
       "latent",
@@ -21344,6 +21474,12 @@
       "description",
       "agent",
       "TypeScript"
+    ],
+    "kv-tier": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "l-system-rs": [
       "other",
@@ -24435,6 +24571,12 @@
       "",
       "Rust"
     ],
+    "megatheorem-receipt": [
+      "fleet",
+      "description",
+      "receipt",
+      "Lean"
+    ],
     "meilisearch": [
       "other",
       "none",
@@ -24687,6 +24829,12 @@
       "",
       "Python"
     ],
+    "missing-heartbeat": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "mist-game": [
       "other",
       "none",
@@ -24814,9 +24962,9 @@
       "JavaScript"
     ],
     "moe-scan": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "moe-scan",
       "Rust"
     ],
     "moe-sheaf": [
@@ -25192,6 +25340,12 @@
       "Rust"
     ],
     "mvcc-tx": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "mx-block-exact": [
       "other",
       "none",
       "",
@@ -25689,6 +25843,12 @@
       "",
       "Python"
     ],
+    "ns-lean-bridge": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "number-theory": [
       "other",
       "none",
@@ -25744,9 +25904,9 @@
       ""
     ],
     "nvfp4-codec": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "nvfp4-codec",
       "Rust"
     ],
     "observation-primitive": [
@@ -26331,6 +26491,12 @@
       "",
       ""
     ],
+    "origami-deviation-cert": [
+      "qthe",
+      "description",
+      "canon",
+      "Rust"
+    ],
     "origin-centric-frames": [
       "other",
       "none",
@@ -26575,6 +26741,12 @@
       "qthe",
       "description",
       "ternary",
+      "Rust"
+    ],
+    "p3109-format-cert": [
+      "fleet",
+      "description",
+      "receipt",
       "Rust"
     ],
     "paced-seam": [
@@ -26932,9 +27104,9 @@
       ""
     ],
     "perspect": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "perspect",
       "Rust"
     ],
     "petlog-ai": [
@@ -28075,7 +28247,7 @@
       "other",
       "none",
       "",
-      "Python"
+      "Rust"
     ],
     "plato-room-security-audit": [
       "other",
@@ -29199,6 +29371,12 @@
       "",
       "Rust"
     ],
+    "proof-statement-cert": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "proof-vector-search": [
       "other",
       "none",
@@ -29410,6 +29588,12 @@
       ""
     ],
     "qprobe-rust": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "qroom": [
       "other",
       "none",
       "",
@@ -31161,6 +31345,12 @@
       "",
       "Rust"
     ],
+    "quorum-cert": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "r-tree-rs": [
       "other",
       "none",
@@ -31370,6 +31560,12 @@
       "none",
       "",
       "Rust"
+    ],
+    "receipt-rail": [
+      "other",
+      "none",
+      "",
+      "Ruby"
     ],
     "receiptd": [
       "fleet",
@@ -32337,6 +32533,12 @@
       "",
       "TypeScript"
     ],
+    "scitt-lineage-receipt": [
+      "fleet",
+      "description",
+      "receipt",
+      "Rust"
+    ],
     "score-table": [
       "fleet",
       "description",
@@ -32881,6 +33083,12 @@
       "fleet",
       "description",
       "fleet",
+      "Rust"
+    ],
+    "si-chromium": [
+      "fleet",
+      "description",
+      "agent",
       "Rust"
     ],
     "si-cli": [
@@ -33790,15 +33998,15 @@
       "Rust"
     ],
     "spasim-gpu": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "spasim",
       "Rust"
     ],
     "spasim-matrix": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "spasim",
       "Rust"
     ],
     "spatial-registry": [
@@ -33974,6 +34182,18 @@
       "none",
       "",
       "Python"
+    ],
+    "spectro-core": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "speedplan-cert": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "splat-lattice": [
       "other",
@@ -35342,6 +35562,12 @@
       "none",
       "",
       "Python"
+    ],
+    "tapscript-resonance": [
+      "qthe",
+      "description",
+      "canon",
+      "Rust"
     ],
     "task-batcher": [
       "other",
@@ -38331,6 +38557,12 @@
       "",
       "Python"
     ],
+    "training-order-cert": [
+      "fleet",
+      "description",
+      "receipt",
+      "Rust"
+    ],
     "training-throttle": [
       "other",
       "none",
@@ -38626,9 +38858,9 @@
       "HTML"
     ],
     "uma-guard": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "uma-guard",
       "Rust"
     ],
     "Understand-Anything": [
@@ -38798,6 +39030,12 @@
       "none",
       "",
       "Python"
+    ],
+    "verdict-bind": [
+      "other",
+      "none",
+      "",
+      "Rust"
     ],
     "verdict-log": [
       "other",
@@ -39196,9 +39434,9 @@
       "Rust"
     ],
     "weight-diff": [
-      "other",
-      "none",
-      "",
+      "fleet",
+      "name",
+      "weight-diff",
       "Rust"
     ],
     "weight-journal": [
@@ -39738,193 +39976,196 @@
   },
   "top_motion": [
     {
-      "repo": "scp-handoff",
+      "repo": "lau-sheaf-cohomology",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-31T23:34:42Z",
-      "size_kb": 0
+      "pushed_at": "2027-01-01T06:51:37Z",
+      "size_kb": 44
     },
     {
-      "repo": "hermes-invariant-audit",
+      "repo": "plato-tile-batch",
       "workflows": [
-        "ci.yml"
+        "ci-rust.yml"
       ],
-      "pushed_at": "2026-12-31T23:34:31Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "Tripartite-LFM",
-      "workflows": [],
-      "pushed_at": "2026-12-31T23:32:45Z",
-      "size_kb": 49144
-    },
-    {
-      "repo": "hermes-gap-matrix",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-31T23:29:52Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "float-rounding-cert",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-31T23:22:03Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "proof-verification-receipt",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-31T23:21:35Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "claim-sufficiency-cert",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-31T23:21:07Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "quilt-mhs",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-31T23:19:30Z",
-      "size_kb": 810
-    },
-    {
-      "repo": "AI-Writings",
-      "workflows": [
-        "bruno-adr.yml",
-        "ci.yml",
-        "corpus-guard.yml",
-        "corpus.yml",
-        "landing-page.yml",
-        "probe-aiw-vault.yml",
-        "publish-jev-client.yml",
-        "publish-jev-core.yml",
-        "publish-jev-decide.yml",
-        "recorder-selftest.yml",
-        "snowball-rsi-gan.yml"
-      ],
-      "pushed_at": "2026-12-31T23:17:18Z",
-      "size_kb": 3795373
-    },
-    {
-      "repo": "quilt-elf",
-      "workflows": [
-        "ci.yml",
-        "publish.yml"
-      ],
-      "pushed_at": "2026-12-31T23:11:49Z",
-      "size_kb": 2913
-    },
-    {
-      "repo": "quilt-nomad",
-      "workflows": [
-        "ci.yml",
-        "publish.yml"
-      ],
-      "pushed_at": "2026-12-31T23:11:48Z",
-      "size_kb": 3000
-    },
-    {
-      "repo": "quilt-ai",
-      "workflows": [
-        "ci.yml",
-        "publish.yml"
-      ],
-      "pushed_at": "2026-12-31T23:11:46Z",
-      "size_kb": 147
-    },
-    {
-      "repo": "spasim-gpu",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-31T22:42:10Z",
-      "size_kb": 48
-    },
-    {
-      "repo": "niche-lineage",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-31T22:40:59Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "last-mile",
-      "workflows": [],
-      "pushed_at": "2026-12-31T22:39:51Z",
-      "size_kb": 21433
-    },
-    {
-      "repo": "thor-world-repo",
-      "workflows": [],
-      "pushed_at": "2026-12-31T22:36:42Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "builder-ide",
-      "workflows": [],
-      "pushed_at": "2026-12-31T22:36:30Z",
-      "size_kb": 0
-    },
-    {
-      "repo": "aider-desk",
-      "workflows": [],
-      "pushed_at": "2026-12-31T22:23:28Z",
+      "pushed_at": "2027-01-01T06:51:19Z",
       "size_kb": 31
     },
     {
-      "repo": "pythagorean-hodograph",
+      "repo": "fiat-shamir-binding-lint",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-31T22:16:57Z",
-      "size_kb": 275
+      "pushed_at": "2027-01-01T06:51:01Z",
+      "size_kb": 0
     },
     {
-      "repo": "escrow-governor",
-      "workflows": [],
-      "pushed_at": "2026-12-31T22:16:54Z",
-      "size_kb": 21
-    },
-    {
-      "repo": "escrow-crdt",
+      "repo": "lau-network-science",
       "workflows": [
         "ci.yml"
       ],
-      "pushed_at": "2026-12-31T22:16:51Z",
+      "pushed_at": "2027-01-01T06:48:52Z",
+      "size_kb": 61
+    },
+    {
+      "repo": "lau-lie-algebra",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:48:28Z",
+      "size_kb": 43
+    },
+    {
+      "repo": "lau-information-theory",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:48:19Z",
+      "size_kb": 47
+    },
+    {
+      "repo": "lau-chaos-theory",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:48:12Z",
+      "size_kb": 60
+    },
+    {
+      "repo": "lau-algebraic-topology",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:48:01Z",
+      "size_kb": 71
+    },
+    {
+      "repo": "lau-affordance",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:47:52Z",
+      "size_kb": 31
+    },
+    {
+      "repo": "qroom",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:43:47Z",
+      "size_kb": 497
+    },
+    {
+      "repo": "folding-claim-a",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:42:27Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "megatheorem-receipt",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:41:38Z",
+      "size_kb": 133
+    },
+    {
+      "repo": "mx-block-exact",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:41:14Z",
+      "size_kb": 30
+    },
+    {
+      "repo": "proof-statement-cert",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:40:51Z",
+      "size_kb": 29
+    },
+    {
+      "repo": "audio-render-cert",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:37:49Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "quorum-cert",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:30:54Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "gguf-mmap",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:29:16Z",
+      "size_kb": 11770
+    },
+    {
+      "repo": "integer-island-cert",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:28:59Z",
+      "size_kb": 32
+    },
+    {
+      "repo": "gcode-diff",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:22:04Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "flux-conformance",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:21:54Z",
+      "size_kb": 389
+    },
+    {
+      "repo": "origami-deviation-cert",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:21:17Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "scitt-lineage-receipt",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:20:54Z",
+      "size_kb": 0
+    },
+    {
+      "repo": "mpc-certified",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:12:09Z",
+      "size_kb": 18
+    },
+    {
+      "repo": "erasure-class-cert",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-01T06:11:57Z",
       "size_kb": 24
-    },
-    {
-      "repo": "escrow-budget",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2026-12-31T22:16:49Z",
-      "size_kb": 42
-    },
-    {
-      "repo": "dl-governor",
-      "workflows": [],
-      "pushed_at": "2026-12-31T22:16:46Z",
-      "size_kb": 22
-    },
-    {
-      "repo": "deadband-sync",
-      "workflows": [],
-      "pushed_at": "2026-12-31T22:16:43Z",
-      "size_kb": 78
     }
   ],
   "notes": [
@@ -39933,6 +40174,7 @@
     "CI coverage is measured only on the top_motion slice (API economy); absence elsewhere is UNMEASURED, not zero",
     "pagination follows Link headers (rel=next) until the account is exhausted, bounded by a hard safety cap of 120 pages (12000 repos); pagination_cap_hit=true would mean the cap bound the run and the true count is unknown-by-this-run",
     "fleet keyword audit (54-c): 30-repo deterministic sample of the description-stage fleet population (then 1153) read by hand — 25/30 genuinely fleet (83% strict, 27/30 counting defensible multi-agent-theory borderlines) ⇒ synonym table kept unchanged; 53-e suspicion that agent/lane/receipt hoover broadly is refuted on this account (surface at audit time: agent=844 · fleet=425 · crab=9 · lane=6 · receipt=6 · seeds=2); misses receipted in worklog 54-c (lau-compilers \"agent DSL\" tail-match, superinstance-embedder verb-matched \"seeds\")",
-    "qthe keyword audit (55-c): 30-repo deterministic sample of the description-stage qthe population (then 427; surface ternary=402 · canon=25) read by hand — 26/30 genuinely qthe (87% strict, 28/30 = 93% counting two defensible ternary/fleet tie-zone borderlines: flux-realm \"A2A orchestration with ternary event manifolds\", superinstance-protocol \"ternary conservation auditing for A2A messaging\") ⇒ synonym table kept unchanged; the 54-c \"canonical\"-adjective suspicion CONFIRMED but bounded — full census of all 25 canon-surface repos: 9 adjective collisions (substrate-opposites, observation-primitive, compress-huffman-rs, huffman-code, plato-tile-import, plato-tile-spec, plato-tile-spec-c, jetson-grand-design, flux-isa-authority) vs 16 genuine canon-noun usages (\"R10 substrate canon point as code\", \"The Quilt canon as code\", \"canon-aware\", \"the answer is canon\"); residual ≈ 9 repos = 2% of desc-stage qthe, priced NOT fixed (family precision 87% ≥ 70% bar; stability rule forbids unforced reclassification); ternary surface clean in sample + red-flag scan of all 402 (ternary-compiler/-python are three-valued-logic compilers, not ?: operators); strategy-ecology stays qthe by receipted precedence (ternary substantive, fleet-subject tie zone — the 54-c named example)"
+    "qthe keyword audit (55-c): 30-repo deterministic sample of the description-stage qthe population (then 427; surface ternary=402 · canon=25) read by hand — 26/30 genuinely qthe (87% strict, 28/30 = 93% counting two defensible ternary/fleet tie-zone borderlines: flux-realm \"A2A orchestration with ternary event manifolds\", superinstance-protocol \"ternary conservation auditing for A2A messaging\") ⇒ synonym table kept unchanged; the 54-c \"canonical\"-adjective suspicion CONFIRMED but bounded — full census of all 25 canon-surface repos: 9 adjective collisions (substrate-opposites, observation-primitive, compress-huffman-rs, huffman-code, plato-tile-import, plato-tile-spec, plato-tile-spec-c, jetson-grand-design, flux-isa-authority) vs 16 genuine canon-noun usages (\"R10 substrate canon point as code\", \"The Quilt canon as code\", \"canon-aware\", \"the answer is canon\"); residual ≈ 9 repos = 2% of desc-stage qthe, priced NOT fixed (family precision 87% ≥ 70% bar; stability rule forbids unforced reclassification); ternary surface clean in sample + red-flag scan of all 402 (ternary-compiler/-python are three-valued-logic compilers, not ?: operators); strategy-ecology stays qthe by receipted precedence (ternary substantive, fleet-subject tie zone — the 54-c named example)",
+    "v3.2 (fleet companion sweep, 2026-12-31): fleet name-regex extended with the published fleet-crate repo names (perspect · spasim · expert-forge · box-state · csfl-sync · gguf-mmap · nvfp4-codec · weight-diff · dyadic-exact · determinism-cert · consensus-watch · moe-scan · uma-guard) — 14 fleet-lineage repos (the 12 sweep-named + spasim-matrix + spasim-gpu, crates.io-verified) previously sat other/none because /fleet|seeds|crab/ never fired on the names and their descriptions carry no fleet synonyms; offline pinned-fixture diff (5603 repos, real classifier extracted before/after): exactly these 14 other→fleet, zero other entries changed"
   ]
 }
