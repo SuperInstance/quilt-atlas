@@ -30,6 +30,20 @@
 //   population read by hand (87% strict precision, ≥ 70% bar) ⇒ synonym table
 //   KEPT; the "canonical"-adjective residual is census-receipted in notes.
 //   Audit verdict lives in atlas.json notes so scheduled regens carry it.
+//
+// v3.2 (fleet companion sweep, 2026-12-31): fleet NAME regex extended with the
+//   published fleet-crate repo names. The sweep verified 12 fleet-lineage Rust
+//   crate repos (perspect, expert-forge, box-state, csfl-sync, gguf-mmap,
+//   nvfp4-codec, weight-diff, dyadic-exact, determinism-cert, consensus-watch,
+//   moe-scan, uma-guard) plus the spasim-* line sitting in other/none:
+//   /fleet|seeds|crab/ never fired on the names and their descriptions carry
+//   no fleet synonyms, so neither stage could see them (fleet-cell/-evidence/
+//   -cert were the positive name-stage examples). Receipt:
+//   fleet-handoff/reports/quilt-companions-sweep.md §0.10 + §2 quilt-atlas;
+//   crates.io versions pinned in the PR. Verified offline against a pinned
+//   5603-repo fixture with the real extracted classifier: exactly the 14
+//   intended other→fleet flips (12 + spasim-matrix + spasim-gpu), zero other
+//   entries change. Name stage only — no desc-synonym or precedence change.
 
 import { writeFileSync, readFileSync } from 'node:fs';
 
@@ -76,6 +90,8 @@ console.log(`pagination: ${pages} pages, ${repos.length} repos, hard-cap-hit=${h
 // v1 name regexes preserved verbatim from classify():
 //   jev /jev/ · latent /jepa|latent/ · moth /moth|quantum/
 //   qthe /qthe|canon/ · quilt /quilt/ · fleet /fleet|seeds|crab/
+//   (v3.2: fleet name regex additionally carries the published fleet-crate
+//    repo names — see the v3.2 header note; v1 tokens unchanged.)
 // (v1's unused FAMILIES/familyOf regex variants removed — dead code; the
 //  operative classifier was classify() and its behavior is unchanged.)
 const FAMILIES = [
@@ -84,7 +100,8 @@ const FAMILIES = [
   ['moth',   /moth|quantum/,    ['moth', 'quantum', 'seal']],
   ['qthe',   /qthe|canon/,      ['qthe', 'canon', 'ternary', 'hyper-embedding', 'two-reader', 'two reader']],
   ['quilt',  /quilt/,           ['quilt', 'reactive cell', 'cell runtime', 'sheet']],
-  ['fleet',  /fleet|seeds|crab/,['fleet', 'agent', 'lane', 'receipt', 'crab', 'seeds']],
+  // v3.2: + published fleet-crate repo names (sweep receipt 2026-12-31; header note)
+  ['fleet',  /fleet|seeds|crab|perspect|spasim|expert-forge|box-state|csfl-sync|gguf-mmap|nvfp4-codec|weight-diff|dyadic-exact|determinism-cert|consensus-watch|moe-scan|uma-guard/,['fleet', 'agent', 'lane', 'receipt', 'crab', 'seeds']],
 ];
 const hitsIn = (text, kws) => {
   const t = (text || '').toLowerCase();
@@ -171,6 +188,7 @@ const atlas = {
     'pagination follows Link headers (rel=next) until the account is exhausted, bounded by a hard safety cap of 120 pages (12000 repos); pagination_cap_hit=true would mean the cap bound the run and the true count is unknown-by-this-run',
     'fleet keyword audit (54-c): 30-repo deterministic sample of the description-stage fleet population (then 1153) read by hand — 25/30 genuinely fleet (83% strict, 27/30 counting defensible multi-agent-theory borderlines) ⇒ synonym table kept unchanged; 53-e suspicion that agent/lane/receipt hoover broadly is refuted on this account (surface at audit time: agent=844 · fleet=425 · crab=9 · lane=6 · receipt=6 · seeds=2); misses receipted in worklog 54-c (lau-compilers "agent DSL" tail-match, superinstance-embedder verb-matched "seeds")',
     'qthe keyword audit (55-c): 30-repo deterministic sample of the description-stage qthe population (then 427; surface ternary=402 · canon=25) read by hand — 26/30 genuinely qthe (87% strict, 28/30 = 93% counting two defensible ternary/fleet tie-zone borderlines: flux-realm "A2A orchestration with ternary event manifolds", superinstance-protocol "ternary conservation auditing for A2A messaging") ⇒ synonym table kept unchanged; the 54-c "canonical"-adjective suspicion CONFIRMED but bounded — full census of all 25 canon-surface repos: 9 adjective collisions (substrate-opposites, observation-primitive, compress-huffman-rs, huffman-code, plato-tile-import, plato-tile-spec, plato-tile-spec-c, jetson-grand-design, flux-isa-authority) vs 16 genuine canon-noun usages ("R10 substrate canon point as code", "The Quilt canon as code", "canon-aware", "the answer is canon"); residual ≈ 9 repos = 2% of desc-stage qthe, priced NOT fixed (family precision 87% ≥ 70% bar; stability rule forbids unforced reclassification); ternary surface clean in sample + red-flag scan of all 402 (ternary-compiler/-python are three-valued-logic compilers, not ?: operators); strategy-ecology stays qthe by receipted precedence (ternary substantive, fleet-subject tie zone — the 54-c named example)',
+    'v3.2 (fleet companion sweep, 2026-12-31): fleet name-regex extended with the published fleet-crate repo names (perspect · spasim · expert-forge · box-state · csfl-sync · gguf-mmap · nvfp4-codec · weight-diff · dyadic-exact · determinism-cert · consensus-watch · moe-scan · uma-guard) — 14 fleet-lineage repos (the 12 sweep-named + spasim-matrix + spasim-gpu, crates.io-verified) previously sat other/none because /fleet|seeds|crab/ never fired on the names and their descriptions carry no fleet synonyms; offline pinned-fixture diff (5603 repos, real classifier extracted before/after): exactly these 14 other→fleet, zero other entries changed',
   ],
 };
 writeFileSync('atlas.json', JSON.stringify(atlas, null, 2) + '\n');
