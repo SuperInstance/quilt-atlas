@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2027-01-02T06:06:48.671Z",
+  "generated_at_utc": "2027-01-02T13:40:05.725Z",
   "account": "SuperInstance",
-  "total_repos": 5743,
+  "total_repos": 5744,
   "pages_fetched": 58,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 3152,
+    "other": 3153,
     "fleet": 1672,
     "qthe": 483,
     "quilt": 330,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 3152
+      "other": 3153
     },
     "description": {
       "fleet": 1240,
@@ -2012,6 +2012,7 @@
       "nmea-mwv",
       "nmea-quantity",
       "nmea-rot",
+      "nmea-route",
       "nmea-rsa",
       "nmea-scale",
       "nmea-vbw",
@@ -25943,6 +25944,12 @@
       "",
       "Rust"
     ],
+    "nmea-route": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "nmea-rsa": [
       "other",
       "none",
@@ -40256,173 +40263,31 @@
   },
   "top_motion": [
     {
-      "repo": "gettysburg-sim",
-      "workflows": [],
-      "pushed_at": "2027-01-02T05:28:24Z",
-      "size_kb": 15129
-    },
-    {
-      "repo": "flux-geometry",
-      "workflows": [],
-      "pushed_at": "2027-01-02T05:04:08Z",
-      "size_kb": 288
-    },
-    {
-      "repo": "fleet-kb",
-      "workflows": [],
-      "pushed_at": "2027-01-02T04:22:35Z",
-      "size_kb": 545
-    },
-    {
-      "repo": "newest-only",
-      "workflows": [],
-      "pushed_at": "2027-01-02T04:02:37Z",
-      "size_kb": 19
-    },
-    {
-      "repo": "closed-kb",
-      "workflows": [],
-      "pushed_at": "2027-01-02T04:02:23Z",
-      "size_kb": 39
-    },
-    {
-      "repo": "superinstance-website",
+      "repo": "SuperInstance",
       "workflows": [
-        "check.yml",
-        "pages.yml"
+        "anti-strip.yml",
+        "auto-index.yml",
+        "canon-generate.yml",
+        "canon-lint.yml",
+        "ci.yml",
+        "deploy-docs.yml",
+        "pages.yml",
+        "publish-pypi.yml"
       ],
-      "pushed_at": "2027-01-02T04:01:34Z",
-      "size_kb": 4173
+      "pushed_at": "2027-01-02T12:02:52Z",
+      "size_kb": 57001
     },
     {
-      "repo": "nmea-lift",
-      "workflows": [],
-      "pushed_at": "2027-01-02T04:01:10Z",
-      "size_kb": 37
-    },
-    {
-      "repo": "nmea-quantity",
-      "workflows": [],
-      "pushed_at": "2027-01-02T03:58:07Z",
-      "size_kb": 26
-    },
-    {
-      "repo": "nmea-void",
-      "workflows": [],
-      "pushed_at": "2027-01-02T03:57:48Z",
-      "size_kb": 18
-    },
-    {
-      "repo": "tapscript-resonance",
+      "repo": "plato-portal",
       "workflows": [
-        "ci.yml"
+        "auto-index.yml",
+        "ci.yml",
+        "code-review.yml",
+        "deploy-docs.yml",
+        "python.yml"
       ],
-      "pushed_at": "2027-01-02T03:41:40Z",
-      "size_kb": 25
-    },
-    {
-      "repo": "scp-handoff",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:41:01Z",
-      "size_kb": 40
-    },
-    {
-      "repo": "receipt-explorer",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:40:20Z",
-      "size_kb": 65
-    },
-    {
-      "repo": "policy-chain",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:39:37Z",
-      "size_kb": 96
-    },
-    {
-      "repo": "inverse-pull",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:38:57Z",
-      "size_kb": 65
-    },
-    {
-      "repo": "hermes-invariant-audit",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:38:12Z",
-      "size_kb": 50
-    },
-    {
-      "repo": "hermes-gap-matrix",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:37:34Z",
-      "size_kb": 51
-    },
-    {
-      "repo": "fabric-mcp-core",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:36:56Z",
-      "size_kb": 42
-    },
-    {
-      "repo": "dyadic-exact",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:36:10Z",
-      "size_kb": 98
-    },
-    {
-      "repo": "delta-slot-cross-hw",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:35:31Z",
-      "size_kb": 49
-    },
-    {
-      "repo": "csfl-sync",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:34:41Z",
-      "size_kb": 564
-    },
-    {
-      "repo": "claim-sufficiency-cert",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:33:58Z",
-      "size_kb": 60
-    },
-    {
-      "repo": "camel-guard",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:33:17Z",
-      "size_kb": 106
-    },
-    {
-      "repo": "budget-meter",
-      "workflows": [
-        "ci.yml"
-      ],
-      "pushed_at": "2027-01-02T03:32:35Z",
-      "size_kb": 60
+      "pushed_at": "2027-01-02T11:57:35Z",
+      "size_kb": 9937
     },
     {
       "repo": "zero-poc",
@@ -40431,8 +40296,172 @@
         "telegram.yml",
         "think.yml"
       ],
-      "pushed_at": "2027-01-02T03:16:43Z",
-      "size_kb": 420
+      "pushed_at": "2027-01-02T10:44:39Z",
+      "size_kb": 421
+    },
+    {
+      "repo": "gettysburg-sim",
+      "workflows": [],
+      "pushed_at": "2027-01-02T09:39:36Z",
+      "size_kb": 38072
+    },
+    {
+      "repo": "nmea-route",
+      "workflows": [],
+      "pushed_at": "2027-01-02T09:20:06Z",
+      "size_kb": 26
+    },
+    {
+      "repo": "plato-tile-scorer",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2027-01-02T09:14:34Z",
+      "size_kb": 29
+    },
+    {
+      "repo": "lau-port",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T09:14:30Z",
+      "size_kb": 26
+    },
+    {
+      "repo": "ast-builder",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T09:14:09Z",
+      "size_kb": 30
+    },
+    {
+      "repo": "quilt-vm-wasm",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T09:14:03Z",
+      "size_kb": 87
+    },
+    {
+      "repo": "plato-trust-beacon",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2027-01-02T09:13:59Z",
+      "size_kb": 41
+    },
+    {
+      "repo": "lau-affordance",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T09:13:56Z",
+      "size_kb": 41
+    },
+    {
+      "repo": "jev-quilt",
+      "workflows": [
+        "kat.yml",
+        "test.yml"
+      ],
+      "pushed_at": "2027-01-02T09:11:06Z",
+      "size_kb": 10853
+    },
+    {
+      "repo": "newest-only",
+      "workflows": [],
+      "pushed_at": "2027-01-02T09:10:16Z",
+      "size_kb": 22
+    },
+    {
+      "repo": "plato-tile-batch",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2027-01-02T09:09:47Z",
+      "size_kb": 41
+    },
+    {
+      "repo": "plato-tile-encoder",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2027-01-02T09:09:42Z",
+      "size_kb": 36
+    },
+    {
+      "repo": "flux-perception",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T09:09:34Z",
+      "size_kb": 9663
+    },
+    {
+      "repo": "plato-tile-priority",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2027-01-02T09:09:25Z",
+      "size_kb": 22
+    },
+    {
+      "repo": "session-miner",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T09:09:17Z",
+      "size_kb": 44
+    },
+    {
+      "repo": "grand-pattern-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T09:09:10Z",
+      "size_kb": 20
+    },
+    {
+      "repo": "plato-afterlife",
+      "workflows": [
+        "ci-rust.yml"
+      ],
+      "pushed_at": "2027-01-02T09:09:01Z",
+      "size_kb": 31
+    },
+    {
+      "repo": "plato-training-casino",
+      "workflows": [
+        "ci-rust-python.yml",
+        "code-review.yml"
+      ],
+      "pushed_at": "2027-01-02T09:08:52Z",
+      "size_kb": 43
+    },
+    {
+      "repo": "compress-rle-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T09:08:47Z",
+      "size_kb": 26
+    },
+    {
+      "repo": "ergodic-transport-rs",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T08:46:46Z",
+      "size_kb": 57
+    },
+    {
+      "repo": "nmea-journal",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T08:46:39Z",
+      "size_kb": 26
     }
   ],
   "notes": [
