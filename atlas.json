@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2027-01-01T19:52:28.361Z",
+  "generated_at_utc": "2027-01-02T06:06:48.671Z",
   "account": "SuperInstance",
-  "total_repos": 5739,
+  "total_repos": 5743,
   "pages_fetched": 58,
   "pagination_cap": 120,
   "pagination_cap_hit": false,
   "families": {
-    "other": 3148,
+    "other": 3152,
     "fleet": 1672,
     "qthe": 483,
     "quilt": 330,
@@ -16,7 +16,7 @@
   },
   "families_by_stage": {
     "none": {
-      "other": 3148
+      "other": 3152
     },
     "description": {
       "fleet": 1240,
@@ -1263,6 +1263,7 @@
       "geohash-encoder",
       "gesture-kit",
       "gettysburg-sim",
+      "gh-dependents",
       "gh-dungeons",
       "ghost-ledger",
       "Ghost-tiles",
@@ -1985,6 +1986,7 @@
       "neural-conservation",
       "neural-crest",
       "neural-plato",
+      "newest-only",
       "NEXAH",
       "next-evolution",
       "next.js",
@@ -2540,7 +2542,8 @@
       "relay-receipt",
       "renormalization",
       "renormalization-learning-rs",
-      "repertory-bridge",
+      "repertoire",
+      "repertoire-bridge",
       "repo-consolidation-plan",
       "repo-docs",
       "repo-publication-log",
@@ -2552,6 +2555,7 @@
       "research-ct-sensor-fusion",
       "research-lab",
       "researchlocal-backup",
+      "residency-heat",
       "resonance-engine",
       "resonant-consensus",
       "reverse-actualization",
@@ -19003,6 +19007,12 @@
       "gguf-mmap",
       "Rust"
     ],
+    "gh-dependents": [
+      "other",
+      "none",
+      "",
+      "Python"
+    ],
     "gh-dungeons": [
       "other",
       "none",
@@ -25669,6 +25679,12 @@
       "quilt",
       "HTML"
     ],
+    "newest-only": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
     "NEXAH": [
       "other",
       "none",
@@ -29783,7 +29799,7 @@
       "other",
       "none",
       "",
-      ""
+      "Rust"
     ],
     "qroom-client-ruby": [
       "other",
@@ -32245,7 +32261,13 @@
       "",
       "Rust"
     ],
-    "repertory-bridge": [
+    "repertoire": [
+      "other",
+      "none",
+      "",
+      "Rust"
+    ],
+    "repertoire-bridge": [
       "other",
       "none",
       "",
@@ -32322,6 +32344,12 @@
       "none",
       "",
       "Python"
+    ],
+    "residency-heat": [
+      "other",
+      "none",
+      "",
+      ""
     ],
     "resolve": [
       "fleet",
@@ -38879,7 +38907,7 @@
       "other",
       "none",
       "",
-      "Rust"
+      "Python"
     ],
     "tripartite-room": [
       "fleet",
@@ -40228,154 +40256,183 @@
   },
   "top_motion": [
     {
-      "repo": "Tripartite-LFM",
+      "repo": "gettysburg-sim",
       "workflows": [],
-      "pushed_at": "2027-01-01T19:43:47Z",
-      "size_kb": 96441
+      "pushed_at": "2027-01-02T05:28:24Z",
+      "size_kb": 15129
     },
     {
       "repo": "flux-geometry",
       "workflows": [],
-      "pushed_at": "2027-01-01T19:41:16Z",
-      "size_kb": 47
+      "pushed_at": "2027-01-02T05:04:08Z",
+      "size_kb": 288
     },
     {
-      "repo": "DMLogn8n",
+      "repo": "fleet-kb",
+      "workflows": [],
+      "pushed_at": "2027-01-02T04:22:35Z",
+      "size_kb": 545
+    },
+    {
+      "repo": "newest-only",
+      "workflows": [],
+      "pushed_at": "2027-01-02T04:02:37Z",
+      "size_kb": 19
+    },
+    {
+      "repo": "closed-kb",
+      "workflows": [],
+      "pushed_at": "2027-01-02T04:02:23Z",
+      "size_kb": 39
+    },
+    {
+      "repo": "superinstance-website",
       "workflows": [
-        "ci-cd-pipeline.yml",
-        "ci-cd.yml",
-        "infrastructure.yml",
-        "monitoring.yml",
-        "test-automation.yml"
+        "check.yml",
+        "pages.yml"
       ],
-      "pushed_at": "2027-01-01T19:39:46Z",
-      "size_kb": 7978
+      "pushed_at": "2027-01-02T04:01:34Z",
+      "size_kb": 4173
     },
     {
-      "repo": "wire-letter",
+      "repo": "nmea-lift",
       "workflows": [],
-      "pushed_at": "2027-01-01T19:37:09Z",
-      "size_kb": 12
+      "pushed_at": "2027-01-02T04:01:10Z",
+      "size_kb": 37
     },
     {
-      "repo": "view-axes",
+      "repo": "nmea-quantity",
       "workflows": [],
-      "pushed_at": "2027-01-01T19:37:07Z",
-      "size_kb": 11
+      "pushed_at": "2027-01-02T03:58:07Z",
+      "size_kb": 26
     },
     {
-      "repo": "tminus-refine",
+      "repo": "nmea-void",
       "workflows": [],
-      "pushed_at": "2027-01-01T19:37:05Z",
-      "size_kb": 14
+      "pushed_at": "2027-01-02T03:57:48Z",
+      "size_kb": 18
     },
     {
-      "repo": "speed-kind",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:37:02Z",
-      "size_kb": 12
+      "repo": "tapscript-resonance",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:41:40Z",
+      "size_kb": 25
     },
     {
-      "repo": "snap-receipt",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:37:00Z",
-      "size_kb": 12
+      "repo": "scp-handoff",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:41:01Z",
+      "size_kb": 40
     },
     {
-      "repo": "scale-sense",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:58Z",
-      "size_kb": 9
+      "repo": "receipt-explorer",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:40:20Z",
+      "size_kb": 65
     },
     {
-      "repo": "pass-scope",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:56Z",
-      "size_kb": 9
+      "repo": "policy-chain",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:39:37Z",
+      "size_kb": 96
     },
     {
-      "repo": "nmea-vbw",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:54Z",
-      "size_kb": 11
+      "repo": "inverse-pull",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:38:57Z",
+      "size_kb": 65
     },
     {
-      "repo": "nmea-rsa",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:52Z",
-      "size_kb": 11
+      "repo": "hermes-invariant-audit",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:38:12Z",
+      "size_kb": 50
     },
     {
-      "repo": "nmea-rot",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:50Z",
-      "size_kb": 11
+      "repo": "hermes-gap-matrix",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:37:34Z",
+      "size_kb": 51
     },
     {
-      "repo": "nmea-hdm",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:48Z",
-      "size_kb": 11
+      "repo": "fabric-mcp-core",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:36:56Z",
+      "size_kb": 42
     },
     {
-      "repo": "mean-refuse",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:45Z",
-      "size_kb": 9
+      "repo": "dyadic-exact",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:36:10Z",
+      "size_kb": 98
     },
     {
-      "repo": "layout-receipt",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:43Z",
-      "size_kb": 12
+      "repo": "delta-slot-cross-hw",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:35:31Z",
+      "size_kb": 49
     },
     {
-      "repo": "key-lines",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:41Z",
-      "size_kb": 8
+      "repo": "csfl-sync",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:34:41Z",
+      "size_kb": 564
     },
     {
-      "repo": "heading-kind",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:37Z",
-      "size_kb": 12
+      "repo": "claim-sufficiency-cert",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:33:58Z",
+      "size_kb": 60
     },
     {
-      "repo": "gsv-group",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:34Z",
-      "size_kb": 13
+      "repo": "camel-guard",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:33:17Z",
+      "size_kb": 106
     },
     {
-      "repo": "gsa-void",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:32Z",
-      "size_kb": 11
+      "repo": "budget-meter",
+      "workflows": [
+        "ci.yml"
+      ],
+      "pushed_at": "2027-01-02T03:32:35Z",
+      "size_kb": 60
     },
     {
-      "repo": "error-demand",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:30Z",
-      "size_kb": 245
-    },
-    {
-      "repo": "e-process",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:28Z",
-      "size_kb": 130
-    },
-    {
-      "repo": "dual-surprise",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:26Z",
-      "size_kb": 7
-    },
-    {
-      "repo": "disagree-keep",
-      "workflows": [],
-      "pushed_at": "2027-01-01T19:36:24Z",
-      "size_kb": 8
+      "repo": "zero-poc",
+      "workflows": [
+        "react.yml",
+        "telegram.yml",
+        "think.yml"
+      ],
+      "pushed_at": "2027-01-02T03:16:43Z",
+      "size_kb": 420
     }
   ],
   "notes": [
